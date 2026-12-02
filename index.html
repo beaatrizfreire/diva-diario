@@ -18,7 +18,7 @@ LAYOUT: cabeçalho de jornal, manchete, filtros, lista agrupada por dia; empilha
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#0f1420);--ink:light-dark(#141a2b,#e9ecf3);--soft:light-dark(#5b6275,#a3aabb);
 --line:light-dark(#e3e6ee,#252c3d);--card:light-dark(#f6f7fa,#161c2a);
---psi:light-dark(#0e6f73,#4cc3c7);--pa:light-dark(#8e1f3c,#f07a98);--lgbt:light-dark(#5a3fb0,#b4a2ff);--pr:light-dark(#a35a0b,#f5b56a);--mu:light-dark(#1d7a3e,#6fd08c);--sm:light-dark(#1f5fa8,#86b6ff);--vi:light-dark(#9b2226,#ff8f8f)}
+--psi:light-dark(#0e6f73,#4cc3c7);--pa:light-dark(#8e1f3c,#f07a98);--lgbt:light-dark(#5a3fb0,#b4a2ff);--pr:light-dark(#a35a0b,#f5b56a);--mu:light-dark(#1d7a3e,#6fd08c);--sm:light-dark(#1f5fa8,#86b6ff);--vi:light-dark(#9b2226,#ff8f8f);--li:light-dark(#5f7316,#c6dc6e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -39,7 +39,7 @@ h1{font:700 clamp(40px,7vw,64px)/1 Newsreader,Georgia,serif;margin:0;letter-spac
 .bar i{display:block;height:100%;border-radius:6px}
 .count b{text-align:right;font-variant-numeric:tabular-nums}
 .tag{display:inline-block;font-size:13px;font-weight:600;color:var(--c)}
-.c-psicologia{--c:var(--psi)}.c-psicanalise{--c:var(--pa)}.c-lgbt{--c:var(--lgbt)}.c-pratica{--c:var(--pr)}.c-musica{--c:var(--mu)}.c-saude{--c:var(--sm)}.c-violencia{--c:var(--vi)}
+.c-psicologia{--c:var(--psi)}.c-psicanalise{--c:var(--pa)}.c-lgbt{--c:var(--lgbt)}.c-pratica{--c:var(--pr)}.c-musica{--c:var(--mu)}.c-saude{--c:var(--sm)}.c-violencia{--c:var(--vi)}.c-livros{--c:var(--li)}
 .tools{display:flex;flex-wrap:wrap;gap:10px;padding:18px 0;position:sticky;top:0;background:var(--bg);z-index:2;border-bottom:1px solid var(--line)}
 .tools button{font:500 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
 .tools button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -65,7 +65,7 @@ footer{padding:36px 0 48px;color:var(--soft);font-size:14px}
     <h1>Divã Diário</h1>
     <div class="meta" id="meta">Carregando a edição de hoje…</div>
   </div>
-  <div class="meta">Psicologia, saúde mental, psicanálise, LGBTQIAPN+, profissão e música brasileira · atualizado automaticamente toda manhã</div>
+  <div class="meta">Psicologia, saúde mental, psicanálise, LGBTQIAPN+, profissão, livros e música brasileira · atualizado automaticamente toda manhã</div>
   <div class="rainbow" aria-hidden="true"></div>
 </header>
 
@@ -79,6 +79,7 @@ footer{padding:36px 0 48px;color:var(--soft);font-size:14px}
     <button data-f="psicanalise" aria-pressed="false">Psicanálise</button>
     <button data-f="lgbt" aria-pressed="false">LGBTQIAPN+</button>
     <button data-f="violencia" aria-pressed="false">Crimes e LGBTfobia</button>
+    <button data-f="livros" aria-pressed="false">Livros e literatura</button>
     <button data-f="musica" aria-pressed="false">Música brasileira</button>
     <input id="q" type="search" placeholder="Buscar por palavra…" aria-label="Buscar notícias">
   </div>
@@ -89,7 +90,7 @@ footer{padding:36px 0 48px;color:var(--soft);font-size:14px}
 
 <script>
 {
-const CATS={psicologia:'Psicologia',saude:'Saúde mental',pratica:'Para a sua prática',psicanalise:'Psicanálise',lgbt:'LGBTQIAPN+',violencia:'Crimes e LGBTfobia',musica:'Música brasileira'};
+const CATS={psicologia:'Psicologia',saude:'Saúde mental',pratica:'Para a sua prática',psicanalise:'Psicanálise',lgbt:'LGBTQIAPN+',violencia:'Crimes e LGBTfobia',livros:'Livros e literatura',musica:'Música brasileira'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'#';
 const parse=d=>{const [y,m,day]=String(d).split('-').map(Number);return new Date(y,(m||1)-1,day||1)};
