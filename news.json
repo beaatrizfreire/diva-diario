@@ -2,6 +2,30 @@
  "updated": "2026-12-02",
  "items": [
   {
+   "cat": "musica",
+   "date": "2026-12-02",
+   "title": "Jorge Vercillo e o estreante Hugo Vitti lançam parceria inédita",
+   "summary": "“Um Rio que Me Viu Crescer” chega às rádios nesta quarta e junta duas gerações da MPB numa canção sobre memória, perdas e recomeços.",
+   "source": "Portal Terra da Luz",
+   "url": "https://portalterradaluz.com.br/principal/musica-hugo-vitti-e-jorge-vercillo-lancam-parceria-inedita-nas-radios-do-brasil/"
+  },
+  {
+   "cat": "musica",
+   "date": "2026-12-02",
+   "title": "Funk domina as músicas mais vistas do YouTube no Brasil em 2026",
+   "summary": "A retrospectiva do ano coloca “Faz Parte de Mim”, de DJ Oreia MPC e MC Tuto, no topo de uma lista liderada pelo gênero.",
+   "source": "Billboard Brasil",
+   "url": "https://billboard.com.br/youtube-musicas-mais-vistas-brasil-2026"
+  },
+  {
+   "cat": "musica",
+   "date": "2026-12-02",
+   "title": "Cataguases encerra o ano com noite gratuita de MPB e blues",
+   "summary": "O projeto Cataguartes leva Thaylis Carneiro e a banda Calango Blues ao Anfiteatro Ivan Müller Botelho em 18 de dezembro, às 19h30.",
+   "source": "Zona da Mata Online",
+   "url": "https://www.zonadamataonline.com/post/cataguartes-encerra-2026-com-mostra-de-videoclipes-e-noite-de-mpb-e-blues-em-cataguases"
+  },
+  {
    "cat": "psicologia",
    "date": "2026-12-02",
    "title": "Depressão entre adolescentes nos EUA recua mais de 25% em três anos",
@@ -162,12 +186,28 @@
    "url": "https://site.cfp.org.br/do-recebimento-da-denuncia-ao-recurso-encontro-nacional-reune-comissoes-de-etica-para-alinhamento-de-processos-disciplinares-na-psicologia/"
   },
   {
+   "cat": "musica",
+   "date": "2026-11-18",
+   "title": "Pitty segue com a turnê do primeiro álbum de inéditas em sete anos",
+   "summary": "Depois de Belo Horizonte e Recife, a “Turnê Pitty” passa por Porto Alegre em 4 de dezembro, no Auditório Araújo Vianna.",
+   "source": "Portal Popline",
+   "url": "https://portalpopline.com.br/pitty-agenda-shows-2026/"
+  },
+  {
    "cat": "pratica",
    "date": "2026-11-16",
    "title": "CRP-05 (RJ) abre concurso público com banca FGV",
    "summary": "As inscrições vão até as 16h de 17 de dezembro, apenas pelo site da FGV, e a taxa deve ser paga até 18/12.",
    "source": "FGV Conhecimento",
    "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-01-2026-abertura-do-concurso-publico-crp-05.pdf"
+  },
+  {
+   "cat": "musica",
+   "date": "2026-11-12",
+   "title": "Grammy Latino: Amaro Freitas, Criolo e Dino D’Santiago levam melhor álbum de MPB",
+   "summary": "Na 27ª edição, em Las Vegas, o Brasil também comemorou Leci Brandão em samba/pagode e o primeiro gramofone de Anitta, além de prêmios para Urias e Emicida.",
+   "source": "O Hoje",
+   "url": "https://ohoje.com/2026/11/12/grammy-latino-2026-confira-os-vencedores-e-indicados/"
   },
   {
    "cat": "lgbt",
@@ -184,6 +224,14 @@
    "summary": "O governo prometeu corrigir orientações de aconselhamento para jovens após críticas de organizações LGBTQ+, um caso que toca diretamente a ética da psicologia.",
    "source": "TheGayUK",
    "url": "https://www.thegayuk.com/lgbtq-news-8-november-2026/"
+  },
+  {
+   "cat": "musica",
+   "date": "2026-11-05",
+   "title": "Ana Carolina celebra 25 anos de carreira com a turnê “25 Anas”",
+   "summary": "A cantora percorre o país revisitando uma das trajetórias mais marcantes da MPB; em BH, o show foi no Arena Hall.",
+   "source": "CDL FM",
+   "url": "https://cdlfm.com.br/shows-em-bh-em-novembro-2026/"
   }
  ]
 }
