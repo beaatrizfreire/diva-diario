@@ -47,7 +47,12 @@ h1{font:700 clamp(40px,7vw,64px)/1 Newsreader,Georgia,serif;margin:0;letter-spac
 .tools input{flex:1 1 220px;font:16px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
 .day h3{font:600 14px Inter,sans-serif;color:var(--soft);margin:28px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--line)}
 .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px}
-article{background:var(--card);border-radius:12px;padding:16px 18px;border-top:4px solid var(--c)}
+article{position:relative;background:var(--card);border-radius:12px;padding:16px 52px 16px 18px;border-top:4px solid var(--c)}
+.star{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;border-radius:22px;background:transparent;color:var(--soft);font-size:24px;line-height:1;cursor:pointer}
+.star[aria-pressed=true]{color:#e0a100}
+.star:hover{background:var(--line)}.star:focus-visible{outline:3px solid var(--psi);outline-offset:1px}
+.lead .star{position:static;margin-left:4px;vertical-align:middle}
+.tools .fav-btn b{font-weight:600}
 article h4{font:700 20px/1.2 Newsreader,Georgia,serif;margin:6px 0 8px;text-wrap:balance}
 article h4 a{text-decoration:none}article h4 a:hover{text-decoration:underline}
 article p{margin:0 0 10px;font-size:15px}
@@ -73,6 +78,7 @@ footer{padding:36px 0 48px;color:var(--soft);font-size:14px}
   <section class="lead" id="lead" aria-label="Manchete"></section>
   <div class="tools" role="toolbar" aria-label="Filtrar notícias">
     <button data-f="todas" aria-pressed="true">Todas</button>
+    <button data-f="favoritos" class="fav-btn" aria-pressed="false">★ Favoritos (<b id="favn">0</b>)</button>
     <button data-f="psicologia" aria-pressed="false">Psicologia</button>
     <button data-f="saude" aria-pressed="false">Saúde mental</button>
     <button data-f="pratica" aria-pressed="false">Para a sua prática</button>
@@ -96,9 +102,15 @@ const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'#';
 const parse=d=>{const [y,m,day]=String(d).split('-').map(Number);return new Date(y,(m||1)-1,day||1)};
 const fmt=d=>parse(d).toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'});
 let data={items:[]},filter='todas',query='';
+let favs={};
+try{favs=JSON.parse(localStorage.getItem('diva-favs')||'{}')||{}}catch(e){favs={}}
+const saveFavs=()=>{try{localStorage.setItem('diva-favs',JSON.stringify(favs))}catch(e){}};
+const isFav=u=>Object.prototype.hasOwnProperty.call(favs,u);
+const starBtn=it=>`<button class="star" data-url="${esc(it.url)}" aria-pressed="${isFav(it.url)}" aria-label="${isFav(it.url)?'Remover dos favoritos':'Salvar nos favoritos'}" title="${isFav(it.url)?'Remover dos favoritos':'Salvar nos favoritos'}">${isFav(it.url)?'★':'☆'}</button>`;
+const updFavCount=()=>{const el=document.getElementById('favn');if(el)el.textContent=Object.keys(favs).length};
 try{filter=localStorage.getItem('diva-filter')||'todas'}catch(e){}
 
-const card=(it,isNew)=>`<article class="c-${esc(it.cat)}">
+const card=(it,isNew)=>`<article class="c-${esc(it.cat)}">${starBtn(it)}
   <span class="tag">${esc(CATS[it.cat]||it.cat)}</span>${isNew?'<span class="new">novo</span>':''}
   <h4><a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">${esc(it.title)}</a></h4>
   <p>${esc(it.summary)}</p>
@@ -108,7 +120,7 @@ function renderLead(){
   const items=data.items;const top=items[0];const el=document.getElementById('lead');
   if(!top){el.innerHTML='<p class="empty">Nenhuma notícia ainda.</p>';return}
   const n={};items.forEach(i=>n[i.cat]=(n[i.cat]||0)+1);const max=Math.max(1,...Object.values(n));
-  el.innerHTML=`<div class="c-${esc(top.cat)}"><span class="tag">Manchete · ${esc(CATS[top.cat]||top.cat)}</span>
+  el.innerHTML=`<div class="c-${esc(top.cat)}"><span class="tag">Manchete · ${esc(CATS[top.cat]||top.cat)}</span>${starBtn(top)}
     <h2><a href="${esc(safeUrl(top.url))}" target="_blank" rel="noopener">${esc(top.title)}</a></h2>
     <p>${esc(top.summary)}</p><div class="src">${esc(top.source)} · ${esc(fmt(top.date))}</div></div>
     <div class="counts" aria-label="Notícias por editoria">${Object.keys(CATS).map(k=>`<div class="count c-${k}">
@@ -118,16 +130,17 @@ function renderLead(){
 
 function renderFeed(){
   const q=query.trim().toLowerCase();
-  const list=data.items.filter(i=>(filter==='todas'||i.cat===filter)&&(!q||(i.title+' '+i.summary+' '+i.source).toLowerCase().includes(q)));
+  const src=filter==='favoritos'?Object.values(favs).sort((a,b)=>String(b.date).localeCompare(String(a.date))):data.items;
+  const list=src.filter(i=>(filter==='todas'||filter==='favoritos'||i.cat===filter)&&(!q||(i.title+' '+i.summary+' '+i.source).toLowerCase().includes(q)));
   const feed=document.getElementById('feed');
-  if(!list.length){feed.innerHTML='<p class="empty">Nada encontrado com esse filtro.</p>';return}
+  if(!list.length){feed.innerHTML=filter==='favoritos'&&!q?'<p class="empty">Você ainda não salvou nenhuma notícia. Toque na estrela ☆ de uma notícia para guardá-la aqui. Os favoritos ficam salvos mesmo depois que a notícia sai da página.</p>':'<p class="empty">Nada encontrado com esse filtro.</p>';return}
   const groups={};list.forEach(i=>(groups[i.date]=groups[i.date]||[]).push(i));
   feed.innerHTML=Object.keys(groups).sort().reverse().map(d=>`<section class="day"><h3>${esc(fmt(d))}</h3>
     <div class="list">${groups[d].map(i=>card(i,d===data.updated)).join('')}</div></section>`).join('');
 }
 
 function setFilter(f){
-  filter=(CATS[f]||f==='todas')?f:'todas';
+  filter=(CATS[f]||f==='todas'||f==='favoritos')?f:'todas';
   document.querySelectorAll('.tools button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.f===filter)));
   try{localStorage.setItem('diva-filter',filter)}catch(e){}
   renderFeed();
@@ -135,6 +148,15 @@ function setFilter(f){
 
 document.querySelectorAll('.tools button').forEach(b=>b.addEventListener('click',()=>setFilter(b.dataset.f)));
 document.getElementById('q').addEventListener('input',e=>{query=e.target.value;renderFeed()});
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.star');if(!b)return;
+  const u=b.dataset.url;
+  if(isFav(u)){delete favs[u]}else{const it=data.items.find(x=>x.url===u);if(!it)return;const {cat,date,title,summary,source,url}=it;favs[u]={cat,date,title,summary,source,url}}
+  saveFavs();updFavCount();
+  document.querySelectorAll('.star').forEach(s=>{if(s.dataset.url===u){const on=isFav(u);s.setAttribute('aria-pressed',String(on));s.textContent=on?'★':'☆';s.title=s.ariaLabel=on?'Remover dos favoritos':'Salvar nos favoritos'}});
+  if(filter==='favoritos')renderFeed();
+});
+updFavCount();
 
 fetch('news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{
   data={updated:String(j.updated||''),items:(Array.isArray(j.items)?j.items:[]).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)))};
