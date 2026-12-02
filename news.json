@@ -2,6 +2,30 @@
  "updated": "2026-12-02",
  "items": [
   {
+   "cat": "saude",
+   "date": "2026-12-02",
+   "title": "Justiça manda Cariacica (ES) abrir três novos CAPS",
+   "summary": "A decisão obriga a prefeitura a ampliar a rede de atenção psicossocial de acordo com o porte da cidade, o que inclui serviços infantojuvenis e de álcool e outras drogas.",
+   "source": "Em Dia ES",
+   "url": "https://emdiaes.com.br/geral/justica-determina-que-cariacica-amplie-rede-de-saude-mental-com-tres-novos-caps"
+  },
+  {
+   "cat": "saude",
+   "date": "2026-12-02",
+   "title": "Usuários do CAPS de Penedo (AL) viram autores em livro inspirado em Nise da Silveira",
+   "summary": "O projeto Nise 120 anos reuniu obras criadas por pessoas atendidas nos CAPS, retomando a arte como forma de expressão e cuidado defendida pela psiquiatra alagoana.",
+   "source": "Tribuna do Sertão",
+   "url": "https://tribunadosertao.com.br/alagoas/2026/12/02/1035030-usuarios-do-caps-de-penedo-participam-do-lancamento-de-livro-do-projeto-nise-120-anos"
+  },
+  {
+   "cat": "saude",
+   "date": "2026-12-02",
+   "title": "Artigo aponta subfinanciamento e terceirização como ameaças aos CAPS",
+   "summary": "O texto defende financiamento tripartite real e critica a contratação de Organizações Sociais, que estaria corroendo por dentro a reforma psiquiátrica.",
+   "source": "Combate Racismo Ambiental",
+   "url": "https://racismoambiental.net.br/2026/12/02/sus-e-saude-mental-os-desafios-da-utopia/"
+  },
+  {
    "cat": "musica",
    "date": "2026-12-02",
    "title": "Jorge Vercillo e o estreante Hugo Vitti lançam parceria inédita",
@@ -42,12 +66,12 @@
    "url": "https://paraibaonline.com.br/saude-e-bem-estar/2026/12/02/psicologa-alerta-sobre-vidas-idealizadas-nas-redes-sociais-e-comparacoes/"
   },
   {
-   "cat": "psicologia",
-   "date": "2026-12-02",
-   "title": "Mindfulness melhora sono e reduz estresse de universitários em ensaio clínico",
-   "summary": "Ensaio randomizado testou um programa de redução de estresse baseado em mindfulness (MBSR) com estudantes, medindo qualidade do sono, estresse percebido e variabilidade da frequência cardíaca.",
-   "source": "BMC Psychology",
-   "url": "https://link.springer.com/journal/40359"
+   "cat": "saude",
+   "date": "2026-12-01",
+   "title": "Carambeí (PR) recebe R$ 2,59 milhões do Novo PAC para construir CAPS",
+   "summary": "O repasse federal vai bancar uma unidade CAPS I e ampliar o atendimento especializado em saúde mental no município.",
+   "source": "BNT Online",
+   "url": "https://bntonline.com.br/carambei-recebe-r-259-milhoes-para-construcao-de-novo-caps"
   },
   {
    "cat": "pratica",
@@ -62,14 +86,6 @@
    "date": "2026-12-01",
    "title": "Solidão e isolamento estão ligados a menos anos de vida sem doenças",
    "summary": "Pesquisa associa isolamento social e solidão a um período mais curto de vida livre de doenças, com efeito mais forte justamente sobre a saúde mental.",
-   "source": "PsyPost",
-   "url": "https://www.psypost.org/"
-  },
-  {
-   "cat": "psicologia",
-   "date": "2026-12-01",
-   "title": "Pessoas autistas podem estar subestimando a própria empatia",
-   "summary": "Estudo sugere que a preocupação de não conseguir “ler o ambiente” não corresponde, necessariamente, a uma empatia menor na prática.",
    "source": "PsyPost",
    "url": "https://www.psypost.org/"
   },
@@ -90,7 +106,7 @@
    "url": "https://gay.blog.br/"
   },
   {
-   "cat": "psicologia",
+   "cat": "saude",
    "date": "2026-11-29",
    "title": "Política de saúde indígena passa a incluir cuidado em saúde mental",
    "summary": "A política foi refeita junto aos conselhos indígenas e, pela primeira vez, contempla a saúde mental. A mesma edição destaca pesquisa sobre burnout: em muitas empresas, dois em cada três funcionários nem sabem que existe programa de saúde mental.",
@@ -130,14 +146,6 @@
    "url": "https://psicologianova.com.br/noticia/concurso-seedf-10604-vagas-e-psicologia-no-cargo-de-gestor-em-politicas-publicas-e-gestao-educacional"
   },
   {
-   "cat": "lgbt",
-   "date": "2026-11-25",
-   "title": "Palermo barra vila natalina LGBTQIA+ alegando ‘tradições cristãs’",
-   "summary": "Organizador contesta a suposta irregularidade apontada pelas autoridades italianas e denuncia homofobia.",
-   "source": "Gay Blog BR",
-   "url": "https://gay.blog.br/"
-  },
-  {
    "cat": "pratica",
    "date": "2026-11-23",
    "title": "CFP discute o lugar da Psicologia no SUS",
@@ -160,22 +168,6 @@
    "summary": "A 4ª conferência do Núcleo Português de Psicanálise, na Casa Fernando Pessoa, teve caso clínico sobre dependência afetiva, perda, agressividade relacional e clivagem.",
    "source": "Núcleo Português de Psicanálise",
    "url": "https://www.nucleoportuguespsicanalise.pt/arquivo-de-eventos/"
-  },
-  {
-   "cat": "psicanalise",
-   "date": "2026-11-21",
-   "title": "Sociedade Portuguesa de Psicanálise faz simpósio sobre pesquisa",
-   "summary": "O II Simpósio de Investigação da SPP teve como tema ‘A importância de investigar’, reforçando o lugar da pesquisa na psicanálise.",
-   "source": "Sociedade Portuguesa de Psicanálise",
-   "url": "https://sppsicanalise.pt/"
-  },
-  {
-   "cat": "lgbt",
-   "date": "2026-11-20",
-   "title": "ONU discute inclusão de pessoas LGBTQIA+ em respostas a desastres",
-   "summary": "Missões de quatro países e a Outright International promoveram painel sobre planejamento humanitário que não deixe a comunidade de fora.",
-   "source": "Wisevoter",
-   "url": "https://wisevoter.com/world/lifestyle/culture/lgbtq"
   },
   {
    "cat": "pratica",
@@ -218,6 +210,14 @@
    "url": "https://www.thegayuk.com/lgbtq-news-11-november-2026/"
   },
   {
+   "cat": "saude",
+   "date": "2026-11-08",
+   "title": "Primeira Pesquisa Nacional de Saúde Mental volta às ruas",
+   "summary": "Depois da pausa eleitoral, o levantamento conduzido pelo Ipsos-Ipec vai mapear quantos brasileiros têm transtornos mentais, quais e onde, para orientar a abertura de CAPS e a contratação de psicólogos no SUS.",
+   "source": "Psinopse Semanal",
+   "url": "https://psinopse.substack.com/p/psinopse-semanal-saude-mental-0cb"
+  },
+  {
    "cat": "lgbt",
    "date": "2026-11-08",
    "title": "Coreia do Sul pede desculpas por manual que tratava homossexualidade como delinquência",
@@ -232,6 +232,14 @@
    "summary": "A cantora percorre o país revisitando uma das trajetórias mais marcantes da MPB; em BH, o show foi no Arena Hall.",
    "source": "CDL FM",
    "url": "https://cdlfm.com.br/shows-em-bh-em-novembro-2026/"
+  },
+  {
+   "cat": "psicologia",
+   "date": "2026-11-02",
+   "title": "Saúde mental vira a principal preocupação de saúde dos brasileiros",
+   "summary": "No Monitor da Saúde 2026 da Ipsos, 58% dos entrevistados no Brasil citam o tema, seis pontos a mais que em 2025 e acima da média global de 48%; mulheres e jovens relatam mais estresse.",
+   "source": "Comunhão",
+   "url": "https://comunhao.com.br/saude-mental-58-brasileiros-ipsos/"
   }
  ]
 }
