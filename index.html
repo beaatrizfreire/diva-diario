@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Divã Diário</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: calmo, clínico e acolhedor — um jornal pequeno lido no consultório antes do primeiro paciente.
+IDEA: a primeira página de um jornal diário, com manchete do dia e editorias coloridas.
+PICTURE: o próprio jornal — faixa de editorias com contagem e a manchete grande no topo.
+COLOUR and TYPE: branco, tinta azul-noite; editorias em azul-petróleo, âmbar, vinho e violeta, com faixa arco-íris discreta. Newsreader + Inter.
+LAYOUT: cabeçalho de jornal, manchete, filtros, lista agrupada por dia; empilha no celular.
+*/
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1420);--ink:light-dark(#141a2b,#e9ecf3);--soft:light-dark(#5b6275,#a3aabb);
+--line:light-dark(#e3e6ee,#252c3d);--card:light-dark(#f6f7fa,#161c2a);
+--psi:light-dark(#0e6f73,#4cc3c7);--pa:light-dark(#8e1f3c,#f07a98);--lgbt:light-dark(#5a3fb0,#b4a2ff);--pr:light-dark(#a35a0b,#f5b56a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(5vw,16px)}
+.mast{border-bottom:3px double var(--ink);padding:28px 0 14px}
+.mast .row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 24px}
+h1{font:700 clamp(40px,7vw,64px)/1 Newsreader,Georgia,serif;margin:0;letter-spacing:-.01em}
+.meta{color:var(--soft);font-size:14px}
+.rainbow{height:6px;margin-top:14px;background:linear-gradient(90deg,#e40303 0 16.6%,#ff8c00 0 33.3%,#ffed00 0 50%,#008026 0 66.6%,#24408e 0 83.3%,#732982 0)}
+.lead{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;padding:28px 0;border-bottom:1px solid var(--line)}
+.lead h2{font:700 clamp(28px,4.2vw,44px)/1.08 Newsreader,Georgia,serif;margin:8px 0 12px;text-wrap:balance}
+.lead h2 a{text-decoration:none}.lead h2 a:hover{text-decoration:underline}
+.lead p{margin:0 0 10px;max-width:62ch;font-size:17px}
+.counts{display:grid;gap:12px;align-content:start}
+.count{display:grid;grid-template-columns:9.5em minmax(0,1fr) 2.2em;align-items:center;gap:10px;font-size:14px}
+.bar{height:12px;border-radius:6px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:6px}
+.count b{text-align:right;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--c)}
+.c-psicologia{--c:var(--psi)}.c-psicanalise{--c:var(--pa)}.c-lgbt{--c:var(--lgbt)}.c-pratica{--c:var(--pr)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;padding:18px 0;position:sticky;top:0;background:var(--bg);z-index:2;border-bottom:1px solid var(--line)}
+.tools button{font:500 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.tools button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tools button:focus-visible,.tools input:focus-visible{outline:3px solid var(--psi);outline-offset:2px}
+.tools input{flex:1 1 220px;font:16px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.day h3{font:600 14px Inter,sans-serif;color:var(--soft);margin:28px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px}
+article{background:var(--card);border-radius:12px;padding:16px 18px;border-top:4px solid var(--c)}
+article h4{font:700 20px/1.2 Newsreader,Georgia,serif;margin:6px 0 8px;text-wrap:balance}
+article h4 a{text-decoration:none}article h4 a:hover{text-decoration:underline}
+article p{margin:0 0 10px;font-size:15px}
+.src{font-size:13px;color:var(--soft)}
+.new{font-size:12px;font-weight:600;margin-left:8px;padding:2px 8px;border-radius:10px;background:var(--c);color:var(--bg)}
+.empty{padding:40px 0;color:var(--soft)}
+footer{padding:36px 0 48px;color:var(--soft);font-size:14px}
+@media(max-width:700px){.lead{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){article{animation:in .35s ease both}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
+</style>
+</head>
+<body>
+<header class="wrap mast">
+  <div class="row">
+    <h1>Divã Diário</h1>
+    <div class="meta" id="meta">Carregando a edição de hoje…</div>
+  </div>
+  <div class="meta">Psicologia, psicanálise, LGBTQIA+ e notícias da profissão · atualizado automaticamente toda manhã</div>
+  <div class="rainbow" aria-hidden="true"></div>
+</header>
+
+<main class="wrap">
+  <section class="lead" id="lead" aria-label="Manchete"></section>
+  <div class="tools" role="toolbar" aria-label="Filtrar notícias">
+    <button data-f="todas" aria-pressed="true">Todas</button>
+    <button data-f="psicologia" aria-pressed="false">Psicologia</button>
+    <button data-f="pratica" aria-pressed="false">Para a sua prática</button>
+    <button data-f="psicanalise" aria-pressed="false">Psicanálise</button>
+    <button data-f="lgbt" aria-pressed="false">LGBTQIA+</button>
+    <input id="q" type="search" placeholder="Buscar por palavra…" aria-label="Buscar notícias">
+  </div>
+  <div id="feed"></div>
+</main>
+
+<footer class="wrap">Resumos escritos a partir das fontes indicadas em cada notícia; clique no título para ler a matéria original. As notícias ficam aqui por 30 dias.</footer>
+
+<script>
+{
+const CATS={psicologia:'Psicologia',pratica:'Para a sua prática',psicanalise:'Psicanálise',lgbt:'LGBTQIA+'};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'#';
+const parse=d=>{const [y,m,day]=String(d).split('-').map(Number);return new Date(y,(m||1)-1,day||1)};
+const fmt=d=>parse(d).toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'});
+let data={items:[]},filter='todas',query='';
+try{filter=localStorage.getItem('diva-filter')||'todas'}catch(e){}
+
+const card=(it,isNew)=>`<article class="c-${esc(it.cat)}">
+  <span class="tag">${esc(CATS[it.cat]||it.cat)}</span>${isNew?'<span class="new">novo</span>':''}
+  <h4><a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">${esc(it.title)}</a></h4>
+  <p>${esc(it.summary)}</p>
+  <div class="src">${esc(it.source)}</div></article>`;
+
+function renderLead(){
+  const items=data.items;const top=items[0];const el=document.getElementById('lead');
+  if(!top){el.innerHTML='<p class="empty">Nenhuma notícia ainda.</p>';return}
+  const n={};items.forEach(i=>n[i.cat]=(n[i.cat]||0)+1);const max=Math.max(1,...Object.values(n));
+  el.innerHTML=`<div class="c-${esc(top.cat)}"><span class="tag">Manchete · ${esc(CATS[top.cat]||top.cat)}</span>
+    <h2><a href="${esc(safeUrl(top.url))}" target="_blank" rel="noopener">${esc(top.title)}</a></h2>
+    <p>${esc(top.summary)}</p><div class="src">${esc(top.source)} · ${esc(fmt(top.date))}</div></div>
+    <div class="counts" aria-label="Notícias por editoria">${Object.keys(CATS).map(k=>`<div class="count c-${k}">
+      <span>${CATS[k]}</span><div class="bar"><i style="width:${((n[k]||0)/max*100).toFixed(0)}%;background:var(--c)"></i></div><b>${n[k]||0}</b></div>`).join('')}
+      <div class="meta">nos últimos 30 dias</div></div>`;
+}
+
+function renderFeed(){
+  const q=query.trim().toLowerCase();
+  const list=data.items.filter(i=>(filter==='todas'||i.cat===filter)&&(!q||(i.title+' '+i.summary+' '+i.source).toLowerCase().includes(q)));
+  const feed=document.getElementById('feed');
+  if(!list.length){feed.innerHTML='<p class="empty">Nada encontrado com esse filtro.</p>';return}
+  const groups={};list.forEach(i=>(groups[i.date]=groups[i.date]||[]).push(i));
+  feed.innerHTML=Object.keys(groups).sort().reverse().map(d=>`<section class="day"><h3>${esc(fmt(d))}</h3>
+    <div class="list">${groups[d].map(i=>card(i,d===data.updated)).join('')}</div></section>`).join('');
+}
+
+function setFilter(f){
+  filter=(CATS[f]||f==='todas')?f:'todas';
+  document.querySelectorAll('.tools button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.f===filter)));
+  try{localStorage.setItem('diva-filter',filter)}catch(e){}
+  renderFeed();
+}
+
+document.querySelectorAll('.tools button').forEach(b=>b.addEventListener('click',()=>setFilter(b.dataset.f)));
+document.getElementById('q').addEventListener('input',e=>{query=e.target.value;renderFeed()});
+
+fetch('news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{
+  data={updated:String(j.updated||''),items:(Array.isArray(j.items)?j.items:[]).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)))};
+  document.getElementById('meta').textContent=data.updated?'Edição de '+fmt(data.updated):'';
+  renderLead();setFilter(filter);
+}).catch(()=>{
+  document.getElementById('meta').textContent='Não foi possível carregar as notícias agora.';
+  document.getElementById('feed').innerHTML='<p class="empty">Tente recarregar a página em instantes.</p>';
+});
+}
+</script>
+</body>
+</html>
