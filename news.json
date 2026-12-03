@@ -3,6 +3,134 @@
  "items": [
   {
    "cat": "saude",
+   "date": "2026-12-03",
+   "title": "Saúde mental lidera o que trabalhadores esperam do RH em 2027",
+   "summary": "Levantamento da Metadados com 500 pessoas mostra que 48,2% querem ações de saúde mental e bem-estar como principal demanda ao RH; 27,4% lembram das novas exigências sobre riscos psicossociais.",
+   "source": "CartaCapital",
+   "url": "https://www.cartacapital.com.br/do-micro-ao-macro/salario-em-dia-saude-mental-trabalhadores/"
+  },
+  {
+   "cat": "saude",
+   "date": "2026-12-03",
+   "title": "CAPS de Penedo (AL) vai ganhar a primeira sede própria",
+   "summary": "Com cerca de R$ 2,68 milhões, parte do Novo PAC, o município constrói um prédio para o CAPS, que hoje funciona em imóveis alugados e atende cerca de 280 pessoas.",
+   "source": "O Para News",
+   "url": "https://www.oparanews.com.br/index.php/2026/12/03/primeira-sede-propria-do-caps-de-penedo-representa-investimento-inedito-em-saude-mental-no-municipio/"
+  },
+  {
+   "cat": "saudegeral",
+   "date": "2026-12-03",
+   "title": "Estado do Rio: Cremerj cassa registro de OS que atrasou salários de médicos",
+   "summary": "O Instituto Ideas, que administrava o Hospital Estadual Alberto Torres e a UPA Colubandê, em São Gonçalo, fica impedido de prestar serviços médicos no estado por não quitar pagamentos de maio e junho.",
+   "source": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/saude/2026/12/03/cremerj-cancela-registro-de-organizacao-social-por-falta-de-pagamento.html"
+  },
+  {
+   "cat": "livros",
+   "date": "2026-12-03",
+   "title": "Miriam Leitão lança o romance distópico “A dança de Elisa”",
+   "summary": "Pela Intrínseca, o livro imagina um Estado que, a pretexto de proteger as mulheres, suprime seus direitos. Lançamento em BH nesta quinta, 3/12, às 19h, na Livraria Leitura do Pátio Savassi.",
+   "source": "Estado de Minas",
+   "url": "https://www.em.com.br/cultura/2026/12/7548287-miriam-leitao-lanca-o-romance-distopico-a-danca-de-elisa-em-bh.html"
+  },
+  {
+   "cat": "psicologia",
+   "date": "2026-12-02",
+   "title": "Estudo com 302 cérebros compara marcas epigenéticas do TEPT e da depressão",
+   "summary": "Publicado na Cell Reports, o trabalho da Universidade do Texas encontrou padrões distintos de metilação do DNA para cada transtorno, com um sinal específico do TEPT em mulheres; os autores lembram que o estudo é correlacional.",
+   "source": "PsyPost",
+   "url": "https://www.psypost.org/scientists-examined-302-human-brains-to-answer-a-basic-question-about-ptsd-and-depression/"
+  },
+  {
+   "cat": "saudegeral",
+   "date": "2026-12-02",
+   "title": "Anvisa aprova novo remédio para um tipo de câncer de pulmão",
+   "summary": "O sevabertinibe (Hyrnuo), da Bayer, é indicado para câncer de pulmão de células não pequenas avançado com alteração no gene HER2.",
+   "source": "Tribuna do Sertão / O Globo",
+   "url": "https://www.tribunadosertao.com.br/vida-e-saude/2026/12/02/1035160-anvisa-aprova-novo-remedio-para-cancer-de-pulmao-entenda"
+  },
+  {
+   "cat": "saudegeral",
+   "date": "2026-12-02",
+   "title": "Alerj aprova R$ 250 milhões para a saúde dos 92 municípios do Rio",
+   "summary": "Os repasses, de R$ 1 milhão a R$ 20 milhões por cidade, saem da economia da Assembleia e devem ser usados no SUS; o projeto ainda depende de sanção do governador em exercício.",
+   "source": "Manchete Rio",
+   "url": "https://mancheterio.com.br/alerj-aprova-r-250-milhoes-para-reforcar-a-saude-nos-municipios-do-rio/"
+  },
+  {
+   "cat": "psicanalise",
+   "date": "2026-12-02",
+   "title": "Observatório Psicanalítico da Febrapsi publica o Sódepois de novembro",
+   "summary": "O editorial mensal reúne ensaios sobre crise climática, racismo e ações afirmativas nas instituições psicanalíticas, maioridade penal, polarização e escuta analítica.",
+   "source": "Observatório Psicanalítico (Febrapsi)",
+   "url": "https://observatoriopsicanalitico.substack.com/p/sodepois-79-novembro2026"
+  },
+  {
+   "cat": "lgbt",
+   "date": "2026-12-02",
+   "title": "STF derruba lei do Maranhão que deixava pais vetarem aulas sobre gênero",
+   "summary": "Por maioria, com voto do relator Gilmar Mendes, a Corte julgou inconstitucional a norma questionada pela Aliança Nacional LGBTI+ e pela ABRAFH.",
+   "source": "O Hoje",
+   "url": "https://ohoje.com/2026/12/02/stf-derruba-lei-do-maranhao-que-permitia-a-pais-vetar-aulas-sobre-genero-e-orientacao-sexual/"
+  },
+  {
+   "cat": "lgbt",
+   "date": "2026-12-02",
+   "title": "Rede Trans Brasil lança o II Censo Trans",
+   "summary": "O levantamento vai mapear o perfil socioeconômico da população trans nos 26 estados e no DF; de 7 a 10/12, em São Paulo, há formação de lideranças para produção de dados.",
+   "source": "Tribuna do Planalto",
+   "url": "https://tribunadoplanalto.com.br/ii-censo-trans-brasil-rede-trans-2026/"
+  },
+  {
+   "cat": "livros",
+   "date": "2026-12-02",
+   "title": "Prêmio LeYa sem vencedor reacende debate sobre prêmios literários",
+   "summary": "Em coluna, Henrique Rodrigues comenta a decisão do júri de não premiar ninguém em 2026, numa edição em que brasileiros eram cerca de dois terços dos inscritos.",
+   "source": "PublishNews",
+   "url": "https://www.publishnews.com.br/materias/2026/12/02/sobre-premios-literarios/"
+  },
+  {
+   "cat": "livros",
+   "date": "2026-12-02",
+   "title": "Jovina Souza lança o livro de poemas “Reviramundo” em Salvador",
+   "summary": "Pela Pallas, a obra trata de memória, identidade e diáspora negra. Lançamento no sábado, 5/12, às 17h, na Livraria LDM do Shopping Bela Vista, com entrada gratuita.",
+   "source": "Bahia Social Vip",
+   "url": "https://bahiasocialvip.com.br/2026/12/escritora-baiana-jovina-souza-lanca-livro-reviramundo-em-salvador/"
+  },
+  {
+   "cat": "livros",
+   "date": "2026-12-02",
+   "title": "“Boca de cachorro louco”, de Kah Dantas, ganha nova edição",
+   "summary": "O romance da autora cearense, pela Moinhos, aborda relações abusivas, manipulação emocional e culpabilização das vítimas.",
+   "source": "Jornal Nota",
+   "url": "https://jornalnota.com.br/2026/12/02/boca-de-cachorro-louco-de-kah-dantas-a-literatura-como-travessia-contra-a-violencia/"
+  },
+  {
+   "cat": "musica",
+   "date": "2026-12-02",
+   "title": "Filme sobre Cássia Eller, com Luisa Arraes, termina as gravações",
+   "summary": "“Cássia – O Filme”, dirigido por Diego Freitas, retrata a carreira da cantora e a luta com Maria Eugênia pelo reconhecimento de sua família; a estreia está prevista para o 2º semestre de 2027.",
+   "source": "Billboard Brasil",
+   "url": "https://billboard.com.br/filme-cassia-eller-luisa-arraes-gravacoes/"
+  },
+  {
+   "cat": "musica",
+   "date": "2026-12-02",
+   "title": "Vini Vercillo lança “Vini II” e fala do que aprendeu com o pai",
+   "summary": "No segundo álbum, o filho de Jorge Vercillo aposta em guitarras com influências de jazz e disco.",
+   "source": "Billboard Brasil",
+   "url": "https://billboard.com.br/vini-vercillo-2o-album-licoes-pai-jorge/"
+  },
+  {
+   "cat": "musica",
+   "date": "2026-12-02",
+   "title": "No Rio, Trem do Samba sai da Central neste sábado",
+   "summary": "A 31ª edição, em 5/12, tem shows a partir das 15h na Central do Brasil, com Velhas Guardas e Marquinhos de Oswaldo Cruz, e trens especiais às 18h24 para três palcos em Oswaldo Cruz.",
+   "source": "ABIH-RJ",
+   "url": "https://abihrj.com.br/noticias/trem-do-samba-2026-central-do-brasil-oswaldo-cruz-5-dezembro"
+  },
+  {
+   "cat": "saude",
    "date": "2026-12-02",
    "title": "SUS vai capacitar profissionais para reconhecer sinais de violência contra mulheres",
    "summary": "Acordo entre os ministérios das Mulheres e da Saúde, o CNMP e o MP de Minas leva ao país uma formação que já treinou mais de 800 profissionais em MG, com foco em acolhimento, escuta qualificada e encaminhamento das vítimas. A ação integra a campanha Alerta Lilás, de prevenção ao feminicídio.",
@@ -138,6 +266,54 @@
    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/vacinacao-contra-hpv-e-ampliada-para-maiores-de-45-com-hiv"
   },
   {
+   "cat": "psicologia",
+   "date": "2026-12-01",
+   "title": "Interfaces cérebro-máquina podem revelar consciência e devolver a comunicação",
+   "summary": "Na Conferência Fapesp, o neuropsicólogo Óscar Gonçalves mostrou como a tecnologia ajuda pacientes com lesões graves, mas lembrou que até um terço das pessoas saudáveis tem dificuldade em usá-la.",
+   "source": "Agência Fapesp",
+   "url": "https://agencia.fapesp.br/interfaces-cerebro-maquina-abrem-caminho-para-devolver-comunicacao-a-pacientes-com-lesoes-cerebrais/59717"
+  },
+  {
+   "cat": "saude",
+   "date": "2026-12-01",
+   "title": "Após proibição das bets, 97% dos apostadores reduziram ou pararam",
+   "summary": "Pesquisa da Unicamp acompanhou 1.500 apostadores: 52,9% pararam, mas quase metade ainda conseguiu apostar. Antes da proibição, 81% tinham dívidas.",
+   "source": "O Tempo / Folhapress",
+   "url": "https://www.otempo.com.br/brasil/2026/12/1/pesquisa-aponta-que-97-dos-apostadores-reduziram-ou-abandonaram-jogos-apos-veto-as-bets"
+  },
+  {
+   "cat": "saudegeral",
+   "date": "2026-12-01",
+   "title": "Pela primeira vez em 40 anos, HIV, aids e mortes caem juntos no Brasil",
+   "summary": "O Boletim Epidemiológico 2026 mostra queda de casos de HIV e aids em 2025; a mortalidade caiu 35% em dez anos e o número de usuários de PrEP mais que triplicou desde 2022.",
+   "source": "Ministério da Saúde",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/pela-primeira-vez-em-40-anos-brasil-registra-queda-em-infeccoes-pelo-hiv-casos-de-aids-e-mortalidade"
+  },
+  {
+   "cat": "saudegeral",
+   "date": "2026-12-01",
+   "title": "Sistema da Fiocruz vai alertar aldeias sobre fumaça e poluição",
+   "summary": "O AlertAr Saúde Indígena prevê com até 120 horas de antecedência a piora do ar em terras indígenas, para que os serviços de saúde se preparem.",
+   "source": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sistema-passa-a-monitorar-fumaca-e-poluicao-em-terras-indigenas"
+  },
+  {
+   "cat": "saudegeral",
+   "date": "2026-12-01",
+   "title": "Estado do Rio: médicos das UPAs estaduais terão corte no plantão",
+   "summary": "Segundo o sindicato, o plantão de 12 horas dos médicos PJ da Fundação Saúde cai de R$ 1.100 para R$ 900, inclusive em UPAs da Baixada Fluminense.",
+   "source": "Brasil em Folhas",
+   "url": "https://brasilemfolhas.com.br/2026/12/medicos-de-upas-estaduais-do-rio-tem-reducao-salarial/"
+  },
+  {
+   "cat": "violencia",
+   "date": "2026-12-01",
+   "title": "MPF abre inquérito sobre falas homofóbicas de ator em “A Fazenda”",
+   "summary": "A Procuradoria Federal dos Direitos do Cidadão apura, após denúncias de telespectadores, condutas de Sérgio Hondjakoff no reality, incluindo homofobia e racismo.",
+   "source": "Gay1",
+   "url": "https://gay1.com.br/2026/12/mpf-abre-inquerito-contra-sergio-hondjakoff-apos-acusacoes-de-homofobia-e-assedio-em-a-fazenda-18.html"
+  },
+  {
    "cat": "saude",
    "date": "2026-12-01",
    "title": "Carambeí (PR) recebe R$ 2,59 milhões do Novo PAC para construir CAPS",
@@ -266,6 +442,14 @@
    "url": "https://tribunademinas.com.br/noticias/cultura/28-11-2026/gilberto-gil-descarta-abandonar-a-musica-apos-turne-tempo-rei-ate-o-fim-da-vida.html"
   },
   {
+   "cat": "pratica",
+   "date": "2026-11-27",
+   "title": "CFP entrega o Prêmio Virgínia Bicudo de psicologia antirracista em 10/12",
+   "summary": "A cerimônia da 4ª edição premia dez trabalhos, a partir das 17h na Maloca da UnB, em Brasília, com transmissão pelo YouTube do CFP.",
+   "source": "Conselho Federal de Psicologia",
+   "url": "https://site.cfp.org.br/cfp-realiza-cerimonia-de-premiacao-do-iv-premio-profissional-virginia-bicudo-em-10-de-dezembro/"
+  },
+  {
    "cat": "psicanalise",
    "date": "2026-11-27",
    "title": "Mariano Horenstein lança “O divã e a bússola” em Fortaleza",
@@ -312,14 +496,6 @@
    "summary": "A 31ª Parada, em Copacabana, apresentou um estandarte que une a luta dos povos originários à diversidade sexual e de gênero. O ato também cobrou que direitos garantidos pelo STF virem lei.",
    "source": "Tribuna do Planalto",
    "url": "https://tribunadoplanalto.com.br/?p=118921"
-  },
-  {
-   "cat": "psicanalise",
-   "date": "2026-11-21",
-   "title": "Livro sobre psicanálise e desejo é apresentado na Feira da Literatura Piauiense",
-   "summary": "Alexandra Teodoro e Cândido Neto conversam sobre “Eva e a Maçã: Psicanálise e o Desejo do Inconsciente” em 25/11, às 17h, no Sesc Cajuína, em Teresina.",
-   "source": "Portal AZ",
-   "url": "https://www.portalaz.com.br/noticia/entretenimento/100006/livro-sobre-psicanalise-e-desejo-sera-apresentado-na-felipi-2026/"
   },
   {
    "cat": "livros",
@@ -384,22 +560,6 @@
    "summary": "O Comitê Judicial do Privy Council, em Londres, decidiu por unanimidade que as leis eram inconstitucionais, encerrando a ação do ativista Jason Jones.",
    "source": "TheGayUK",
    "url": "https://www.thegayuk.com/lgbtq-news-11-november-2026/"
-  },
-  {
-   "cat": "psicanalise",
-   "date": "2026-11-11",
-   "title": "Andréa Brunetto lança livro no Encontro Nacional de Psicanálise, em Bonito (MS)",
-   "summary": "Pela editora Aller, a psicanalista campo-grandense aproxima a psicanálise lacaniana de outra tradição intelectual pouco vista ao seu lado.",
-   "source": "Correio do Estado",
-   "url": "https://correiodoestado.com.br/correio-b/2026/11/11/andrea-brunetto-lanca-seu-novo-livro-durante-o-encontro-nacional-de-psicanalise-em-bonito.html"
-  },
-  {
-   "cat": "psicanalise",
-   "date": "2026-11-10",
-   "title": "Psicanalista lança livro sobre etarismo e envelhecimento feminino",
-   "summary": "Em “Subjetividades Envelhescentes”, Ana Cassia Fruett discute corpo, pressão estética e a ‘crononormatividade’; o lançamento foi em 13/11, em Fortaleza.",
-   "source": "Portal Terra da Luz",
-   "url": "https://portalterradaluz.com.br/principal/literatura-psicanalista-lanca-livro-sobre-etarismo-e-envelhecimento/"
   },
   {
    "cat": "saude",
