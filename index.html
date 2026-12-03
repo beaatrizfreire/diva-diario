@@ -59,6 +59,9 @@ article p{margin:0 0 10px;font-size:15px}
 .src{font-size:13px;color:var(--soft)}
 .new{font-size:12px;font-weight:600;margin-left:8px;padding:2px 8px;border-radius:10px;background:var(--c);color:var(--bg)}
 .empty{padding:40px 0;color:var(--soft)}
+mark{background:light-dark(#ffe58a,#6b5200);color:inherit;border-radius:3px;padding:0 1px}
+.found{margin:18px 0 0;color:var(--soft);font-size:14px}
+.found button{font:inherit;color:var(--psi);background:none;border:0;padding:0 4px;min-height:32px;cursor:pointer;text-decoration:underline}
 footer{padding:36px 0 48px;color:var(--soft);font-size:14px}
 @media(max-width:700px){.lead{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:no-preference){article{animation:in .35s ease both}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
@@ -87,8 +90,9 @@ footer{padding:36px 0 48px;color:var(--soft);font-size:14px}
     <button data-f="violencia" aria-pressed="false">Crimes e LGBTfobia</button>
     <button data-f="livros" aria-pressed="false">Livros e literatura</button>
     <button data-f="musica" aria-pressed="false">Música brasileira</button>
-    <input id="q" type="search" placeholder="Buscar por palavra…" aria-label="Buscar notícias">
+    <input id="q" type="search" placeholder="Buscar por palavra… (atalho: /)" aria-label="Buscar notícias">
   </div>
+  <p class="found" id="found" aria-live="polite" hidden></p>
   <div id="feed"></div>
 </main>
 
@@ -102,6 +106,20 @@ const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'#';
 const parse=d=>{const [y,m,day]=String(d).split('-').map(Number);return new Date(y,(m||1)-1,day||1)};
 const fmt=d=>parse(d).toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'});
 let data={items:[]},filter='todas',query='';
+// Busca: ignora acentos e maiúsculas; várias palavras = todas precisam aparecer
+const fold=s=>String(s??'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const terms=()=>fold(query).split(/\s+/).filter(Boolean);
+const matches=(i,ts)=>{const h=fold([i.title,i.summary,i.source,CATS[i.cat]||i.cat].join(' '));return ts.every(t=>h.includes(t))};
+const hl=(text,ts)=>{
+  text=String(text??'');if(!ts.length)return esc(text);
+  let norm='';const map=[];
+  for(let k=0;k<text.length;k++){const f=fold(text[k]);for(const ch of f){norm+=ch;map.push(k)}}
+  const on=new Array(text.length).fill(false);
+  ts.forEach(t=>{let p=norm.indexOf(t);while(p>-1){for(let j=p;j<p+t.length;j++)on[map[j]]=true;p=norm.indexOf(t,p+t.length)}});
+  let out='',open=false;
+  for(let k=0;k<text.length;k++){if(on[k]&&!open){out+='<mark>';open=true}else if(!on[k]&&open){out+='</mark>';open=false}out+=esc(text[k])}
+  return out+(open?'</mark>':'');
+};
 let favs={};
 try{favs=JSON.parse(localStorage.getItem('diva-favs')||'{}')||{}}catch(e){favs={}}
 const saveFavs=()=>{try{localStorage.setItem('diva-favs',JSON.stringify(favs))}catch(e){}};
@@ -110,11 +128,11 @@ const starBtn=it=>`<button class="star" data-url="${esc(it.url)}" aria-pressed="
 const updFavCount=()=>{const el=document.getElementById('favn');if(el)el.textContent=Object.keys(favs).length};
 try{filter=localStorage.getItem('diva-filter')||'todas'}catch(e){}
 
-const card=(it,isNew)=>`<article class="c-${esc(it.cat)}">${starBtn(it)}
+const card=(it,isNew,ts=[])=>`<article class="c-${esc(it.cat)}">${starBtn(it)}
   <span class="tag">${esc(CATS[it.cat]||it.cat)}</span>${isNew?'<span class="new">novo</span>':''}
-  <h4><a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">${esc(it.title)}</a></h4>
-  <p>${esc(it.summary)}</p>
-  <div class="src">${esc(it.source)}</div></article>`;
+  <h4><a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">${hl(it.title,ts)}</a></h4>
+  <p>${hl(it.summary,ts)}</p>
+  <div class="src">${hl(it.source,ts)}</div></article>`;
 
 function renderLead(){
   const items=data.items;const top=items[0];const el=document.getElementById('lead');
@@ -129,14 +147,21 @@ function renderLead(){
 }
 
 function renderFeed(){
-  const q=query.trim().toLowerCase();
+  const ts=terms();
   const src=filter==='favoritos'?Object.values(favs).sort((a,b)=>String(b.date).localeCompare(String(a.date))):data.items;
-  const list=src.filter(i=>(filter==='todas'||filter==='favoritos'||i.cat===filter)&&(!q||(i.title+' '+i.summary+' '+i.source).toLowerCase().includes(q)));
-  const feed=document.getElementById('feed');
-  if(!list.length){feed.innerHTML=filter==='favoritos'&&!q?'<p class="empty">Você ainda não salvou nenhuma notícia. Toque na estrela ☆ de uma notícia para guardá-la aqui. Os favoritos ficam salvos mesmo depois que a notícia sai da página.</p>':'<p class="empty">Nada encontrado com esse filtro.</p>';return}
+  const list=src.filter(i=>(filter==='todas'||filter==='favoritos'||i.cat===filter)&&(!ts.length||matches(i,ts)));
+  const feed=document.getElementById('feed'),found=document.getElementById('found');
+  if(ts.length){
+    const where=filter==='todas'?'':filter==='favoritos'?' nos favoritos':' em '+(CATS[filter]||filter);
+    const n=list.length;
+    found.innerHTML=`${n?n+(n===1?' notícia encontrada':' notícias encontradas'):'Nenhuma notícia encontrada'} para “${esc(query.trim())}”${where}. <button type="button" id="clearq">Limpar busca</button>`+
+      (!n&&filter!=='todas'?` <button type="button" id="allq">Buscar em todas</button>`:'');
+    found.hidden=false;
+  }else{found.hidden=true;found.innerHTML=''}
+  if(!list.length){feed.innerHTML=filter==='favoritos'&&!ts.length?'<p class="empty">Você ainda não salvou nenhuma notícia. Toque na estrela ☆ de uma notícia para guardá-la aqui. Os favoritos ficam salvos mesmo depois que a notícia sai da página.</p>':'<p class="empty">Nada encontrado com esse filtro.</p>';return}
   const groups={};list.forEach(i=>(groups[i.date]=groups[i.date]||[]).push(i));
   feed.innerHTML=Object.keys(groups).sort().reverse().map(d=>`<section class="day"><h3>${esc(fmt(d))}</h3>
-    <div class="list">${groups[d].map(i=>card(i,d===data.updated)).join('')}</div></section>`).join('');
+    <div class="list">${groups[d].map(i=>card(i,d===data.updated,ts)).join('')}</div></section>`).join('');
 }
 
 function setFilter(f){
@@ -147,7 +172,18 @@ function setFilter(f){
 }
 
 document.querySelectorAll('.tools button').forEach(b=>b.addEventListener('click',()=>setFilter(b.dataset.f)));
-document.getElementById('q').addEventListener('input',e=>{query=e.target.value;renderFeed()});
+const qEl=document.getElementById('q');
+const setQuery=v=>{query=v;qEl.value=v;
+  try{const u=new URL(location.href);v.trim()?u.searchParams.set('q',v.trim()):u.searchParams.delete('q');history.replaceState(null,'',u)}catch(e){}
+  renderFeed()};
+qEl.addEventListener('input',e=>setQuery(e.target.value));
+qEl.addEventListener('keydown',e=>{if(e.key==='Escape'&&qEl.value){e.preventDefault();setQuery('')}});
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName||'')){e.preventDefault();qEl.focus();qEl.select()}});
+document.getElementById('found').addEventListener('click',e=>{
+  if(e.target.id==='clearq'){setQuery('');qEl.focus()}
+  else if(e.target.id==='allq')setFilter('todas');
+});
+try{const q0=new URLSearchParams(location.search).get('q');if(q0){query=q0;qEl.value=q0}}catch(e){}
 document.addEventListener('click',e=>{
   const b=e.target.closest('.star');if(!b)return;
   const u=b.dataset.url;
