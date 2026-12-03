@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "items": [
+  {
+   "cat": "saude",
+   "date": "2026-12-02",
+   "title": "SUS vai capacitar profissionais para reconhecer sinais de violência contra mulheres",
+   "summary": "Acordo entre os ministérios das Mulheres e da Saúde, o CNMP e o MP de Minas leva ao país uma formação que já treinou mais de 800 profissionais em MG, com foco em acolhimento, escuta qualificada e encaminhamento das vítimas. A ação integra a campanha Alerta Lilás, de prevenção ao feminicídio.",
+   "source": "O Tempo",
+   "url": "https://otempo.com.br/brasil/2026/12/2/profissionais-de-saude-serao-treinados-para-reconhecer-sinais-de-violencia-contra-mulheres"
+  },
   {
    "cat": "saude",
    "date": "2026-12-02",
@@ -75,6 +83,54 @@
   },
   {
    "cat": "saude",
+   "date": "2026-12-02",
+   "title": "Oito em cada dez trabalhadores do varejo relatam angústia ou desânimo",
+   "summary": "Levantamento da Vidalink mostra o varejo como o setor com pior bem-estar entre os quatro pesquisados, com piora em relação a 2025, pouco sono satisfatório e alta vulnerabilidade financeira às vésperas do Natal.",
+   "source": "Blog Mirian Gasparin",
+   "url": "https://miriangasparin.com.br/2026/12/as-vesperas-do-natal-80-dos-trabalhadores-do-varejo-relatam-sentimentos-negativos"
+  },
+  {
+   "cat": "psicologia",
+   "date": "2026-12-02",
+   "title": "Estudo em 16 países liga escolaridade a melhor memória na meia-idade",
+   "summary": "Pesquisa publicada na revista Intelligence observa que gerações mais recentes têm memória melhor na meia-idade em boa parte do mundo, com a educação como fator mais consistente; nos EUA, saúde, renda e sintomas depressivos ajudam a explicar a queda. O Brasil não está na amostra.",
+   "source": "PsyPost",
+   "url": "https://www.psypost.org/midlife-memory-is-improving-across-much-of-the-world-but-a-16-country-study-hints-at-why-americans-are-falling-behind/"
+  },
+  {
+   "cat": "pratica",
+   "date": "2026-12-02",
+   "title": "CRP-MG leva a Uberaba debate sobre NR-1 e riscos psicossociais",
+   "summary": "A segunda edição do encontro “NR-1 além da norma” reuniu mais de cem pessoas, entre psicólogas e profissionais de gestão de riscos, para discutir a organização do trabalho diante da norma atualizada.",
+   "source": "CRP-MG",
+   "url": "https://crp04.org.br/crp-mg-promove-evento-em-uberaba-sobre-nr-1/"
+  },
+  {
+   "cat": "lgbt",
+   "date": "2026-12-02",
+   "title": "Na Corte Interamericana, Brasil admite violações no caso de Luiza Melinho",
+   "summary": "Em julgamento inédito, o Estado reconheceu em parte ter falhado com a mulher trans a quem o SUS negou a cirurgia de afirmação de gênero, mas negou violação do direito à saúde. A sentença é esperada para 2027, e as organizações pedem mudanças no atendimento à população trans no SUS.",
+   "source": "Agência Diadorim",
+   "url": "https://adiadorim.org/reportagens/2026/12/brasil-admite-violacoes-contra-mulher-trans-em-julgamento-inedito-na-corte-interamericana-de-direitos-humanos/"
+  },
+  {
+   "cat": "violencia",
+   "date": "2026-12-02",
+   "title": "TRF-3 mantém condenação de vereador de Rio Preto por homotransfobia",
+   "summary": "Por 2 votos a 1, a 11ª Turma entendeu que a postagem do vereador Anderson Branco tinha conteúdo discriminatório e não estava protegida pela imunidade parlamentar. A pena, de dois anos e três meses em regime aberto, foi trocada por serviços à comunidade e multa.",
+   "source": "Gazeta de Rio Preto",
+   "url": "https://www.gazetaderiopreto.com.br/trf-3-mantem-condenacao-de-branco-por-homotransfobia/"
+  },
+  {
+   "cat": "musica",
+   "date": "2026-12-02",
+   "title": "Martinho da Vila lança “Criações 88” com inédita de Jorge Ben Jor",
+   "summary": "O disco saiu no Dia Nacional do Samba, pela Sony Music, e traz “José”, primeira composição inédita de Jorge Ben Jor em oito anos.",
+   "source": "Billboard Brasil",
+   "url": "https://billboard.com.br/martinho-da-vila-jorge-ben-jor-inedita-8-anos/"
+  },
+  {
+   "cat": "saude",
    "date": "2026-12-01",
    "title": "Carambeí (PR) recebe R$ 2,59 milhões do Novo PAC para construir CAPS",
    "summary": "O repasse federal vai bancar uma unidade CAPS I e ampliar o atendimento especializado em saúde mental no município.",
@@ -99,6 +155,62 @@
   },
   {
    "cat": "saude",
+   "date": "2026-12-01",
+   "title": "Estigma contra pessoas com HIV persiste e afeta a saúde mental",
+   "summary": "O Índice de Estigma 2025, do UNAIDS Brasil, ouviu 1.275 pessoas em sete capitais: mais da metade já sofreu discriminação pelo diagnóstico, e muitas relatam sintomas de ansiedade e depressão depois dele. O medo do julgamento também afasta parte delas da testagem e dos serviços de saúde.",
+   "source": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/preconceito-contra-pessoas-com-hiv-persiste-no-brasil-diz-pesquisa"
+  },
+  {
+   "cat": "psicologia",
+   "date": "2026-12-01",
+   "title": "Por que tanta gente adia a hora de dormir mesmo cansada",
+   "summary": "A chamada procrastinação do sono aparece ligada ao estresse do dia, à sensação de que a noite é o único tempo livre e ao uso de telas na cama; a matéria retoma pesquisa da Universidade de Utrecht que associou menor autorregulação a dormir mais tarde.",
+   "source": "Brasil 247",
+   "url": "https://www.brasil247.com/tendencias/2026/12/01/psicologos-explicam-por-que-tantas-pessoas-adiam-a-hora-de-dormir-mesmo-sentindo-cansaco"
+  },
+  {
+   "cat": "pratica",
+   "date": "2026-12-01",
+   "title": "Transpetro: locais de prova já podem ser consultados",
+   "summary": "As provas objetivas são no domingo, 6 de dezembro; os portões abrem às 8h, fecham às 9h e a prova começa às 9h30. Endereço e sala estão no Cartão de Confirmação, no portal da Fundação Cesgranrio.",
+   "source": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-transpetro-2026-cartao-de-confirmacao/"
+  },
+  {
+   "cat": "psicanalise",
+   "date": "2026-12-01",
+   "title": "“Entrenós” reúne sete autores em torno do pensamento de Lacan",
+   "summary": "O livro, da editora Ex-Libris, será lançado em 11 de dezembro, das 18h30 às 22h, na Livraria da Vila da Rua Fradique Coutinho, em São Paulo, com mesa de debate entre os autores.",
+   "source": "Canal Tadeu Ramos",
+   "url": "https://www.canaltadeuramos.com.br/2026/12/entrenos-sete-autores-pensamento-de-lacan-livraria-da-vila.html"
+  },
+  {
+   "cat": "livros",
+   "date": "2026-12-01",
+   "title": "Bienal do Livro de Pernambuco anuncia tema e datas de 2027",
+   "summary": "Com o tema “Os nossos caminhos de utopia — entre Taperoá e Macondo”, voltado à América Latina, a Bienal acontece de 1º a 10 de outubro de 2027 no Centro de Convenções, em Olinda.",
+   "source": "PublishNews",
+   "url": "https://www.publishnews.com.br/materias/2026/12/01/bienal-do-livro-de-pernambuco-2027/"
+  },
+  {
+   "cat": "livros",
+   "date": "2026-12-01",
+   "title": "Brasil é o mercado de audiolivros que mais cresce no mundo, diz Audible",
+   "summary": "Segundo a retrospectiva anual da plataforma, as horas ouvidas no país subiram 78% em 2026, o maior crescimento global, embora EUA, Alemanha e Reino Unido ainda liderem em volume.",
+   "source": "PublishNews",
+   "url": "https://www.publishnews.com.br/materias/2026/12/01/audiolivros-no-brasil-2026/"
+  },
+  {
+   "cat": "musica",
+   "date": "2026-12-01",
+   "title": "Canção “Doze” homenageia Ná Ozzetti e Suzana Salles",
+   "summary": "Single de Marina Melo e Marcelo Segreto, com participação de Luiz Tatit e Zélia Duncan e cordas do Quarteto Risco, celebra as duas vozes da Vanguarda Paulista, que fazem aniversário em 12 de dezembro.",
+   "source": "Billboard Brasil",
+   "url": "https://billboard.com.br/vanguarda-paulista-doze-na-ozzetti-suzana-salles/"
+  },
+  {
+   "cat": "saude",
    "date": "2026-11-29",
    "title": "Política de saúde indígena passa a incluir cuidado em saúde mental",
    "summary": "A política foi refeita junto aos conselhos indígenas e, pela primeira vez, contempla a saúde mental. A mesma edição destaca pesquisa sobre burnout: em muitas empresas, dois em cada três funcionários nem sabem que existe programa de saúde mental.",
@@ -112,6 +224,14 @@
    "summary": "Encontro gratuito da comissão de psicologia do trabalho do Conselho Regional da Bahia, em 3 de dezembro às 19h30, sobre os efeitos da jornada na saúde mental.",
    "source": "Psinopse Semanal",
    "url": "https://psinopse.substack.com/p/psinopse-semanal-saude-mental-9fe"
+  },
+  {
+   "cat": "musica",
+   "date": "2026-11-28",
+   "title": "Gilberto Gil lança box da turnê “Tempo Rei” e diz que segue na música",
+   "summary": "Aos 84 anos, Gil lançou em São Paulo uma caixa com quatro vinis da turnê e afirmou que vai reduzir o ritmo, mas não parar. Em 9 de dezembro, ele recebe o título de doutor honoris causa da USP.",
+   "source": "Tribuna de Minas (Estadão Conteúdo)",
+   "url": "https://tribunademinas.com.br/noticias/cultura/28-11-2026/gilberto-gil-descarta-abandonar-a-musica-apos-turne-tempo-rei-ate-o-fim-da-vida.html"
   },
   {
    "cat": "psicanalise",
@@ -136,6 +256,14 @@
    "summary": "Contagem (MG) prorrogou até 3/12 as inscrições para 5 vagas com inicial de R$ 6.009,99; a Fundação Liberato (RS) estendeu o prazo até 18/12, com vencimento de R$ 10.370,94; e a CETESB (SP) está com inscrições abertas, prova em 21/02.",
    "source": "Psicologia Nova",
    "url": "https://psicologianova.com.br/noticia/concurso-seedf-10604-vagas-e-psicologia-no-cargo-de-gestor-em-politicas-publicas-e-gestao-educacional"
+  },
+  {
+   "cat": "musica",
+   "date": "2026-11-25",
+   "title": "Liniker se despede do álbum “Caju” na Arena Fonte Nova",
+   "summary": "O show de encerramento da era “Caju” será em 18 de dezembro, na Arena Fonte Nova, em Salvador.",
+   "source": "Alô Alô Bahia",
+   "url": "https://aloalobahia.com/noticias/2026/11/25/liniker-se-despede-do-album-caju-com-show-na-fonte-nova-em-salvador-em-dezembro/"
   },
   {
    "cat": "pratica",
@@ -194,20 +322,20 @@
    "url": "https://ubirataonline.com.br/homem-denunciado-pelo-mppr-por-crimes-de-transfobia-e-homicidio-praticados-em-onibus-biarticulado-em-curitiba-em-2024-e-condenado-a-37-anos-de-prisao/"
   },
   {
-   "cat": "pratica",
-   "date": "2026-11-16",
-   "title": "CRP-05 (RJ) abre concurso público com banca FGV",
-   "summary": "As inscrições vão até as 16h de 17 de dezembro, apenas pelo site da FGV, e a taxa deve ser paga até 18/12.",
-   "source": "FGV Conhecimento",
-   "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-01-2026-abertura-do-concurso-publico-crp-05.pdf"
-  },
-  {
    "cat": "violencia",
    "date": "2026-11-13",
    "title": "Polícia do Paraná indicia homem por áudios homofóbicos e transfóbicos",
    "summary": "A investigação, concluída em Marilena (noroeste do estado), apurou ataques de ódio compartilhados em um grupo de aplicativo de mensagens.",
    "source": "Agora Litoral",
    "url": "https://agoralitoral.com.br/2026/11/13/policia-civil-indicia-homem-por-homofobia-e-transfobia-no-parana/"
+  },
+  {
+   "cat": "pratica",
+   "date": "2026-11-12",
+   "title": "CRP-05 (RJ) abre concurso público com banca FGV",
+   "summary": "São 37 vagas imediatas, a maioria para psicólogo, com salários de R$ 3.077,42 a R$ 7.313,35 (CLT). Inscrições até as 16h de 17 de dezembro, só pelo site da FGV.",
+   "source": "Diário do Rio",
+   "url": "https://diariodorio.com/economia/mercado-de-trabalho/2026/11/12/conselhor-regional-de-psicologia-abre-concurso-com-37-vagas.html"
   },
   {
    "cat": "musica",
@@ -256,30 +384,6 @@
    "summary": "O governo prometeu corrigir orientações de aconselhamento para jovens após críticas de organizações LGBTQ+, um caso que toca diretamente a ética da psicologia.",
    "source": "TheGayUK",
    "url": "https://www.thegayuk.com/lgbtq-news-8-november-2026/"
-  },
-  {
-   "cat": "musica",
-   "date": "2026-11-05",
-   "title": "Ana Carolina celebra 25 anos de carreira com a turnê “25 Anas”",
-   "summary": "A cantora percorre o país revisitando uma das trajetórias mais marcantes da MPB; em BH, o show foi no Arena Hall.",
-   "source": "CDL FM",
-   "url": "https://cdlfm.com.br/shows-em-bh-em-novembro-2026/"
-  },
-  {
-   "cat": "violencia",
-   "date": "2026-11-03",
-   "title": "Projeto no Senado quer criar o crime de LGBTIcídio",
-   "summary": "O PL 5.481/2026, da senadora Soraya Thronicke, propõe um tipo penal próprio para assassinatos motivados por orientação sexual ou identidade de gênero; uma petição pública pede a aprovação.",
-   "source": "Change.org (petição)",
-   "url": "https://www.change.org/p/aprovem-o-pl-5481-2026-para-tipificar-lgbtc%C3%ADdio-como-crime"
-  },
-  {
-   "cat": "psicologia",
-   "date": "2026-11-02",
-   "title": "Saúde mental vira a principal preocupação de saúde dos brasileiros",
-   "summary": "No Monitor da Saúde 2026 da Ipsos, 58% dos entrevistados no Brasil citam o tema, seis pontos a mais que em 2025 e acima da média global de 48%; mulheres e jovens relatam mais estresse.",
-   "source": "Comunhão",
-   "url": "https://comunhao.com.br/saude-mental-58-brasileiros-ipsos/"
   }
  ]
 }
