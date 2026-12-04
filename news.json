@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "items": [
+  {
+   "cat": "psicologia",
+   "date": "2026-12-04",
+   "title": "Universitários extrovertidos e menos ansiosos cuidam melhor da própria saúde",
+   "summary": "Pesquisa do Centro de Pesquisa e Inovação em Saúde Mental (CISM/USP) com mais de 2 mil estudantes brasileiros associou extroversão e baixo neuroticismo a hábitos mais saudáveis; estudantes LGBTQIAPN+, de menor renda e que trabalham tiveram piores índices, e os autores defendem ações de saúde mental com foco na vida social.",
+   "source": "Agência FAPESP",
+   "url": "https://agencia.fapesp.br/jovens-extrovertidos-tendem-a-manter-estilo-de-vida-mais-saudavel-na-universidade/59746"
+  },
   {
    "cat": "saude",
    "date": "2026-12-03",
@@ -32,6 +40,126 @@
    "summary": "Pela Intrínseca, o livro imagina um Estado que, a pretexto de proteger as mulheres, suprime seus direitos. Lançamento em BH nesta quinta, 3/12, às 19h, na Livraria Leitura do Pátio Savassi.",
    "source": "Estado de Minas",
    "url": "https://www.em.com.br/cultura/2026/12/7548287-miriam-leitao-lanca-o-romance-distopico-a-danca-de-elisa-em-bh.html"
+  },
+  {
+   "cat": "psicologia",
+   "date": "2026-12-03",
+   "title": "Treino de velocidade de raciocínio com reforço pode adiar diagnóstico de demência",
+   "summary": "Acompanhamento de 20 anos de cerca de 2 mil idosos do estudo ACTIVE, nos EUA, encontrou risco 25% menor de demência entre quem fez treino computadorizado de velocidade de processamento com sessões de reforço; os autores apontam limitações, como análises não previstas no plano original.",
+   "source": "PsyPost",
+   "url": "https://www.psypost.org/cognitive-processing-speed-training-may-have-the-potential-to-delay-dementia/"
+  },
+  {
+   "cat": "saudegeral",
+   "date": "2026-12-03",
+   "title": "No Rio, hospitais oferecem exame gratuito de pele neste sábado",
+   "summary": "No mutirão do Dezembro Laranja, sábado (5), das 9h às 15h, sem agendamento, dermatologistas avaliam manchas suspeitas na Santa Casa (Centro), no Hospital Pedro Ernesto (Vila Isabel), no Hospital Central do Exército (Benfica) e no Antônio Pedro, em Niterói; basta levar documento.",
+   "source": "Manchete Rio",
+   "url": "https://mancheterio.com.br/mutirao-oferece-exames-gratuitos-para-identificar-cancer-de-pele-neste-sabado/"
+  },
+  {
+   "cat": "saudegeral",
+   "date": "2026-12-03",
+   "title": "Estado do Rio está entre as áreas com alta de casos graves de covid-19",
+   "summary": "Boletim InfoGripe da Fiocruz aponta aumento de casos graves no DF e em dez estados, incluindo o Rio, onde a alta é puxada por covid-19, influenza A e metapneumovírus; a orientação é manter a vacinação em dia, com reforço semestral para idosos e imunossuprimidos.",
+   "source": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/saude/2026/12/03/casos-graves-de-covid-19-aumentam-em-dez-estados-e-no-df-diz-fiocruz.html"
+  },
+  {
+   "cat": "saudegeral",
+   "date": "2026-12-03",
+   "title": "Mais Médicos Especialistas passa de 2 mil profissionais no SUS",
+   "summary": "O programa chegou a 2.036 especialistas em 425 municípios, acima da meta de 2026; 72% atuam fora das capitais, com destaque para anestesiologia, cirurgia e ginecologia.",
+   "source": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/mais-medicos-especialistas-ultrapassa-a-meta-de-2-mil-profissionais-em-2026-e-amplia-o-acesso-da-populacao-a-saude"
+  },
+  {
+   "cat": "pratica",
+   "date": "2026-12-03",
+   "title": "NR-1: norma de riscos psicossociais vale, mas sem multas, enquanto STF busca acordo",
+   "summary": "Em vigor desde maio, a exigência de avaliar estresse, sobrecarga e assédio no trabalho está com as sanções suspensas por decisão do STF, e o caso deve ser resolvido por conciliação com a AGU, ainda sem data.",
+   "source": "Conjur",
+   "url": "https://conjur.com.br/2026-dez-03/nr-1-cria-novo-ambiente-de-trabalho-e-um-imbroglio-no-stf/"
+  },
+  {
+   "cat": "pratica",
+   "date": "2026-12-03",
+   "title": "CRPs do Nordeste propõem encontro nacional para melhorar o atendimento à categoria",
+   "summary": "No XII Foned, em São Luís, o CRP-03 (BA) sugeriu reunir as equipes de atendimento de todo o Sistema Conselhos; o fórum também tratou de valorização profissional e de uma rede de comunicação contra a desinformação.",
+   "source": "CRP-03",
+   "url": "https://www.crp03.org.br/crp-03-propoe-encontro-nacional-para-aprimorar-o-atendimento-a-categoria-no-xii-foned/"
+  },
+  {
+   "cat": "psicanalise",
+   "date": "2026-12-03",
+   "title": "Sociedade de Mato Grosso do Sul lança livro sobre psicanálise e sexualidade",
+   "summary": "“Psicanálise e sexualidade: variações do afeto”, projeto da SPMS com apoio da Febrapsi, foi lançado em encontro que encerrou as atividades científicas do ano.",
+   "source": "Febrapsi",
+   "url": "https://febrapsi.org/publicacoes/noticias/projeto-apoiado-pela-febrapsi-resulta-no-lancamento-de-livro-sobre-psicanalise-e-sexualidade/"
+  },
+  {
+   "cat": "psicanalise",
+   "date": "2026-12-03",
+   "title": "Anna Freud, pioneira da psicanálise infantil, faria 131 anos",
+   "summary": "Texto da Febrapsi lembra a obra “O Ego e os Mecanismos de Defesa” e o trabalho com crianças separadas das famílias durante a Segunda Guerra.",
+   "source": "Febrapsi",
+   "url": "https://febrapsi.org/publicacoes/noticias/anna-freud-131-anos-do-nascimento-de-uma-pioneira-da-psicanalise-infantil/"
+  },
+  {
+   "cat": "lgbt",
+   "date": "2026-12-03",
+   "title": "Comissão de Anistia analisa reparação a travestis e lésbicas perseguidas",
+   "summary": "Pedido da Antra e da ABGLT, em pauta nesta sexta (4), quer que o Estado reconheça como perseguição política operações policiais como Rondão, Sapatão e Tarântula, peça desculpas e adote medidas de reparação e memória.",
+   "source": "CartaCapital",
+   "url": "https://www.cartacapital.com.br/justica/comissao-de-anistia-vai-analisar-pedido-de-reparacao-a-travestis-e-lesbicas-perseguidas-pela-ditadura/"
+  },
+  {
+   "cat": "lgbt",
+   "date": "2026-12-03",
+   "title": "Idosos LGBT+ enfrentam invisibilidade em casas de repouso, mostra tese da USP",
+   "summary": "Na pesquisa, 80% dos profissionais de instituições de longa permanência disseram nunca ter recebido formação sobre diversidade sexual e de gênero, e residentes relataram esconder quem são por medo.",
+   "source": "Jornal da USP",
+   "url": "https://jornal.usp.br/ciencias/invisibilidade-e-discriminacao-a-experiencia-de-idosos-lgbt-em-instituicoes-de-longa-permanencia/"
+  },
+  {
+   "cat": "violencia",
+   "date": "2026-12-03",
+   "title": "Polícia indicia vereadora de Londrina por transfobia contra Tifanny Abreu",
+   "summary": "Para a Polícia Civil, falas em entrevistas fora da tribuna ultrapassaram a imunidade parlamentar; o inquérito foi enviado à Justiça e será analisado pelo Ministério Público.",
+   "source": "Portal Verdade",
+   "url": "https://portalverdade.com.br/policia-indicia-vereadora-de-londrina-por-transfobia-contra-atleta-tifanny-abreu/"
+  },
+  {
+   "cat": "violencia",
+   "date": "2026-12-03",
+   "title": "TJDFT mantém condenação de homem por ofensa transfóbica a inquilina",
+   "summary": "Por unanimidade, a Justiça do DF confirmou a pena por injúria preconceituosa em Sobradinho, convertida em medida restritiva de direitos, e indenização de ao menos R$ 1 mil à vítima.",
+   "source": "NC News",
+   "url": "https://ncnews.com.br/2026/12/03/homem-condenado-transfobia-inquilina/"
+  },
+  {
+   "cat": "livros",
+   "date": "2026-12-03",
+   "title": "Festa do Livro da USP tem vendas em alta, e psicanálise está entre os destaques",
+   "summary": "Com cerca de 50 mil visitantes, a feira teve crescimento de vendas na Edusp, Unesp, Autêntica, Editora 34 e Ubu; entre os mais vendidos da Autêntica estão títulos de psicanálise e romantasia.",
+   "source": "PublishNews",
+   "url": "https://www.publishnews.com.br/materias/2026/12/03/balanco-festa-do-livro-da-usp/"
+  },
+  {
+   "cat": "livros",
+   "date": "2026-12-03",
+   "title": "“Ressalga”, de Bethânia Pires Amaro, vai virar obra audiovisual",
+   "summary": "Os direitos do romance, publicado pela Record e já na quarta edição, foram comprados pela produtora de Aly Muritiba, diretor de “Barba ensopada de sangue”.",
+   "source": "PublishNews",
+   "url": "https://publishnews.com.br/materias/2026/12/03/bethania-pires-amaro-vende-os-direitos-de-ressalga-para-aly-muritiba"
+  },
+  {
+   "cat": "musica",
+   "date": "2026-12-03",
+   "title": "Tiago Barbosa volta de Paris para homenagear Milton em São Paulo",
+   "summary": "O cantor interpreta clássicos de Milton com a Orquestra Sinfônica Villa-Lobos no concerto beneficente do Natal Solidário, nesta quinta (3), no Teatro Sérgio Cardoso.",
+   "source": "Rolling Stone Brasil",
+   "url": "https://rollingstone.com.br/musica/tiago-barbosa-da-pausa-em-espetaculo-em-paris-para-homenagear-milton-nascimento-em-concerto-beneficente"
   },
   {
    "cat": "psicologia",
@@ -266,6 +394,46 @@
    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/vacinacao-contra-hpv-e-ampliada-para-maiores-de-45-com-hiv"
   },
   {
+   "cat": "saude",
+   "date": "2026-12-02",
+   "title": "Assú (RN) inaugura CAPS com capacidade para mil atendimentos por mês",
+   "summary": "O novo Centro de Atenção Psicossocial, que homenageia a psicóloga Fabiana Maia Veras, recebeu cerca de R$ 2 milhões em investimento e é inaugurado nesta sexta-feira (4), às 18h.",
+   "source": "Blog do Barreto",
+   "url": "https://blogdobarreto.com.br/assu-inaugura-novo-caps-com-capacidade-para-mil-atendimentos-mensais-e-homenageia-psicologa-fabiana-maia-veras/"
+  },
+  {
+   "cat": "saude",
+   "date": "2026-12-02",
+   "title": "Fiocruz e Opas debatem como a imprensa fala de saúde mental",
+   "summary": "Seminário nacional e internacional em Brasília discutiu o papel da mídia no estigma, a comunicação ética sobre prevenção do suicídio com foco em esperança e recuperação, e a cobertura de violências contra mulheres. Em sofrimento, o CVV atende pelo 188.",
+   "source": "Fiocruz Brasília",
+   "url": "https://www.fiocruzbrasilia.fiocruz.br/especialistas-discutem-desafios-da-comunicacao-sobre-saude-mental-em-seminario-da-fiocruz-brasilia-e-opas/"
+  },
+  {
+   "cat": "lgbt",
+   "date": "2026-12-02",
+   "title": "TSE pune fraude à cota de gênero e reafirma direito à autodeclaração",
+   "summary": "Ao manter a cassação de uma chapa em Araucária (PR) por usar um homem cis na cota feminina, o tribunal reafirmou que a autodeclaração de gênero vale, só podendo ser questionada diante de provas concretas de fraude.",
+   "source": "Antra",
+   "url": "https://antrabrasil.org/2026/12/02/tse-identifica-fraude-autodeterminacao-reafirma-protecao-juridica-trans/"
+  },
+  {
+   "cat": "livros",
+   "date": "2026-12-02",
+   "title": "Livro investiga a morte de Jango, 50 anos depois",
+   "summary": "Em “As duas mortes de Jango” (Matrix), João Goulart Filho e o jornalista Alex Solnik reúnem documentos e depoimentos sobre a suspeita de que o ex-presidente tenha sido assassinado no exílio.",
+   "source": "Deu Bom Brasília",
+   "url": "https://www.deubombrasilia.com.br/post/filho-de-joao-goulart-e-jornalista-alex-solnik-lancam-livro-sobre-a-morte-do-ex-presidente-nesta-quarta-feira-2-em-brasilia/"
+  },
+  {
+   "cat": "musica",
+   "date": "2026-12-02",
+   "title": "Milton Nascimento recebe título de doutor honoris causa da UFRJ",
+   "summary": "A cerimônia foi na Maternidade Escola da UFRJ, em Laranjeiras, no Rio, onde Bituca nasceu em 1942.",
+   "source": "MidiaNews (CNN Brasil)",
+   "url": "https://midianews.com.br/variedades/milton-nascimento-recebe-titulo-de-doutor-honoris-causa-pela-ufrj/535602"
+  },
+  {
    "cat": "psicologia",
    "date": "2026-12-01",
    "title": "Interfaces cérebro-máquina podem revelar consciência e devolver a comunicação",
@@ -400,6 +568,46 @@
    "summary": "A campanha Recrutando Anjos começa a valer em 180 dias, com ações educativas em escolas, unidades de saúde e no pré-natal. Bares e restaurantes terão de afixar cartazes ensinando a desengasgar.",
    "source": "Agência Brasil",
    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-tera-campanha-permanente-para-prevenir-casos-de-engasgo"
+  },
+  {
+   "cat": "saudegeral",
+   "date": "2026-12-01",
+   "title": "Em Duque de Caxias, armadilhas ajudam a vigiar o mosquito da dengue",
+   "summary": "A prefeitura está levando ovitrampas a Cidade dos Meninos, Bar dos Cavaleiros, Parque Duque e Olavo Bilac para monitorar o Aedes aegypti, mas lembra que eliminar água parada continua essencial; o Disque Dengue atende no WhatsApp (21) 2342-1810.",
+   "source": "Site da Baixada",
+   "url": "https://sitedabaixada.com.br/saude/2026/12/01/duque-de-caxias-instala-armadilhas-para-monitoramento-do-mosquito-aedes-aegypti/"
+  },
+  {
+   "cat": "saudegeral",
+   "date": "2026-12-01",
+   "title": "Conitec recomenda não incluir no SUS o injetável que previne o HIV",
+   "summary": "Por 10 votos a 3, a comissão foi contra incorporar o cabotegravir, citando o preço e o impacto no orçamento; a decisão final cabe ao Ministério da Saúde, que ainda pode renegociar com o fabricante.",
+   "source": "TV Sim Brasil",
+   "url": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/01/conitec-recomenda-nao-incorporar-cabotegravir-sus"
+  },
+  {
+   "cat": "saudegeral",
+   "date": "2026-12-01",
+   "title": "SUS avalia remédio para câncer de mama HER2+ metastático; consulta vai até 7/12",
+   "summary": "A Conitec analisa incorporar o trastuzumabe deruxtecana, e pacientes, familiares e profissionais podem opinar no Portal Brasil Participativo até 7 de dezembro.",
+   "source": "Diário do Pará",
+   "url": "https://diariodopara.com.br/dr-responde/sus-avalia-oferecer-novo-medicamento-para-pacientes-com-cancer-de-mama-metastatico/"
+  },
+  {
+   "cat": "psicanalise",
+   "date": "2026-12-01",
+   "title": "Febrapsi lança site do 31º Congresso Brasileiro de Psicanálise",
+   "summary": "O congresso será de 20 a 23 de outubro de 2027, em Recife, com o tema “O futuro da nossa ilusão”, nos 100 anos de “O futuro de uma ilusão”, de Freud; inscrições e hospedagem já estão no site.",
+   "source": "Febrapsi",
+   "url": "https://febrapsi.org/publicacoes/noticias/febrapsi-lanca-o-site-oficial-do-31o-congresso-brasileiro-de-psicanalise/"
+  },
+  {
+   "cat": "musica",
+   "date": "2026-12-01",
+   "title": "Augusta Barna lança “O Dia do Peso Pesado”, disco teatral entre MPB, rock e blues",
+   "summary": "A primeira parte do terceiro álbum da mineira sai nesta sexta (4); o show de lançamento é em 20 de dezembro, às 19h, no Sesc Palladium, em Belo Horizonte.",
+   "source": "O Tempo",
+   "url": "https://www.otempo.com.br/entretenimento/2026/12/1/augusta-barna-lanca-o-dia-do-peso-pesado-em-novo-disco-mineira-assume-teatralidade-como-metodo"
   },
   {
    "cat": "saudegeral",
