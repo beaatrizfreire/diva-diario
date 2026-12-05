@@ -1,6 +1,150 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "items": [
+  {
+   "cat": "pratica",
+   "date": "2026-12-04",
+   "title": "Piso de R$ 100 por sessão em planos e aplicativos avança no Senado",
+   "summary": "A relatora deu parecer favorável para transformar em projeto de lei a sugestão que cria um valor mínimo de R$ 100 por sessão de até 50 minutos paga por operadoras e plataformas, sem descontos de comissões. O texto ainda precisa ser pautado e aprovado na Comissão de Direitos Humanos; o CFP pede apoio na consulta do e-Cidadania.",
+   "source": "Conselho Federal de Psicologia",
+   "url": "https://site.cfp.org.br/mobilizacao-abre-caminho-no-senado-federal-para-projeto-de-lei-que-regulamenta-atendimentos-psicologicos-em-planos-de-saude-e-aplicativos/"
+  },
+  {
+   "cat": "saude",
+   "date": "2026-12-04",
+   "title": "Ministério da Saúde reafirma a política antimanicomial no Judiciário",
+   "summary": "Encontro nacional na Fiocruz Brasília resultou num memorial com 38 propostas para tirar dos hospitais de custódia pessoas com transtornos mentais em conflito com a lei, com cuidado pela RAPS, moradia, renda e um pacto nacional de desinstitucionalização.",
+   "source": "AtualMT",
+   "url": "https://atualmt.com.br/2026/12/04/ministerio-da-saude-reforca-politica-antimanicomial-e-cuidado-em-liberdade"
+  },
+  {
+   "cat": "psicologia",
+   "date": "2026-12-04",
+   "title": "Duas semanas sem ChatGPT reduziram a solidão, sugere experimento",
+   "summary": "Em teste com 625 usuários nos EUA, quem ficou 14 dias sem assistentes de IA relatou um pouco menos de solidão e mais contato presencial, efeito que durou após a volta ao uso. O estudo, liderado por Stanford, ainda não foi revisado por pares.",
+   "source": "PsyPost",
+   "url": "https://www.psypost.org/a-two-week-break-from-chatgpt-reduces-loneliness-and-boosts-in-person-socializing-stanford-led-experiment-finds/"
+  },
+  {
+   "cat": "saudegeral",
+   "date": "2026-12-04",
+   "title": "Estado do Rio confirma segunda morte por mpox em 2026",
+   "summary": "Segundo a Secretaria de Estado de Saúde, já são 634 casos confirmados no ano, com circulação dos clados Ib e IIb. A vacina é indicada para pessoas que vivem com HIV, usuários de PrEP e contatos próximos avaliados pela vigilância.",
+   "source": "Diário do Rio",
+   "url": "https://diariodorio.com/saude/2026/12/04/rio-registra-segunda-morte-por-mpox-em-2026-casos-confirmados-chegam-a-634.html"
+  },
+  {
+   "cat": "pratica",
+   "date": "2026-12-04",
+   "title": "Frente parlamentar da Psicologia no Paraná se reúne na segunda (7)",
+   "summary": "A frente da Assembleia Legislativa vai discutir a psicologia jurídica no TJ-PR e emendas de R$ 16 milhões ao orçamento de 2027, como R$ 10 milhões para cargos de psicólogo na Secretaria de Saúde. A reunião é às 9h30, no auditório da Alep, em Curitiba.",
+   "source": "O Paraná",
+   "url": "https://oparana.com.br/politica/frente-parlamentar-em-defesa-da-psicologia-se-reune-na-proxima-segunda-feira-7"
+  },
+  {
+   "cat": "psicanalise",
+   "date": "2026-12-04",
+   "title": "No Rio, coletânea propõe uma psicanálise não patriarcal",
+   "summary": "Organizado por Beatriz Gang Mizrahi e Patricia Serfaty (Appris), o livro reúne 11 artigos sobre misoginia, masculinidades, racismo e cisgeneridade na clínica. O lançamento foi na sexta (4), na Livraria Janela do Shopping da Gávea.",
+   "source": "Aurora Cultural",
+   "url": "https://auroracultural.com/noticias/livros/psicanalise-nao-patriarcal-guia-debate-sobre-poder-e-clinica/"
+  },
+  {
+   "cat": "psicanalise",
+   "date": "2026-12-04",
+   "title": "Professora da UFF lança livro sobre alienação e separação na clínica",
+   "summary": "Em “O desejo do sujeito é o desejo do Outro”, a psicanalista Nilda Sirelli parte de Freud e Lacan para discutir a constituição do sujeito. O lançamento aconteceu no I Encontro de Psicanálise da UFF em Rio das Ostras (RJ).",
+   "source": "Aurora Cultural",
+   "url": "https://auroracultural.com/noticias/livros/livro-de-psicanalise-analisa-como-o-outro-molda-o-desejo/"
+  },
+  {
+   "cat": "psicanalise",
+   "date": "2026-12-04",
+   "title": "Febrapsi conversa com Heloísa Ditolvo sobre arte e afeto",
+   "summary": "No vídeo, a psicanalista da SBPSP, que coordena há mais de 20 anos um grupo de estudos sobre Shakespeare, fala de como a arte nos ajuda a nomear emoções, de amor e ódio, solidão e da capacidade de sonhar. A segunda parte sai em breve.",
+   "source": "Febrapsi",
+   "url": "https://febrapsi.org/publicacoes/noticias/arte-afeto-e-psicanalise-um-dialogo-com-heloisa-ditolvo-parte-1/"
+  },
+  {
+   "cat": "lgbt",
+   "date": "2026-12-04",
+   "title": "Comissão de Anistia reconhece perseguição a LGBTQIA+ na ditadura",
+   "summary": "A pedido da Antra e da ABGLT, o órgão concedeu anistia política coletiva e abriu caminho para um pedido formal de desculpas do Estado e para reparações individuais a sobreviventes de operações policiais como a Tarântula.",
+   "source": "O Povo / Agência Brasil",
+   "url": "https://www.opovo.com.br/noticias/brasil/2026/12/04/comissao-de-anistia-reconhece-perseguicao-a-populacao-lgbt-na-ditadura.html"
+  },
+  {
+   "cat": "lgbt",
+   "date": "2026-12-04",
+   "title": "Seminário em Natal debate o atendimento de pessoas trans no SUS",
+   "summary": "O III TRANSvivendo o SUS, neste domingo (7), no Instituto Ágora da UFRN, discute o desrespeito ao nome social nas UBS e sedia o primeiro encontro dos ambulatórios trans do Rio Grande do Norte.",
+   "source": "Saiba Mais",
+   "url": "https://saibamais.jor.br/2026/12/transvivendo-o-sus-discute-desafios-da-saude-de-pessoas-trans-no-rn"
+  },
+  {
+   "cat": "violencia",
+   "date": "2026-12-04",
+   "title": "TST mantém condenação de cooperativa por homofobia contra engenheiro",
+   "summary": "A 1ª Turma confirmou que a empresa responde pelo assédio homofóbico sofrido pelo funcionário, que chegou a se afastar por ansiedade, mas reduziu a indenização de R$ 100 mil para R$ 10 mil.",
+   "source": "ND Mais",
+   "url": "https://ndmais.com.br/justica/engenheiro-homofobia-cooperativa-vence-tst-indenizacao-cai-100-mil-10-mil/"
+  },
+  {
+   "cat": "livros",
+   "date": "2026-12-04",
+   "title": "Editoras do Norte e Nordeste quase não aparecem nos grandes prêmios",
+   "summary": "Levantamento de Yara Fers, da editora Arpillera, mostra que 85,7% das posições de destaque no Jabuti, no São Paulo de Literatura e no Biblioteca Nacional (2022–2026) foram de editoras do Sudeste; Norte e Nordeste somam 3,2%.",
+   "source": "PublishNews",
+   "url": "https://www.publishnews.com.br/materias/2026/12/04/grandes-premios-literarios-brasileiros/"
+  },
+  {
+   "cat": "livros",
+   "date": "2026-12-04",
+   "title": "Cortez estreia selo jovem adulto com romance sobre Gaza",
+   "summary": "“A menina que queimava livros em Gaza”, de Marcia Camargos, abre o novo selo da editora. O lançamento é neste sábado (5), das 11h às 14h, na Livraria das Perdizes, em São Paulo.",
+   "source": "PublishNews",
+   "url": "https://www.publishnews.com.br/materias/2026/12/04/cortez-jovem-gaza/"
+  },
+  {
+   "cat": "livros",
+   "date": "2026-12-04",
+   "title": "Curitiba recebe a 9ª Flibi, festa literária gratuita da Biblioteca do Paraná",
+   "summary": "De 7 a 12 de dezembro, a Biblioteca Pública do Paraná homenageia o poeta Marcos Prado, com mesas sobre poesia, ficção brasileira, mercado editorial e psicanálise, além da programação infantil Flibinha.",
+   "source": "PublishNews",
+   "url": "https://www.publishnews.com.br/materias/2026/12/04/biblioteca-parana-flibi/"
+  },
+  {
+   "cat": "musica",
+   "date": "2026-12-04",
+   "title": "Chico, Gil e Caetano voltam a gravar juntos",
+   "summary": "Os três registraram no Rio uma nova versão de “Soy loco por ti, América” para o disco-tributo ao poeta e letrista baiano José Carlos Capinan, do Selo Circus, ainda sem data de lançamento.",
+   "source": "Diário do Grande ABC",
+   "url": "https://www.dgabc.com.br/Noticia/4372517/encontro-historico-chico-gil-e-caetano-gravam-classico-tropicalista"
+  },
+  {
+   "cat": "musica",
+   "date": "2026-12-04",
+   "title": "Gaby Amarantos abre série de releituras de Chico Buarque",
+   "summary": "Sua versão de “O que será (À flor da pele)” sai na segunda (7), às 21h30, com a estreia de “Leve Chico” no Canal Curta!. A Biscoito Fino lança um single por semana, com Péricles, Dora Morelenbaum e Zeca Veloso a seguir.",
+   "source": "Billboard Brasil",
+   "url": "https://billboard.com.br/gaby-amarantos-o-que-sera-chico/"
+  },
+  {
+   "cat": "musica",
+   "date": "2026-12-04",
+   "title": "Gilberto Gil é atração do Planeta Brasil 2027, em BH",
+   "summary": "O festival será em 15 e 16 de maio de 2027, em Belo Horizonte, com local a definir. É a primeira vez de Gil no evento; a venda de ingressos começa em 10 de dezembro.",
+   "source": "Billboard Brasil",
+   "url": "https://billboard.com.br/gilberto-gil-planeta-brasil-2027/"
+  },
+  {
+   "cat": "musica",
+   "date": "2026-12-04",
+   "title": "Dadona estreia em disco com “Radiante”",
+   "summary": "A cantora e professora de canto paulista lança um álbum de dez faixas que mistura MPB, ijexá, afrobeat e neo soul, construído com loops e percussão vocal, e que vem acompanhado de um baralho ilustrado.",
+   "source": "Billboard Brasil",
+   "url": "https://billboard.com.br/dadona-radiante-album-de-estreia/"
+  },
   {
    "cat": "psicologia",
    "date": "2026-12-04",
@@ -8,6 +152,14 @@
    "summary": "Pesquisa do Centro de Pesquisa e Inovação em Saúde Mental (CISM/USP) com mais de 2 mil estudantes brasileiros associou extroversão e baixo neuroticismo a hábitos mais saudáveis; estudantes LGBTQIAPN+, de menor renda e que trabalham tiveram piores índices, e os autores defendem ações de saúde mental com foco na vida social.",
    "source": "Agência FAPESP",
    "url": "https://agencia.fapesp.br/jovens-extrovertidos-tendem-a-manter-estilo-de-vida-mais-saudavel-na-universidade/59746"
+  },
+  {
+   "cat": "saudegeral",
+   "date": "2026-12-03",
+   "title": "HIV cai no país, mas cresce 2,4% entre as mulheres",
+   "summary": "Dados do Ministério da Saúde mostram que os novos casos em mulheres subiram para 10.518 em 2025, enquanto caíram entre os homens; elas ainda são só 7% dos usuários de PrEP no SUS.",
+   "source": "O Hoje",
+   "url": "https://ohoje.com/2026/12/03/casos-de-hiv-aumentam-24-entre-mulheres-apesar-de-queda-no-pais/"
   },
   {
    "cat": "saude",
@@ -160,6 +312,38 @@
    "summary": "O cantor interpreta clássicos de Milton com a Orquestra Sinfônica Villa-Lobos no concerto beneficente do Natal Solidário, nesta quinta (3), no Teatro Sérgio Cardoso.",
    "source": "Rolling Stone Brasil",
    "url": "https://rollingstone.com.br/musica/tiago-barbosa-da-pausa-em-espetaculo-em-paris-para-homenagear-milton-nascimento-em-concerto-beneficente"
+  },
+  {
+   "cat": "saude",
+   "date": "2026-12-02",
+   "title": "MP do Ceará premia ações de saúde mental e prevenção ao suicídio",
+   "summary": "O encontro estadual, na sexta (4), em Fortaleza, fechou o ano dos programas Previne e Vidas Preservadas, presentes nos 184 municípios do estado, com o Troféu Laços de Vida a equipes de prevenção. Quem precisar de apoio pode ligar para o CVV, no 188.",
+   "source": "Repórter Ceará",
+   "url": "https://reporterceara.com.br/2026/12/02/mpce-promove-encontro-estadual-sobre-prevencao-a-violencia-nas-escolas-e-combate-ao-suicidio-nesta-sexta-4/"
+  },
+  {
+   "cat": "psicologia",
+   "date": "2026-12-02",
+   "title": "Esportes coletivos aparecem ligados a menos sintomas de depressão",
+   "summary": "Estudo com 79 mil universitários chineses, na General Psychiatry, associou basquete e vôlei a menos sintomas de ansiedade e depressão do que caminhada ou ioga; por ser um retrato de um só momento, não prova causa.",
+   "source": "Exame",
+   "url": "https://exame.com/ciencia/qual-esporte-e-o-melhor-remedio-para-a-saude-mental-novo-estudo-tem-a-resposta/"
+  },
+  {
+   "cat": "saudegeral",
+   "date": "2026-12-02",
+   "title": "Conitec avalia sensor de glicose e protocolo de PEP ao HIV",
+   "summary": "Na reunião de 2 a 4 de dezembro, a comissão analisou o monitoramento contínuo de glicose para diabetes tipo 1, PCR rápido para sepse e atualizações de protocolos de profilaxia pós-exposição ao HIV, pré-eclâmpsia e câncer de pulmão.",
+   "source": "Biored Brasil",
+   "url": "https://www.bioredbrasil.com.br/novos-tratamentos-no-sus-veja-o-que-a-conitec-vai-avaliar-em-dezembo/"
+  },
+  {
+   "cat": "violencia",
+   "date": "2026-12-02",
+   "title": "TJSC mantém condenação de estudante por figurinha homofóbica",
+   "summary": "A Turma Recursal confirmou que o estudante de medicina de Caçador (SC) deve indenizar um colega por enviar em grupo de WhatsApp uma figurinha que proibia a bandeira LGBTQIA+, mas reduziu o valor para R$ 5 mil.",
+   "source": "Diário de Justiça",
+   "url": "https://diariodejustica.com.br/noticias/estudante-e-condenado-apos-mandar-figurinha-homofobica-em-grupo-de-whatsapp"
   },
   {
    "cat": "psicologia",
