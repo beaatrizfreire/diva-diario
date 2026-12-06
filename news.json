@@ -1,6 +1,134 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "items": [
+  {
+   "cat": "psicologia",
+   "date": "2026-12-05",
+   "title": "Na UFPR, dose baixa de ayahuasca enfraqueceu memórias de medo em ratos",
+   "summary": "Pesquisadoras da Universidade Federal do Paraná viram que uma única dose baixa de ayahuasca diminuiu a reação de medo de ratos a uma lembrança aversiva e aumentou as conexões entre neurônios do hipocampo e do córtex pré-frontal. Por enquanto o resultado vale só para animais machos; a equipe não testou pessoas nem o tratamento do TEPT.",
+   "source": "PsyPost",
+   "url": "https://www.psypost.org/single-low-dose-of-ayahuasca-weakens-recalled-fear-memories-and-increases-synaptic-connections-in-rats/"
+  },
+  {
+   "cat": "saude",
+   "date": "2026-12-05",
+   "title": "Em Natal, a taxa de suicídio mais que dobrou entre 2011 e 2025",
+   "summary": "Levantamento preliminar do Hospital Universitário Onofre Lopes (UFRN) aponta alta de 3,33 para 6,88 casos por 100 mil habitantes, enquanto a rede de CAPS da cidade não cresce desde 2014; especialistas pedem cuidado antes, durante e depois das crises. Em sofrimento, procure o CVV pelo 188 (gratuito, 24 horas) ou um CAPS.",
+   "source": "Agora RN",
+   "url": "https://agorarn.com.br/saude/taxa-suicidio-natal-dobra-huol/"
+  },
+  {
+   "cat": "saudegeral",
+   "date": "2026-12-05",
+   "title": "Em Nova Iguaçu, implante contraceptivo gratuito já atendeu mais de 10 mil mulheres",
+   "summary": "A prefeitura oferece pelo SUS o Implanon, contraceptivo de longa duração colocado sob a pele do braço. O acesso começa com uma consulta de planejamento reprodutivo, e a inserção é feita em três Clínicas da Família.",
+   "source": "Site da Baixada",
+   "url": "https://sitedabaixada.com.br/saude/2026/12/05/implanon-gratuito-ja-beneficiou-mais-de-10-mil-mulheres-em-nova-iguacu"
+  },
+  {
+   "cat": "saudegeral",
+   "date": "2026-12-05",
+   "title": "Em Duque de Caxias, Hospital Municipal Duque retoma a hidroterapia",
+   "summary": "O centro de fisioterapia do hospital voltou a oferecer exercícios na água a cerca de 50 pacientes encaminhados por médicos, com sessões de força, equilíbrio e mobilidade três vezes por semana.",
+   "source": "Site da Baixada",
+   "url": "https://sitedabaixada.com.br/saude/2026/12/05/hospital-municipal-duque-retoma-servico-de-hidroterapia-em-duque-de-caxias"
+  },
+  {
+   "cat": "lgbt",
+   "date": "2026-12-05",
+   "title": "Duda Salabert pressiona por acesso ao lenacapavir no SUS",
+   "summary": "Reportagem do Unaids mostra a campanha da deputada para que o Brasil tenha a injeção semestral que previne o HIV; o projeto dela declara o remédio de interesse público. Preço alto e a exclusão do país do acordo de genéricos são os principais entraves.",
+   "source": "Agência Aids",
+   "url": "https://agenciaaids.com.br/noticias/unaids-nenhuma-patente-vale-mais-do-que-uma-vida-os-esforcos-de-duda-salabert-para-tornar-a-inovacao-em-hiv-acessivel/"
+  },
+  {
+   "cat": "violencia",
+   "date": "2026-12-05",
+   "title": "Comanda com ofensa homofóbica vira caso de polícia em Porto Velho",
+   "summary": "Dois clientes de um restaurante na capital de Rondônia encontraram uma expressão discriminatória impressa na conta e registraram ocorrência como racismo, crime ao qual a homotransfobia é equiparada. O restaurante pediu desculpas e diz ter tomado medidas contra o funcionário.",
+   "source": "NC News",
+   "url": "https://ncnews.com.br/2026/12/05/restaurante-e-denunciado-por-homofobia"
+  },
+  {
+   "cat": "livros",
+   "date": "2026-12-05",
+   "title": "Juliana Ribeiro conta a infância de Clementina de Jesus em livro infantil",
+   "summary": "A cantora baiana estreia na literatura infantil com “CleMenina e o Brilho Dourado”, nos 125 anos de Clementina, com a história ambientada no quilombo em Valença (RJ) onde ela cresceu. O lançamento foi no sábado (5), no espaço Caramurê, em Salvador.",
+   "source": "Portal MF",
+   "url": "https://portalmf.com.br/index.php/2026/12/05/juliana-ribeiro-lanca-seu-primeiro-livro-infantil/"
+  },
+  {
+   "cat": "musica",
+   "date": "2026-12-05",
+   "title": "Emílio Santiago faria 80 anos e ganha homenagem no rádio",
+   "summary": "A Rádio Cultura Brasil dedica a programação deste domingo (6) ao cantor: Chat MPB às 12h, entrevista de arquivo às 18h e seleção comentada às 20h, em 77,9 MHz em São Paulo, no site ou no app Cultura Play.",
+   "source": "Billboard Brasil",
+   "url": "https://billboard.com.br/emilio-santiago-80-anos-radio-cultura-brasil/"
+  },
+  {
+   "cat": "musica",
+   "date": "2026-12-05",
+   "title": "Johnny Hooker faz balanço do ano do primeiro Grammy Latino",
+   "summary": "O pernambucano fala do prêmio conquistado com a parceria com Ney Matogrosso, do cansaço do ano, de cuidar de si e da decisão de não financiar mais os próprios discos; ele tocou no Primavera Sound São Paulo no sábado (5).",
+   "source": "Billboard Brasil",
+   "url": "https://billboard.com.br/johnny-hooker-entrevista-grammy-latino-primavera/"
+  },
+  {
+   "cat": "musica",
+   "date": "2026-12-05",
+   "title": "Pedro Emílio fecha o ano com segundo disco e indicação ao Grammy Latino",
+   "summary": "O cantor baiano fala de “Vende-se Lembrança”, álbum sobre memória afetiva com participação de Luedji Luna, que concorreu a melhor álbum de MPB, e dos planos de levar os shows a novos palcos em 2027.",
+   "source": "Billboard Brasil",
+   "url": "https://billboard.com.br/pedro-emilio-2026-segundo-disco-grammy-latino/"
+  },
+  {
+   "cat": "psicologia",
+   "date": "2026-12-05",
+   "title": "Antidepressivo usado pelo pai antes da gravidez não prejudica o metabolismo dos filhos",
+   "summary": "Estudo dinamarquês no BMJ com cerca de 1,4 milhão de crianças viu que o pequeno aumento de risco metabólico sumiu nas análises mais rigorosas; os autores o atribuem ao adoecimento mental do pai, não ao remédio.",
+   "source": "PsyPost",
+   "url": "https://www.psypost.org/large-new-study-finds-little-evidence-that-fathers-antidepressants-harm-childrens-metabolic-health/"
+  },
+  {
+   "cat": "saudegeral",
+   "date": "2026-12-04",
+   "title": "Ministério da Saúde certifica 12 estados e 104 municípios contra a transmissão vertical",
+   "summary": "Estados e municípios foram reconhecidos pelos avanços contra a transmissão de HIV, sífilis, hepatite B e HTLV de mãe para bebê — a primeira vez com HTLV na avaliação. A cidade do Rio está entre as capitais certificadas.",
+   "source": "Ministério da Saúde",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-certifica-12-estados-e-104-municipios-por-avancos-na-eliminacao-da-transmissao-vertical-de-infeccoes"
+  },
+  {
+   "cat": "saudegeral",
+   "date": "2026-12-04",
+   "title": "Agência da OMS classifica a maconha fumada como provavelmente cancerígena",
+   "summary": "Na primeira avaliação formal do tema, a Iarc pôs a cannabis fumada no grupo 2A, com base em evidências limitadas para câncer de testículo e em dados de laboratório. A classificação não mede risco individual e não vale para formas não fumadas.",
+   "source": "Gazeta do Povo",
+   "url": "https://www.gazetadopovo.com.br/mundo/estudo-da-oms-associa-o-habito-de-fumar-maconha-a-risco-provavel-de-cancer/"
+  },
+  {
+   "cat": "pratica",
+   "date": "2026-12-04",
+   "title": "FAMESP (Botucatu-SP) abre seleção para psicólogo hospitalar",
+   "summary": "Vaga CLT de psicólogo hospitalar com salário de R$ 4.482,05 por 40 horas semanais, mais benefícios. Inscrições de 8 a 17 de dezembro no site da FAMESP (taxa de R$ 110); prova em 22/12.",
+   "source": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-processos-seletivos-para-medicos-e-psicologos"
+  },
+  {
+   "cat": "pratica",
+   "date": "2026-12-04",
+   "title": "Imbuia (SC) abre concurso com vagas para psicólogo na saúde e no SUAS",
+   "summary": "Há uma vaga para psicólogo da saúde e uma no SUAS, mais cadastro de reserva na educação, com 40 horas semanais. Salários do concurso de R$ 1.800 a R$ 7.362,28 (valor do cargo no edital); inscrições até 4 de janeiro de 2027.",
+   "source": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-imbuia-sc-abre-concurso-com-11-vagas-e-salarios-de-ate-7362"
+  },
+  {
+   "cat": "musica",
+   "date": "2026-12-04",
+   "title": "CARU transforma conversas com a avó em canção sobre memória",
+   "summary": "A baiana lançou “Aurora (Saudade Que Me Leva)”, com Julia Branco, faixa-título do primeiro disco, previsto para março; a música usa gravações reais da avó, que vive com demência com corpos de Lewy. O clipe estreia em 15 de dezembro.",
+   "source": "Billboard Brasil",
+   "url": "https://billboard.com.br/caru-aurora-saudade-que-me-leva-julia-branco/"
+  },
   {
    "cat": "pratica",
    "date": "2026-12-04",
@@ -152,6 +280,78 @@
    "summary": "Pesquisa do Centro de Pesquisa e Inovação em Saúde Mental (CISM/USP) com mais de 2 mil estudantes brasileiros associou extroversão e baixo neuroticismo a hábitos mais saudáveis; estudantes LGBTQIAPN+, de menor renda e que trabalham tiveram piores índices, e os autores defendem ações de saúde mental com foco na vida social.",
    "source": "Agência FAPESP",
    "url": "https://agencia.fapesp.br/jovens-extrovertidos-tendem-a-manter-estilo-de-vida-mais-saudavel-na-universidade/59746"
+  },
+  {
+   "cat": "saude",
+   "date": "2026-12-03",
+   "title": "Senado aprova inclusão digital de idosos para cuidar da saúde mental",
+   "summary": "O projeto altera o Estatuto da Pessoa Idosa para prever acesso a tecnologias e capacitação no uso delas como forma de preservar a saúde mental e cognitiva. O texto segue para sanção presidencial.",
+   "source": "A Voz do Idoso",
+   "url": "https://avozdoidoso.com.br/politica/senado-aprova-projeto-que-garante-inclusao-digital-de-idosos-para-preservar-saude-mental/"
+  },
+  {
+   "cat": "saudegeral",
+   "date": "2026-12-03",
+   "title": "Estado do Rio: governador eleito escolhe Ricardo Cantarino para a Saúde",
+   "summary": "Douglas Ruas escolheu para a Secretaria Estadual de Saúde um médico com experiência na gestão de grandes hospitais e na Fundação Saúde.",
+   "source": "Manchete Rio",
+   "url": "https://mancheterio.com.br/douglas-ruas-anuncia-medico-ricardo-cantarino-como-novo-secretario-de-saude-do-rj/"
+  },
+  {
+   "cat": "pratica",
+   "date": "2026-12-03",
+   "title": "Fiocruz abre curso gratuito sobre saúde mental de adolescentes e jovens",
+   "summary": "Aperfeiçoamento on-line de 180 horas, com certificado, pela UNA-SUS: 50 mil vagas por ordem de inscrição, abertas até 11 de abril de 2027, para profissionais da saúde, educação e assistência social.",
+   "source": "Brasil em Folhas",
+   "url": "https://brasilemfolhas.com.br/2026/12/fiocruz-e-sus-abrem-curso-gratuito-sobre-saude-mental-de-jovens/"
+  },
+  {
+   "cat": "psicanalise",
+   "date": "2026-12-03",
+   "title": "Psicanalista Jussara Costa estreia coluna semanal no Maringá Post",
+   "summary": "A coluna “Fala, Mente” sai às quintas e trata de ansiedade, envelhecimento, adolescência, redes sociais e relacionamentos a partir de temas do cotidiano.",
+   "source": "Maringá Post",
+   "url": "https://maringapost.com.br/2026/12/03/maringa-post-estreia-coluna-fala-mente-com-a-psicanalista-jussara-costa/"
+  },
+  {
+   "cat": "lgbt",
+   "date": "2026-12-03",
+   "title": "Grindr e Unaids lançam mapa nacional da PrEP",
+   "summary": "No Dezembro Vermelho, a parceria cria no aplicativo um localizador de serviços do SUS que oferecem PrEP e outras formas gratuitas de prevenção ao HIV, com mais de 30 organizações comunitárias.",
+   "source": "Agência Aids",
+   "url": "https://agenciaaids.com.br/noticias/no-dezembro-vermelho-grindr-e-unaids-brasil-ampliam-parceria-para-fortalecer-a-prevencao-do-hiv-e-o-acesso-a-informacao-em-todo-o-pais/"
+  },
+  {
+   "cat": "violencia",
+   "date": "2026-12-03",
+   "title": "MPF pede à PF inquérito sobre falas de diretor de faculdade no ES",
+   "summary": "O MPF entendeu que declarações em vídeo do diretor-geral da Faculdade de Direito de Vitória contra pessoas LGBTQIAPN+ podem configurar crime de discriminação e mandou a Polícia Federal investigar; o diretor nega e pede arquivamento.",
+   "source": "A Gazeta",
+   "url": "https://agazeta.com.br/es/politica/mpf-aciona-pf-para-investigar-falas-de-diretor-de-faculdade-de-direito-no-es-1226"
+  },
+  {
+   "cat": "violencia",
+   "date": "2026-12-03",
+   "title": "TJMG aplica a Lei Maria da Penha para proteger mulher trans",
+   "summary": "O tribunal reformou decisão de Guaxupé e concedeu medidas protetivas a uma mulher trans ameaçada; para o relator, as ofensas ligadas à identidade de gênero mostram motivação de gênero.",
+   "source": "Poços Já",
+   "url": "https://pocosja.com.br/noticia/cidade/2026/12/03/tjmg-medidas-protetivas-mulher-trans-guaxupe/"
+  },
+  {
+   "cat": "livros",
+   "date": "2026-12-03",
+   "title": "48 moradoras de periferias do Rio lançam livros na ABL",
+   "summary": "O projeto Vozes nas Quebradas, do Instituto Odeon, deu formação literária gratuita a mulheres de várias regiões do Rio em 2026; cada uma publicou seu livro, com autógrafos na sexta (4) na Academia Brasileira de Letras.",
+   "source": "Revista Intertelas",
+   "url": "https://revistaintertelas.com/2026/12/03/rapper-advogada-professora-48-mulheres-lancam-seus-livros-na-academia-brasileira-de-letras/"
+  },
+  {
+   "cat": "livros",
+   "date": "2026-12-03",
+   "title": "Especial multimídia celebra os 80 anos de Conceição Evaristo",
+   "summary": "Textos, vídeo, fotos e áudio percorrem a trajetória da escritora e o conceito de escrevivência, além de homenagens como a ópera feita sobre ela e o lançamento de sua obra completa.",
+   "source": "Acessa.com (Agência Brasil)",
+   "url": "https://www.acessa.com/noticias/2026/12/345460-conceicao-evaristo-especial-multimidia-celebra-80-anos-da-escritora.html"
   },
   {
    "cat": "saudegeral",
