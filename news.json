@@ -2,14 +2,6 @@
   "updated": "2026-12-07",
   "items": [
     {
-      "cat": "saude",
-      "date": "2026-12-02",
-      "title": "Professores relatam menos ansiedade nos alunos após restrição ao celular nas escolas",
-      "summary": "Pesquisa do MEC, do Inep e do Instituto Alana ouviu mais de 4 mil docentes sobre o primeiro ano da lei que limita o celular nas escolas. Para 83% deles, a ansiedade dos estudantes diminuiu, e 86% dizem que a medida reduziu conflitos e cyberbullying.",
-      "source": "Agência Gov",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/pesquisa-aponta-impactos-positivos-da-restricao-do-uso-de-celulares-nas-escolas"
-    },
-    {
       "cat": "lgbt",
       "date": "2026-12-07",
       "title": "Diadorim: projetos contra direitos LGBTQIA+ voltam a superar os favoráveis",
@@ -688,6 +680,14 @@
       "summary": "O cantor interpreta clássicos de Milton com a Orquestra Sinfônica Villa-Lobos no concerto beneficente do Natal Solidário, nesta quinta (3), no Teatro Sérgio Cardoso.",
       "source": "Rolling Stone Brasil",
       "url": "https://rollingstone.com.br/musica/tiago-barbosa-da-pausa-em-espetaculo-em-paris-para-homenagear-milton-nascimento-em-concerto-beneficente"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-02",
+      "title": "Professores relatam menos ansiedade nos alunos após restrição ao celular nas escolas",
+      "summary": "Pesquisa do MEC, do Inep e do Instituto Alana ouviu mais de 4 mil docentes sobre o primeiro ano da lei que limita o celular nas escolas. Para 83% deles, a ansiedade dos estudantes diminuiu, e 86% dizem que a medida reduziu conflitos e cyberbullying.",
+      "source": "Agência Gov",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/pesquisa-aponta-impactos-positivos-da-restricao-do-uso-de-celulares-nas-escolas"
     },
     {
       "cat": "saude",
