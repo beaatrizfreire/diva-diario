@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "items": [
+    {
+      "cat": "saude",
+      "date": "2026-12-08",
+      "title": "Dois terços dos brasileiros apoiam o fim das bets, e famílias relatam melhora na saúde mental",
+      "summary": "Pesquisa do Instituto Ideia mostra que 67% da população (72% das mulheres) apoia a proibição das apostas on-line; entre quem conhece alguém que parou de apostar, 66% notaram melhora na saúde mental e 79% viram menos brigas em família.",
+      "source": "Agora Litoral (pesquisa Instituto Ideia)",
+      "url": "https://agoralitoral.com.br/2026/12/08/fim-das-bets-tem-apoio-de-67-dos-brasileiros-aponta-pesquisa/"
+    },
     {
       "cat": "lgbt",
       "date": "2026-12-07",
@@ -8,6 +16,86 @@
       "summary": "Levantamento da Agência Diadorim identificou, de janeiro a maio de 2026, 36 propostas legislativas contrárias e 33 favoráveis aos direitos LGBTQIA+, invertendo o cenário de 2025. A censura escolar ganhou peso entre as propostas contrárias, e as assembleias estaduais concentram a maior parte dos projetos.",
       "source": "Agência Diadorim",
       "url": "https://adiadorim.org/noticias/2026/12/o-retrato-do-legislativo-lgbtqia-em-2026/"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-07",
+      "title": "Dinheiro é o principal gatilho de ansiedade no Brasil, aponta pesquisa",
+      "summary": "Levantamento do think tank ARCA com 1.500 brasileiros de 18 a 60 anos indica que a dificuldade de pagar as contas é a causa de ansiedade mais citada, com jovens de baixa renda e mulheres mais afetados. Quase metade diz ter pouca ou nenhuma rede de apoio emocional, e sono ruim aparece fortemente ligado à ansiedade frequente.",
+      "source": "BRA 1",
+      "url": "https://www.bra1.com.br/geral/id-740070/dinheiro_e_o_maior_causador_de_ansiedade_no_brasil__mostra_pesquisa_inedita"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-07",
+      "title": "Nova lei manda monitorar em tempo real os estoques de remédios do SUS",
+      "summary": "A Lei 15.573/2026, publicada no Diário Oficial, cria um sistema integrado para acompanhar consumo e estoque de medicamentos e produtos de saúde em todo o SUS, com dados por estado. O presidente vetou a divulgação pública on-line dos estoques; o veto ainda será analisado pelo Congresso.",
+      "source": "Agência Senado (via Portal Mato Grosso)",
+      "url": "https://portalmatogrosso.com.br/estoques-de-medicamentos-do-sus-terao-monitoramento-em-tempo-real"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-07",
+      "title": "Anvisa aprova duas novas canetas de semaglutida, uma delas feita no Brasil",
+      "summary": "A agência registrou o Ozivy, da EMS, para obesidade — o primeiro remédio fabricado no país aprovado para controle de peso, ainda com insumo importado — e o Glinovy, da Libbs, para diabetes tipo 2. Preços e data de chegada às farmácias ainda não foram divulgados.",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/saude/anvisa-aprova-canetas-de-semaglutida-para-obesidade-e-diabete/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-07",
+      "title": "Estado do Rio: greve nas UPAs estaduais segue e pacientes leves são encaminhados às clínicas",
+      "summary": "Médicos de 17 UPAs estaduais, em greve desde 30 de novembro contra o corte no valor dos plantões, atendem só urgências e emergências; casos de baixa gravidade estão sendo direcionados à atenção primária dos municípios. Sindicato, Fundação Saúde e empresas gestoras negociam com mediação da Justiça do Trabalho.",
+      "source": "Voz das Comunidades",
+      "url": "https://vozdascomunidades.com.br/destaques/paralisacao-em-upas-estaduais-do-rio-muda-rotina-de-pacientes-e-prioriza-casos-graves/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-07",
+      "title": "No Rio, prefeitura remaneja R$ 80 milhões para a Saúde em meio a atrasos de repasses",
+      "summary": "Decreto do prefeito Eduardo Cavaliere abre crédito extra de R$ 80 milhões para a Secretaria Municipal de Saúde. Segundo a prefeitura, o estado acumula cerca de R$ 1,2 bilhão em repasses atrasados ao fundo municipal, e o pagamento federal mensal passou do dia 1º para o dia 10.",
+      "source": "Tempo Real RJ",
+      "url": "https://temporealrj.com/cavaliere-remaneja-r-80-milhoes-para-a-saude/"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-07",
+      "title": "Rondônia segue sem plano para psicólogos e assistentes sociais nas escolas",
+      "summary": "O Cedeca Maria dos Anjos pediu à Justiça multa diária contra o governo de Rondônia por descumprir a Lei 13.935/2019: a rede estadual tem cerca de 175 mil alunos e só 58 especialistas, dez deles dentro das escolas, contra 672 necessários segundo a própria Seduc.",
+      "source": "Rondoniaovivo",
+      "url": "https://www.rondoniaovivo.com/noticia/geral/2026/12/07/prazo-vencido-escolas-de-rondonia-seguem-sem-plano-para-psicologos-e-assistentes-sociais.html"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-07",
+      "title": "Justiça de Belém proíbe rede de saúde de usar nome antigo de mulher trans",
+      "summary": "Em decisão liminar, o Juizado da Fazenda Pública de Belém mandou o município atualizar os cadastros de uma mulher trans que foi chamada pelo nome anterior numa UPA, cinco anos após retificar o registro civil. O juiz destacou que o nome antigo não tem mais efeito de identificação e determinou sigilo no processo.",
+      "source": "Consultor Jurídico",
+      "url": "https://conjur.com.br/2026-dez-07/retificacao-do-registro-civil-veda-a-exibicao-do-nome-preterito-na-rede-de-saude/"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-07",
+      "title": "Polícia de Minas investiga agressão homofóbica a casal em show em BH",
+      "summary": "Um casal gay registrou ocorrência dizendo ter sido alvo de ofensas homofóbicas e agredido por dois homens num camarote durante show de Lauana Prado, no sábado (5). A cantora interrompeu a apresentação, e a Polícia Civil de Minas Gerais apura o caso.",
+      "source": "Metrópoles",
+      "url": "https://www.metropoles.com/minas-gerais/policia-civil-investiga-ataque-homofobico-em-show-de-lauana-prado-em-bh"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-07",
+      "title": "Senado pode votar nesta quarta (9) a Lei Cortez, que limita descontos em livros novos",
+      "summary": "O projeto proíbe vender livros impressos ou digitais por menos de 90% do preço de capa no primeiro ano após o lançamento, para proteger livrarias e editoras diante das grandes plataformas. Compras públicas, bibliotecas e livros didáticos ficam de fora; se aprovado, segue para a Câmara.",
+      "source": "CartaCapital",
+      "url": "https://www.cartacapital.com.br/cultura/senado-pode-votar-projeto-que-limita-desconto-de-livros-a-10-no-primeiro-ano/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-07",
+      "title": "Mães que valorizam obediência rígida têm filhos com mais dificuldade de entender o outro",
+      "summary": "Estudo na Nova Zelândia com 79 duplas de mães e crianças de 2 a 6 anos associou visões maternas mais autoritárias ou hierárquicas a menor desempenho dos filhos em teoria da mente — a capacidade de perceber o que os outros pensam e sentem. Publicado no International Journal of Behavioral Development.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/psychology-says-parents-who-prize-strict-obedience-tend-to-have-young-kids-who-struggle-more-to-figure-out-what-others-think-and-feel/"
     },
     {
       "cat": "psicologia",
@@ -64,6 +152,14 @@
       "summary": "O 'Recordar TV' resgata a apresentação de Belchior no Teatro João Caetano, no Rio, com clássicos e faixas de 'Elogio da Loucura'; há reprise às quintas, às 22h30, e no app TV Brasil Play.",
       "source": "Agência Brasil",
       "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-resgata-apresentacao-historica-de-belchior"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-06",
+      "title": "Transpetro: provas aplicadas; gabarito e recursos nesta semana",
+      "summary": "Mais de 451 mil candidatos fizeram as provas objetivas no domingo (6). Pelo cronograma revisado, os gabaritos preliminares saem na segunda (7) e os recursos podem ser enviados até terça (8); professores comentaram também a prova da área de saúde, que inclui Psicologia.",
+      "source": "Estratégia Concursos",
+      "url": "https://concursos.estrategia.com/portal/concurso-transpetro-2026-comentarios-de-prova/"
     },
     {
       "cat": "lgbt",
@@ -432,6 +528,22 @@
       "summary": "Pesquisa do Centro de Pesquisa e Inovação em Saúde Mental (CISM/USP) com mais de 2 mil estudantes brasileiros associou extroversão e baixo neuroticismo a hábitos mais saudáveis; estudantes LGBTQIAPN+, de menor renda e que trabalham tiveram piores índices, e os autores defendem ações de saúde mental com foco na vida social.",
       "source": "Agência FAPESP",
       "url": "https://agencia.fapesp.br/jovens-extrovertidos-tendem-a-manter-estilo-de-vida-mais-saudavel-na-universidade/59746"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-04",
+      "title": "Marcha LGBTQIA+ de São José dos Campos incentiva denúncias de LGBTfobia",
+      "summary": "A 4ª edição da marcha foi no domingo (6), no Largo da Igreja São Benedito. Os organizadores lembram que a cidade tem só um caso oficial de LGBTfobia registrado desde 2019, número que não reflete a realidade.",
+      "source": "OVALE",
+      "url": "https://sampi.net.br/ovale/noticias/3023238/vale-do-paraiba/2026/12/4-marcha-lgbtqia-mobiliza-sjc-no-domingo-contra-o-preconceito"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-04",
+      "title": "Octavio Cardozzo volta ao samba em disco novo",
+      "summary": "O cantor e compositor mineiro lança 'Cada um tem sua maneira de fingir', cinco faixas produzidas por Fred Demarca, com raízes no samba de Belo Horizonte e na canção brasileira; o lançamento inclui sessões de audição em cinco cidades.",
+      "source": "Phono",
+      "url": "https://www.phono.com.br/post/octavio-cardozzo-reencontra-suas-ra%C3%ADzes-no-samba-e-celebra-a-can%C3%A7%C3%A3o-brasileira-em-novo-trabalho"
     },
     {
       "cat": "saudegeral",
@@ -1122,14 +1234,6 @@
       "url": "https://www.brasil247.com/tendencias/2026/12/01/psicologos-explicam-por-que-tantas-pessoas-adiam-a-hora-de-dormir-mesmo-sentindo-cansaco"
     },
     {
-      "cat": "pratica",
-      "date": "2026-12-01",
-      "title": "Transpetro: locais de prova já podem ser consultados",
-      "summary": "As provas objetivas são no domingo, 6 de dezembro; os portões abrem às 8h, fecham às 9h e a prova começa às 9h30. Endereço e sala estão no Cartão de Confirmação, no portal da Fundação Cesgranrio.",
-      "source": "Estratégia Concursos",
-      "url": "https://concursos.estrategia.com/portal/concurso-transpetro-2026-cartao-de-confirmacao/"
-    },
-    {
       "cat": "psicanalise",
       "date": "2026-12-01",
       "title": "“Entrenós” reúne sete autores em torno do pensamento de Lacan",
@@ -1208,6 +1312,22 @@
       "summary": "A primeira parte do terceiro álbum da mineira sai nesta sexta (4); o show de lançamento é em 20 de dezembro, às 19h, no Sesc Palladium, em Belo Horizonte.",
       "source": "O Tempo",
       "url": "https://www.otempo.com.br/entretenimento/2026/12/1/augusta-barna-lanca-o-dia-do-peso-pesado-em-novo-disco-mineira-assume-teatralidade-como-metodo"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-01",
+      "title": "Xênia França faz show intimista e sem celulares em São Paulo",
+      "summary": "Em formato de trio, a cantora baiana se apresenta na quinta (10), às 21h, na BONA Casa de Música (Sumaré, SP), para 400 pessoas, com celulares guardados em armários na entrada. O show adianta faixas do terceiro álbum e abre a comemoração de dez anos de carreira solo.",
+      "source": "Catraca Livre",
+      "url": "https://catracalivre.com.br/gira/xenia-franca-faz-show-intimista-e-sem-celulares-na-bona-casa-de-musica-para-encerrar-o-ano/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-01",
+      "title": "Liniker será destaque da Mangueira no Carnaval 2027",
+      "summary": "A cantora foi anunciada como destaque da Estação Primeira de Mangueira, cujo samba-enredo, 'Oyá Por Nós', homenageia a orixá Oyá.",
+      "source": "Blog do Arcanjo",
+      "url": "https://www.blogdoarcanjo.com/2026/12/01/liniker-e-anunciada-destaque-da-mangueira/"
     },
     {
       "cat": "livros",
