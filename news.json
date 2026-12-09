@@ -1,6 +1,142 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
+    {
+      "cat": "saude",
+      "date": "2026-12-08",
+      "title": "Sofrimento psíquico de estudantes pressiona a UFMG a criar política de saúde mental",
+      "summary": "Alunos relatam pressão acadêmica, falta de dinheiro e solidão; a universidade diz estar montando uma política própria e participa do Enasam-U, primeiro levantamento nacional de saúde mental em 49 instituições públicas, ainda sem data para resultados. Em momentos de crise, o CVV atende pelo 188.",
+      "source": "Estado de Minas",
+      "url": "https://www.em.com.br/gerais/2026/12/7550946-adoecimento-mental-de-estudantes-desafia-a-ufmg.html"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-08",
+      "title": "Votação do Estatuto do Autista é adiada de novo na Câmara",
+      "summary": "A comissão especial que analisa o PL 3.080/2020, que cria a política nacional para pessoas com TEA e trata da cobertura de terapias por planos de saúde, adiou a votação sem nova data. A presidência diz que o texto do relator ainda será ajustado em diálogo com a comunidade autista.",
+      "source": "Diário PcD",
+      "url": "https://diariopcd.com.br/camara-dos-deputados-adia-novamente-votacao-do-estatuto-do-autista/"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-08",
+      "title": "Duque de Caxias promove fórum sobre saúde mental e conflito com a lei",
+      "summary": "O XIX Fórum de Saúde Mental da prefeitura acontece nesta quarta (9), a partir das 13h, no auditório do Hospital Municipal Dr. Moacyr Rodrigues do Carmo, com entrada gratuita. O público-alvo são profissionais da saúde, assistência social, socioeducação e Justiça.",
+      "source": "Notícias de Duque de Caxias",
+      "url": "https://www.noticiasdeduquedecaxias.com/2026/12/secretaria-de-saude-de-duque-de-caxias.html"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-08",
+      "title": "No Rio, Câmara volta a discutir atendimento psicológico gratuito para microempreendedores",
+      "summary": "O PL 96/2025, em segunda discussão na Câmara Municipal do Rio, cria um programa de saúde mental para nano e microempreendedores e autônomos, com psicoterapia gratuita individual ou em grupo e campanhas sobre bem-estar no trabalho.",
+      "source": "TV Prefeito",
+      "url": "https://tvprefeito.com/camara-municipal-do-rio-de-janeiro-programa-preve-apoio-a-saude-mental-de-empreendedores-cariocas/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-08",
+      "title": "No Rio, comitê da Prefeitura reconhece surto de mpox na cidade",
+      "summary": "Comitê de especialistas que assessora a Secretaria Municipal de Saúde concluiu que a mpox está em situação de surto, com 287 casos confirmados na capital e alta desde setembro; o documento também aponta covid em alta e baixa cobertura da vacina da gripe entre crianças, gestantes e idosos.",
+      "source": "Manchete Rio",
+      "url": "https://mancheterio.com.br/comite-da-prefeitura-do-rio-diz-que-casos-de-mpox-sao-compativeis-com-um-surto/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-08",
+      "title": "Anvisa suspende lotes de antibióticos e injetáveis com falhas de qualidade",
+      "summary": "Foram suspensos e recolhidos lotes de amoxicilina com clavulanato, do antibiótico injetável gentamicina (Hytamicina) e de dobutamina, após testes encontrarem desvios como partículas estranhas; a agência também mandou apreender produtos Bacwater vendidos on-line sem registro.",
+      "source": "Portal AZ / Agência Brasil",
+      "url": "https://www.portalaz.com.br/noticia/geral/100472/anvisa-suspende-lotes-de-antibioticos-e-determina-recolhimento-de-medicamentos/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-08",
+      "title": "Anvisa cassa licença de farmácia ligada a ex-diretor investigado pela PF",
+      "summary": "A agência cancelou a licença de uma farmácia de manipulação do DF que teria sido favorecida por um ex-diretor afastado, investigado pela Polícia Federal por suspeita de interferir em decisões sobre a importação de tirzepatida (princípio ativo do Mounjaro).",
+      "source": "O Liberal",
+      "url": "https://www.oliberal.com/variedades/anvisa-cancela-licenca-de-empresa-suspeita-de-ter-sido-beneficiada-por-ex-diretor-1.1202458"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-08",
+      "title": "Vitória (ES) abre seleção com vaga para psicólogo",
+      "summary": "A prefeitura de Vitória oferece 1 vaga mais cadastro de reserva para psicólogo, com 30 horas semanais e salário de R$ 3.236,23. As inscrições vão de 9 a 18 de dezembro, pela internet.",
+      "source": "Concursos no Brasil",
+      "url": "https://concursosnobrasil.com/concursos/es/2026/12/08/seletivo-prefeitura-de-vitoria-es-editais-e-inscricoes"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-08",
+      "title": "União do Oeste (SC) tem concurso com duas vagas de psicólogo",
+      "summary": "O concurso da prefeitura, organizado pelo Instituto Fucap, tem uma vaga de psicólogo (20h, R$ 5.214,47) e uma de psicólogo na educação básica (20h, R$ 4.255,30). Inscrições de 8/12 a 7/01/2027; prova em 17/01.",
+      "source": "Concurseira com TDAH",
+      "url": "https://concurseiracomtdah.com.br/noticias/uniao-do-oeste-sc-prefeitura-lanca-edital-de-concurso-01-2026"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-08",
+      "title": "Amajari (RR) seleciona psicólogo para a assistência social",
+      "summary": "O seletivo da prefeitura tem 1 vaga imediata e 1 de reserva para psicólogo, com 30 horas semanais e salário de R$ 3.500. Inscrições gratuitas e presenciais de 14 a 18 de dezembro, na sede da Semas.",
+      "source": "Folha BV",
+      "url": "https://www.folhabv.com.br/concursos-e-emprego/prefeitura-abre-seletivo-com-oito-vagas-e-salarios-de-ate-r-35-mil/"
+    },
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-08",
+      "title": "Congresso de Psicanálise de Língua Portuguesa terá inscrição gratuita para quem mora no Brasil",
+      "summary": "A Febrapsi informa que residentes no Brasil não pagam inscrição no VII Congresso de Psicanálise de Língua Portuguesa, organizado com a Sociedade Portuguesa de Psicanálise; profissionais e estudantes podem se inscrever, e a programação será divulgada em breve.",
+      "source": "Febrapsi",
+      "url": "https://febrapsi.org/publicacoes/noticias/vii-congresso-de-psicanalise-de-lingua-portuguesa-inscricoes-gratuitas-para-residentes-no-brasil/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-08",
+      "title": "STJ destrava ação por registro de gênero não binário em cartórios de Goiás",
+      "summary": "Por maioria, a 3ª Turma do STJ, com relatoria de Nancy Andrighi, permitiu que siga o mandado de injunção da Defensoria Pública de Goiás que cobra da corregedoria do TJ-GO uma norma para registrar o gênero não binário. O mérito, ou seja, se a regra deve ser editada, ainda será julgado.",
+      "source": "ConJur",
+      "url": "https://conjur.com.br/2026-dez-08/stj-autoriza-acao-que-pede-registro-de-genero-nao-binario-em-cartorios-de-go/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-08",
+      "title": "Brasília recebe seminário nacional sobre políticas LGBTQIA+ até quinta",
+      "summary": "De 8 a 10 de dezembro, o Seminário Nacional LGBTQIA+ Cidadania, aberto pela ministra dos Direitos Humanos, Janine Mello, reúne gestores estaduais para discutir a Política Nacional dos Direitos das Pessoas LGBTQIA+. Na programação está o lançamento da publicação “Memória e Verdade LGBTQIA+: uma agenda para o Brasil”.",
+      "source": "Grupo Portal de Notícias",
+      "url": "https://grupoportaldenoticias.com.br/secretaria-da-diversidade-do-ceara-participa-de-agenda-nacional-sobre-politicas-publicas-para-a-populacao-lgbti-em-brasilia/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-08",
+      "title": "No Rio, psicanalista Carla Meneghini lança romance nascido de cartas de família",
+      "summary": "Em “Os haveres dos vivos” (Urutau), uma redatora de obituários que não elaborou o luto pelo pai encontra cartas de amor de 1967 entre a mãe e um poeta exilado pela ditadura. O lançamento é nesta quinta (10), às 19h, na Janela Livraria, no Shopping da Gávea, com bate-papo e autógrafos.",
+      "source": "Expresso Carioca",
+      "url": "https://www.expressocarioca.com.br/psicanalista-lanca-romance-escrito-a-partir-de-cartas-de-amor-que-escondiam-um-segredo-de-familia/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-08",
+      "title": "Plataforma de leitura Árvore aposta no livro impresso nas escolas",
+      "summary": "A empresa comprou mais de 150 mil livros físicos desde setembro (cerca de R$ 2,4 milhões) para um programa que combina obras impressas e leitura digital; a primeira edição atende 48 mil alunos de 236 escolas em quase todo o país.",
+      "source": "PublishNews",
+      "url": "https://www.publishnews.com.br/materias/2026/12/08/arvore-livro-fisico/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-08",
+      "title": "Pianista André Luiz estreia em disco com Ney Matogrosso e Mônica Salmaso",
+      "summary": "O catarinense lançou “Alento”, com 14 faixas autorais e participações de Ney e de Mônica Salmaso. O show de lançamento será em 17 de dezembro, no Teatro Álvaro de Carvalho, em Florianópolis, com entrada gratuita.",
+      "source": "Portal Brasil Criativo",
+      "url": "https://portalbrasilcriativo.com.br/andre-luiz-lancamento-album-alento-ney-matogrosso-monica-salmaso-tac/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-08",
+      "title": "Leo Salem transforma o fim de um namoro em trilogia de canções",
+      "summary": "O paulistano estreou na MPB com três singles de inspiração bossa-novista que acompanham as fases de uma separação, e prepara um primeiro álbum sobre as etapas de um relacionamento.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/leo-salem-o-1o-album-estreia-mpb/"
+    },
     {
       "cat": "saude",
       "date": "2026-12-08",
@@ -8,6 +144,86 @@
       "summary": "Pesquisa do Instituto Ideia mostra que 67% da população (72% das mulheres) apoia a proibição das apostas on-line; entre quem conhece alguém que parou de apostar, 66% notaram melhora na saúde mental e 79% viram menos brigas em família.",
       "source": "Agora Litoral (pesquisa Instituto Ideia)",
       "url": "https://agoralitoral.com.br/2026/12/08/fim-das-bets-tem-apoio-de-67-dos-brasileiros-aponta-pesquisa/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-07",
+      "title": "Autoestima baixa não leva à agressividade, indica meta-análise",
+      "summary": "Ao reunir 47 estudos longitudinais com mais de 40 mil jovens, pesquisadores da Universidade de Berna não encontraram sinal de que a autoestima, baixa ou alta, preveja agressão futura. A ligação vista num único momento parece se dever a fatores em comum, como genética e ambiente familiar.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/aggressive-people-tend-to-have-lower-self-esteem-but-new-research-challenges-what-causes-what/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-07",
+      "title": "Dezembro Laranja: Inca prevê 263 mil casos de câncer de pele até 2028",
+      "summary": "A estimativa do Instituto Nacional de Câncer reforça a campanha de prevenção do mês; o melanoma é uma pequena parte dos casos, mas responde pela maioria das mortes, e feridas que não cicatrizam ou pintas que mudam merecem avaliação médica.",
+      "source": "Agência Brasil (Radioagência Nacional)",
+      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/saude/audio/2026-12/cancer-de-pele-brasil-preve-263-mil-casos-entre-2026-e-2028"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-07",
+      "title": "No Rio, profissionais das Clínicas da Família ameaçam greve por salários atrasados",
+      "summary": "Sindicatos de médicos e de agentes comunitários de saúde denunciaram atraso nos salários de novembro em nove das dez áreas da cidade e notificaram a Secretaria Municipal de Saúde e as organizações sociais; a prefeitura afirmou que os pagamentos estavam sendo feitos.",
+      "source": "Brasil em Folhas",
+      "url": "https://brasilemfolhas.com.br/2026/12/saude-do-rio-enfrenta-ameaca-de-greve-por-atraso-salarial/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-07",
+      "title": "Em Duque de Caxias, vacina contra covid-19 está disponível para grupos prioritários",
+      "summary": "Com a alta de casos graves no estado, a prefeitura orienta idosos, imunocomprometidos, gestantes, crianças pequenas e outros grupos prioritários a se vacinarem no Centro Municipal de Saúde, no Hospital Municipal Duque, no CRAESM de Xerém e nas UPHs; é preciso levar documento com foto, CPF e caderneta.",
+      "source": "Site da Baixada",
+      "url": "https://sitedabaixada.com.br/saude/2026/12/07/vacina-contra-covid-19-em-duque-de-caxias-veja-quem-deve-se-imunizar-e-onde-receber-a-dose"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-07",
+      "title": "Transpetro divulga gabaritos; notas saem em 14 de janeiro",
+      "summary": "A Cesgranrio publicou os gabaritos preliminares das provas aplicadas em 6/12 (há vaga de nível superior com ênfase em Psicologia); o prazo de recursos terminou em 8/12, e as notas da prova objetiva estão previstas para 14/01/2027. Os salários iniciais chegam a cerca de R$ 15 mil.",
+      "source": "Diário do Pará",
+      "url": "https://diariodopara.com.br/concursos-e-empregos/concurso-da-transpetro-tem-gabarito-divulgado-veja-como-consultar-e-contestar-questoes/"
+    },
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-07",
+      "title": "Diretoria da IPA se reúne em São Paulo",
+      "summary": "A Sociedade Brasileira de Psicanálise de São Paulo recebeu integrantes do Conselho Diretor da Associação Psicanalítica Internacional, entre eles o presidente da entidade, com participação da presidente da Febrapsi, Gleda Brandão Araújo.",
+      "source": "Febrapsi",
+      "url": "https://febrapsi.org/publicacoes/noticias/conselho-diretor-da-ipa-se-reune-em-sao-paulo/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-07",
+      "title": "Festival Libert+ leva Bia Ferreira e Ellen Oléria a Guarulhos",
+      "summary": "A primeira edição do festival gratuito de arte e cultura LGBTQIAPN+ acontece no domingo, 13 de dezembro, das 15h às 23h, no Rancho Guarulhos (SP), com shows de Bia Ferreira, Ellen Oléria, Ludom e outros artistas, além de ballroom e feira de empreendedores. Os ingressos são limitados e devem ser retirados antes.",
+      "source": "Casa 1",
+      "url": "https://www.casaum.org/festival-libert-reune-bia-ferreira-ludom-ellen-oleria-bione-edgar-e-illa-benicio-forro-de-dama-em-guarulhos/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-07",
+      "title": "Feira do Livro Periférico reúne 29 editoras no Sesc Consolação",
+      "summary": "A quarta edição da feira acontece de 10 a 13 de dezembro, em São Paulo, com entrada gratuita, homenagem ao escritor Oswaldo de Camargo, saraus, slam e mesas sobre memória, bibliodiversidade e poesia e loucura.",
+      "source": "PublishNews",
+      "url": "https://www.publishnews.com.br/materias/2026/12/07/feira-livro-periferico/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-07",
+      "title": "No Rio, espetáculo de dança grátis revisita Chico Buarque e Geraldo Vandré",
+      "summary": "“MPB – Amor, Guerra e Paz”, do Laboratório de Dança Daniel Cortez, percorre a história recente do país pelas canções dos dois compositores. A apresentação é nesta quarta (9), às 19h30, na Sala Mário Tavares, anexo do Theatro Municipal, com entrada gratuita e tradução em Libras.",
+      "source": "ABIH-RJ",
+      "url": "https://abihrj.com.br/noticias/rio-mpb-amor-guerra-e-paz-danca-theatro-municipal-gratis-9-dezembro-2026"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-07",
+      "title": "Una Menino, artista não binárie do Recife, faz balanço do ano com o disco “Costura”",
+      "summary": "Lançado em novembro, o segundo álbum mistura sanfona, percussão e batidas eletrônicas com referências nordestinas; para 2027, o projeto deve virar espetáculo.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/una-menino-balanco-2026-costura/"
     },
     {
       "cat": "lgbt",
@@ -1354,14 +1570,6 @@
       "url": "https://psinopse.substack.com/p/psinopse-semanal-saude-mental-9fe"
     },
     {
-      "cat": "pratica",
-      "date": "2026-11-29",
-      "title": "CRP-BA debate online os impactos psicológicos da escala 5x2",
-      "summary": "Encontro gratuito da comissão de psicologia do trabalho do Conselho Regional da Bahia, em 3 de dezembro às 19h30, sobre os efeitos da jornada na saúde mental.",
-      "source": "Psinopse Semanal",
-      "url": "https://psinopse.substack.com/p/psinopse-semanal-saude-mental-9fe"
-    },
-    {
       "cat": "saudegeral",
       "date": "2026-11-29",
       "title": "Estado do Rio passa de 20 mil casos de covid-19 em 2026",
@@ -1496,22 +1704,6 @@
       "summary": "O Comitê Judicial do Privy Council, em Londres, decidiu por unanimidade que as leis eram inconstitucionais, encerrando a ação do ativista Jason Jones.",
       "source": "TheGayUK",
       "url": "https://www.thegayuk.com/lgbtq-news-11-november-2026/"
-    },
-    {
-      "cat": "saude",
-      "date": "2026-11-08",
-      "title": "Primeira Pesquisa Nacional de Saúde Mental volta às ruas",
-      "summary": "Depois da pausa eleitoral, o levantamento conduzido pelo Ipsos-Ipec vai mapear quantos brasileiros têm transtornos mentais, quais e onde, para orientar a abertura de CAPS e a contratação de psicólogos no SUS.",
-      "source": "Psinopse Semanal",
-      "url": "https://psinopse.substack.com/p/psinopse-semanal-saude-mental-0cb"
-    },
-    {
-      "cat": "lgbt",
-      "date": "2026-11-08",
-      "title": "Coreia do Sul pede desculpas por manual que tratava homossexualidade como delinquência",
-      "summary": "O governo prometeu corrigir orientações de aconselhamento para jovens após críticas de organizações LGBTQ+, um caso que toca diretamente a ética da psicologia.",
-      "source": "TheGayUK",
-      "url": "https://www.thegayuk.com/lgbtq-news-8-november-2026/"
     }
   ]
 }
