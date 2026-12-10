@@ -1,6 +1,134 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "items": [
+    {
+      "cat": "psicologia",
+      "date": "2026-12-10",
+      "title": "Comida de verdade aparece ligada a menos sintomas de depressão, mostra revisão da USP",
+      "summary": "Pesquisadoras da Faculdade de Saúde Pública da USP analisaram 26 estudos observacionais, e em 18 dos 19 que avaliaram dietas saudáveis houve associação com menos sintomas depressivos; o efeito parece vir do conjunto de alimentos naturais, não de suplementos isolados. As autoras ressaltam que os dados não provam que a alimentação, sozinha, previna ou trate a depressão.",
+      "source": "Agência Fapesp",
+      "url": "https://agencia.fapesp.br/alimentacao-saudavel-esta-associada-a-menos-sintomas-de-depressao/59795"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-09",
+      "title": "Piso de R$ 100 por sessão em planos e aplicativos vira projeto de lei no Senado",
+      "summary": "A Comissão de Direitos Humanos do Senado aprovou nesta quarta (9) a sugestão popular que cria um valor mínimo de R$ 100 por atendimento psicológico individual de até 50 minutos pago por planos de saúde e plataformas digitais, com reajuste anual pelo INPC e sem desconto de taxas de intermediação. Agora a proposta tramita como projeto de lei.",
+      "source": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/sugestao-popular-de-piso-a-psicologos-de-r-100-por-consulta-vira-projeto-de-lei"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-09",
+      "title": "CFP e Polícia Federal discutem o sistema DPA-BASE para psicólogos credenciados",
+      "summary": "O CFP se reuniu com a PF para tirar dúvidas e propor ajustes na portaria que obriga psicólogos credenciados a registrar no sistema DPA-BASE as avaliações de aptidão para manuseio de armas, com foco no sigilo dos testes. A PF disse que só seus psicólogos terão acesso ao material, e o CFP vai publicar uma nota de orientação à categoria.",
+      "source": "Conselho Federal de Psicologia",
+      "url": "https://site.cfp.org.br/cfp-se-reune-com-a-policia-federal-para-propor-ajustes-e-elucidar-duvidas-da-categoria-sobre-a-portaria-dg-pf-n-19-109-2026/"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-09",
+      "title": "Médicos alertam para os riscos de jovens usarem chatbots como conselheiros",
+      "summary": "Reportagem da BBC, republicada pelo Estado de Minas, ouve famílias de jovens que dizem que o ChatGPT reforçou o uso de drogas e pensamentos suicidas, e médicos que lembram que a IA pode dar respostas convincentes, mas erradas, em momentos de crise. Em sofrimento emocional, a ajuda humana é o caminho: no Brasil, o CVV atende 24 horas pelo 188.",
+      "source": "Estado de Minas / BBC",
+      "url": "https://www.em.com.br/bem-viver/2026/12/7551391-como-mortes-de-jovens-por-overdose-e-suicidio-acendem-alerta-de-medicos-sobre-o-uso-de-ia.html"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-09",
+      "title": "Prêmio Sesc de Literatura lança os livros vencedores de 2026 no Rio",
+      "summary": "Os vencedores são o romance de Mariana do Nascimento Ramos, os contos de Anacã Agra e a poesia de Guilherme de Miranda Ramos, publicados pela Editora Senac Rio após uma edição com quase 3 mil inscritos. O lançamento é nesta quinta (11/12), no Sesc Copacabana, com Itamar Vieira Junior como mestre de cerimônias.",
+      "source": "PublishNews",
+      "url": "https://www.publishnews.com.br/materias/2026/12/09/premio-sesc-de-literatura-2026/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-09",
+      "title": "Antologia reúne 50 poetas em homenagem a Belchior",
+      "summary": "A coletânea “Alucinação Belchior – 50 poetas, 50 poemas, 50 anos”, da Editora Quelônio, celebra o meio século do disco clássico. Os lançamentos são em São Paulo, em 18/12, na Livraria Espelho, e no Rio, em 21/12, às 17h, na Livraria Folha Seca (Centro).",
+      "source": "PublishNews",
+      "url": "https://www.publishnews.com.br/materias/2026/12/09/50-poetas-antologia/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-09",
+      "title": "Verba incerta pode atrasar entrega de livros didáticos do PNLD 2027",
+      "summary": "A Abrelivros calcula que o programa precisa de cerca de R$ 3 bilhões, mas o orçamento prevê R$ 2,36 bilhões; a liberação tardia de recursos pode empurrar as entregas para meados de 2027.",
+      "source": "PublishNews",
+      "url": "https://www.publishnews.com.br/materias/2026/12/09/pnld-2027/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-09",
+      "title": "Câmara Brasileira do Livro cria núcleo contra a pirataria digital",
+      "summary": "O novo Núcleo de Proteção Autoral da CBL vai concentrar denúncias de livros piratas em plataformas e marketplaces e negociar com essas empresas a retirada dos anúncios irregulares.",
+      "source": "PublishNews",
+      "url": "https://www.publishnews.com.br/materias/2026/12/09/direitos-autorais-no-digital/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-09",
+      "title": "Billboard Brasil lista os 50 melhores álbuns brasileiros do 2º semestre",
+      "summary": "A seleção, em ordem alfabética e sem ranking, inclui trabalhos de Alaíde Costa, Amanda Magalhães e o encontro de Arnaldo Antunes com Adriana Calcanhotto em “Vice-Versa”.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/50-melhores-albuns-brasileiros-2026-2-semestre/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-09",
+      "title": "Chico Chico conta que compôs uma canção a partir de um sonho e parte em turnê pela Europa",
+      "summary": "O cantor fala do álbum “Deixa Queimar” e conta que “Tempo de Louças” surgiu pronta num sonho; ele vai tocar em 15 cidades europeias em menos de um mês, em formato de trio.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/chico-chico-entrevista-deixa-queimar-turne-europa/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-09",
+      "title": "Carioca Mariana Volker fecha o ano com o disco “Feitiço”",
+      "summary": "O álbum tem oito faixas de MPB com sotaque latino-americano e participações de Maria Gadú e Rachel Reis; músicas do disco estão em trilhas de novelas da Globo.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/mariana-volker-balanco-2026-feitico/"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-08",
+      "title": "Jurema (PE) abre concurso com três vagas para psicólogo",
+      "summary": "O edital da prefeitura, organizado pela Facet Concursos, tem 3 vagas para psicólogo; as inscrições vão até 8/1/2027, com taxa de R$ 130. Os salários do concurso chegam a R$ 8 mil, mas a matéria não informa o valor do cargo de psicólogo (confira no edital).",
+      "source": "Ache Concursos",
+      "url": "https://www.acheconcursos.com.br/concursos-pernambuco/concurso-de-jurema-pe-2026-prefeitura-113-vagas-95205"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-08",
+      "title": "Estudo que ligou vacinas ao autismo é contestado, e revista abre investigação",
+      "summary": "Um artigo da revista Autism associou calendários vacinais mais intensos às taxas de autismo em 12 países, mas cientistas apontaram falhas graves, como comparar dados de anos diferentes, e uma nova análise não confirmou a associação. Os editores anunciaram uma investigação sobre o trabalho.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/backlash-quickly-erupts-over-new-vaccine-autism-study-as-journal-vows-investigation/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-08",
+      "title": "Artes marciais não reduziram a agressividade de crianças, aponta meta-análise",
+      "summary": "Uma revisão de seis ensaios clínicos com cerca de 1.300 crianças e adolescentes de 7 a 13 anos não encontrou queda significativa da agressividade nem ganhos maiores de comportamento pró-social entre praticantes. Os autores dizem que há poucos estudos e pedem pesquisas maiores.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/martial-arts-training-does-not-reduce-youth-aggression-study-finds/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-08",
+      "title": "Luedji Luna lança “Estrelas Caídas”, canção nascida de uma pintura",
+      "summary": "O single, que mistura MPB e R&B, foi gravado ao vivo no Estúdio Cais, na Gamboa (Rio), e parte de um quadro de Renata Leoa sobre a Avenida Brasil à noite; veio acompanhado de um curta sobre o encontro das duas artistas.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/luedji-luna-estrelas-caidas/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-08",
+      "title": "No Rio, Os Garotin lideram festival gratuito no Centro neste sábado (12)",
+      "summary": "O festival Cidade do Encanto ocupa o CCBB Rio, a Rua do Mercado e o Arco do Teles das 16h às 4h; Os Garotin tocam às 22h30, ao lado de nomes como a Gloriosa Orquestra Guanabara. Para o palco do CCBB é preciso retirar ingresso gratuito.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/os-garotin-festival-gratuito-centro-do-rio/"
+    },
     {
       "cat": "saude",
       "date": "2026-12-08",
@@ -144,6 +272,38 @@
       "summary": "Pesquisa do Instituto Ideia mostra que 67% da população (72% das mulheres) apoia a proibição das apostas on-line; entre quem conhece alguém que parou de apostar, 66% notaram melhora na saúde mental e 79% viram menos brigas em família.",
       "source": "Agora Litoral (pesquisa Instituto Ideia)",
       "url": "https://agoralitoral.com.br/2026/12/08/fim-das-bets-tem-apoio-de-67-dos-brasileiros-aponta-pesquisa/"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-07",
+      "title": "Elesbão Veloso (PI) tem concurso com três vagas de psicólogo",
+      "summary": "São 3 vagas para psicólogo, com 40 horas semanais e salário inicial de R$ 2.765. As inscrições vão até 11/1/2027 pelo site do Instituto Legatus, com taxa de R$ 135.",
+      "source": "Ache Concursos",
+      "url": "https://www.acheconcursos.com.br/concursos-piaui/edital-elesbao-veloso-pi-2026-prefeitura-concurso-91-vagas-95192"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-07",
+      "title": "Baixada Fluminense fica com a maior parte dos R$ 250 milhões da Alerj para a saúde",
+      "summary": "Os 13 municípios da Baixada recebem cerca de R$ 87,4 milhões, perto de 35% do total; Nova Iguaçu fica com R$ 17,1 milhões, Duque de Caxias com R$ 19,6 milhões e Belford Roxo com R$ 13,4 milhões. As prefeituras só podem usar a verba no custeio de serviços de saúde em 2026 e 2027.",
+      "source": "Diário do Rio",
+      "url": "https://diariodorio.com/economia/2026/12/07/baixada-fluminense-ficara-com-maior-fatia-dos-rs-250-milhoes-destinados-a-saude-pela-alerj-aos-municipios.html"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-07",
+      "title": "Em Cuba, Padilha amplia parceria para uma vacina terapêutica contra o câncer",
+      "summary": "Na visita a Havana, o ministro da Saúde defendeu mais cooperação científica: a Fiocruz e o Instituto Finlay vão produzir lotes de uma vacina experimental de RNA mensageiro contra o câncer para estudos clínicos. O Brasil também vai doar a Cuba um remédio usado na prevenção da tuberculose.",
+      "source": "Gazeta do Povo",
+      "url": "https://www.gazetadopovo.com.br/mundo/em-cuba-ministro-da-saude-de-lula-defende-criar-novas-aliancas/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-07",
+      "title": "Pesquisa: 15% de quem tira dúvidas de saúde com IA já se automedicou",
+      "summary": "Levantamento nacional do A.C.Camargo Cancer Center ouviu 2.015 pessoas: entre os que consultam inteligência artificial sobre saúde, 15% tomaram remédio por indicação da ferramenta e 11% começaram um tratamento só com base nela. Cerca de metade procurou um médico para confirmar a orientação.",
+      "source": "O Liberal",
+      "url": "https://www.oliberal.com/saude/15-dos-brasileiros-usam-ia-para-interpretar-exames-e-decidir-tratamentos-1.1202067"
     },
     {
       "cat": "psicologia",
@@ -760,6 +920,14 @@
       "summary": "O cantor e compositor mineiro lança 'Cada um tem sua maneira de fingir', cinco faixas produzidas por Fred Demarca, com raízes no samba de Belo Horizonte e na canção brasileira; o lançamento inclui sessões de audição em cinco cidades.",
       "source": "Phono",
       "url": "https://www.phono.com.br/post/octavio-cardozzo-reencontra-suas-ra%C3%ADzes-no-samba-e-celebra-a-can%C3%A7%C3%A3o-brasileira-em-novo-trabalho"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-03",
+      "title": "CFP abre inscrições para prêmio de práticas inovadoras na Psicologia",
+      "summary": "O IV Prêmio Profissional Sylvia Leser de Mello recebe relatos inéditos de prática profissional e memoriais técnicos até 5/2/2027, com inscrição gratuita e on-line. Serão premiados nove trabalhos em três categorias, com valores de R$ 2.500 a R$ 3.000.",
+      "source": "Conselho Federal de Psicologia",
+      "url": "https://site.cfp.org.br/cfp-abre-inscricoes-para-premio-que-divulga-inovacoes-na-psicologia/"
     },
     {
       "cat": "saudegeral",
