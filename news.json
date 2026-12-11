@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
+    {
+      "cat": "psicologia",
+      "date": "2026-12-11",
+      "title": "Roedor sul-americano ajuda a entender o relógio biológico de quem troca o dia pela noite",
+      "summary": "Pesquisadores da USP e da Argentina viram que tuco-tucos, diurnos na natureza mas noturnos em gaiolas comuns, voltaram a ser ativos de dia quando mantidos em terrários com terra. O modelo pode ajudar a estudar os efeitos do trabalho noturno sobre o corpo e o humor.",
+      "source": "Agência FAPESP",
+      "url": "https://agencia.fapesp.br/pesquisa-com-roedor-subterraneo-pode-ajudar-a-entender-o-que-acontece-com-pessoas-que-trocam-o-dia-pela-noite/59802"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-10",
+      "title": "Bahia constrói CAPS 24 horas em Feira de Santana e fecha hospital psiquiátrico",
+      "summary": "O governo baiano vai investir cerca de R$ 6 milhões num CAPS III em Feira de Santana, enquanto o Hospital Lopes Rodrigues encerra as atividades até 31 de janeiro. Os pacientes passam ao cuidado na rede comunitária, com internações, quando necessárias, em hospital geral.",
+      "source": "Governo da Bahia",
+      "url": "https://www.ba.gov.br/saude/noticias/2026-12/159668/estado-constroi-novo-caps-24-horas-em-feira-de-santana-e-transfere"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-10",
+      "title": "Personalidade muda junto com a melhora da depressão durante a internação",
+      "summary": "Estudo com 334 pacientes internados num hospital universitário alemão viu que quem mais melhorou da depressão também ficou menos neurótico e mais extrovertido e amável. Neuroticismo alto se associou a alívio mais lento de vários sintomas.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/personality-traits-shift-alongside-depression-symptoms-during-psychiatric-treatm/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-10",
+      "title": "Insônia e sono longo demais afetam a força de homens e mulheres de jeitos diferentes",
+      "summary": "Pesquisa da UFSCar com mais de 6 mil pessoas acima de 50 anos ligou a insônia a perda mais rápida de força muscular nos homens. Nas mulheres, a perda maior apareceu entre as que dormiam nove horas ou mais por noite.",
+      "source": "Agência FAPESP",
+      "url": "https://agencia.fapesp.br/disturbios-do-sono-a-partir-dos-50-anos-afetam-forca-muscular-de-homens-e-mulheres-de-forma-diferente/59794"
+    },
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-10",
+      "title": "Febrapsi ganha nova federada no Nordeste, em Maceió",
+      "summary": "O Grupo de Estudos Psicanalíticos de Maceió passou a integrar a Federação Brasileira de Psicanálise. A entidade diz que a adesão amplia a presença da psicanálise na região.",
+      "source": "Febrapsi",
+      "url": "https://febrapsi.org/publicacoes/noticias/febrapsi-amplia-sua-representatividade-com-nova-federada-no-nordeste/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-10",
+      "title": "Espírito Santo aprova plano estadual contra a LGBTfobia para 2027-2031",
+      "summary": "O Conselho Estadual LGBT capixaba aprovou o plano de enfrentamento à LGBTfobia e promoção de direitos para os próximos cinco anos. A resolução saiu no Diário Oficial do estado em 10 de dezembro.",
+      "source": "Atlas Público",
+      "url": "https://atlaspublico.com.br/estados/es/noticias/conselho-lgbt-do-espirito-santo-aprova-plano-estadual-de-109764"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-10",
+      "title": "Pernambuco registra quase 10 vítimas de violência LGBTfóbica por dia em 2026",
+      "summary": "Dados da Secretaria de Defesa Social apontam 3.304 vítimas entre janeiro e novembro, com Recife concentrando a maior parte. Movimentos sociais alertam para a subnotificação e cobram políticas de prevenção e proteção.",
+      "source": "Farol de Notícias",
+      "url": "https://faroldenoticias.com.br/pe-registra-quase-10-casos-diarios-de-violencia-contra-lgbtqia"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-10",
+      "title": "Setor do livro emprega 73,8 mil pessoas com carteira assinada",
+      "summary": "Estudo da Câmara Brasileira do Livro mostra leve alta no emprego formal do setor e folha anual de cerca de R$ 4 bilhões em 2025. Gráficas e atacado puxaram as vagas, enquanto livrarias e editoras encolheram.",
+      "source": "PublishNews",
+      "url": "https://www.publishnews.com.br/materias/2026/12/10/setor-do-livro-soma-738-mil-empregos-formais-e-folha-de-r-4-bilhoes/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-10",
+      "title": "Calila das Mercês lança “Nódoa”, romance sobre mulheres e migração, em Salvador",
+      "summary": "O primeiro romance da escritora baiana, pela Companhia das Letras, acompanha gerações de mulheres entre o interior da Bahia e São Paulo. O lançamento é neste sábado (12), às 17h, na Livraria Terra Libris, no Cine Glauber Rocha.",
+      "source": "BNews",
+      "url": "https://bnews.com.br/noticias/cultura/mulheres-migracao-e-segredos-romance-de-escritora-baiana-e-lancado-em-salvador-neste-sabado-12.html"
+    },
     {
       "cat": "psicologia",
       "date": "2026-12-10",
@@ -8,6 +80,54 @@
       "summary": "Pesquisadoras da Faculdade de Saúde Pública da USP analisaram 26 estudos observacionais, e em 18 dos 19 que avaliaram dietas saudáveis houve associação com menos sintomas depressivos; o efeito parece vir do conjunto de alimentos naturais, não de suplementos isolados. As autoras ressaltam que os dados não provam que a alimentação, sozinha, previna ou trate a depressão.",
       "source": "Agência Fapesp",
       "url": "https://agencia.fapesp.br/alimentacao-saudavel-esta-associada-a-menos-sintomas-de-depressao/59795"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-09",
+      "title": "Senado vai debater a proibição das bets, incluindo os danos à saúde mental",
+      "summary": "A Comissão de Assuntos Econômicos aprovou audiência pública sobre a proposta de banir as apostas on-line, com data a ser marcada ainda em dezembro. O debate vai tratar da medida provisória sobre o tema e dos impactos das bets na saúde mental.",
+      "source": "Tribuna do Sertão",
+      "url": "https://www.tribunadosertao.com.br/politica/2026/12/09/1040376-senador-renan-calheiros-vai-marcar-audiencia-sobre-proposta-de-proibicao-das-bets-no-brasil"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-09",
+      "title": "Estado do Rio: covid volta a subir e soma 89 mortes no ano",
+      "summary": "Segundo a Secretaria de Estado de Saúde, o estado já tem quase 27 mil casos confirmados e 755 internações graves em 2026, com mais de 3 mil casos numa só semana. A SES-RJ retomou a divulgação do boletim Panorama Covid.",
+      "source": "A Seguir Niterói",
+      "url": "https://aseguirniteroi.com.br/noticias/covid-tem-nova-alta-no-estado-do-rio-755-internacoes-por-quadros-graves-e-89-mortes-em-2026/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-09",
+      "title": "Casamentos entre pessoas do mesmo sexo batem recorde no Brasil",
+      "summary": "O IBGE contou 13.259 casamentos homoafetivos em 2025, alta de 8,8% sobre 2024, e dois terços deles foram entre mulheres. O número é mais que o triplo do registrado em 2013.",
+      "source": "Revista Fórum",
+      "url": "https://revistaforum.com.br/lgbtqiap/casamentos-mesmo-sexo-batem-recorde/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-09",
+      "title": "Venda de livros cresce 12,6% no Brasil em 2026",
+      "summary": "Painel do SNEL com a Nielsen BookScan aponta mais de 49,5 milhões de exemplares vendidos no ano. A ficção ganhou espaço e já responde por mais de um terço do faturamento.",
+      "source": "Paraíba Total",
+      "url": "https://paraibatotal.com.br/2026/12/09/o-brasileiro-esta-lendo-mais-varejo-de-livros-cresce-126-em-2026/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-09",
+      "title": "Prêmio Multishow: Anitta domina, e Chico Chico leva MPB do Ano",
+      "summary": "Na cerimônia desta quarta (9), no Rio, Anitta venceu Artista, Álbum e Show do Ano. “Blues da Piedade (Ao Vivo)”, de Chico Chico, ganhou em MPB, e Teresa Cristina levou Samba e Pagode.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/premio-multishow-2026-vencedores-fotos/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-09",
+      "title": "Gilberto Gil recebe o título de Doutor Honoris Causa da USP",
+      "summary": "A cerimônia foi nesta quarta (9), no Centro de Difusão Internacional da Cidade Universitária, em São Paulo. No discurso, Gil defendeu a educação pública, o combate ao racismo e a cultura de paz.",
+      "source": "O Liberal",
+      "url": "https://www.oliberal.com/cultura/gilberto-gil-recebe-titulo-de-doutor-honoris-causa-da-usp-1.1202889"
     },
     {
       "cat": "pratica",
@@ -88,6 +208,14 @@
       "summary": "O álbum tem oito faixas de MPB com sotaque latino-americano e participações de Maria Gadú e Rachel Reis; músicas do disco estão em trilhas de novelas da Globo.",
       "source": "Billboard Brasil",
       "url": "https://billboard.com.br/mariana-volker-balanco-2026-feitico/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-08",
+      "title": "Em Duque de Caxias, crianças com diabetes recebem sensor de glicose pelo SUS",
+      "summary": "A prefeitura passou a oferecer o sensor gratuitamente a mais de 200 crianças e adolescentes, a primeira cidade da Baixada a fazer isso. O aparelho mede a glicose a cada cinco minutos e reduz as picadas no dedo.",
+      "source": "Notícias de Duque de Caxias",
+      "url": "https://www.noticiasdeduquedecaxias.com/2026/12/duque-de-caxias-oferece-sensores.html"
     },
     {
       "cat": "pratica",
@@ -272,6 +400,30 @@
       "summary": "Pesquisa do Instituto Ideia mostra que 67% da população (72% das mulheres) apoia a proibição das apostas on-line; entre quem conhece alguém que parou de apostar, 66% notaram melhora na saúde mental e 79% viram menos brigas em família.",
       "source": "Agora Litoral (pesquisa Instituto Ideia)",
       "url": "https://agoralitoral.com.br/2026/12/08/fim-das-bets-tem-apoio-de-67-dos-brasileiros-aponta-pesquisa/"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-07",
+      "title": "Governador Celso Ramos (SC) seleciona dois psicólogos para a assistência social",
+      "summary": "Inscrições presenciais de 9/12 a 19/1/2027 na Secretaria de Assistência Social, com prova objetiva em 30 de janeiro. A remuneração do processo vai de R$ 2.362,43 a R$ 4.344,70, mais auxílio-alimentação.",
+      "source": "Ache Concursos",
+      "url": "https://www.acheconcursos.com.br/concursos-santa-catarina/processo-seletivo-prefeitura-de-governador-celso-ramos-sc-edital-95169"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-07",
+      "title": "Festas de fim de ano exigem atenção redobrada na recuperação do uso de álcool e drogas",
+      "summary": "Profissionais de um CAPS AD em Minas alertam que dezembro e janeiro concentram recaídas e abandono do tratamento. O serviço mantém atendimento 24 horas, inclusive no Natal e no Réveillon, e orienta as famílias a não oferecerem bebida.",
+      "source": "JM Online",
+      "url": "https://jmonline.com.br/geral/dezembro-e-janeiro-desafiam-recuperac-o-de-dependentes-de-alcool-e-outras-drogas-1.691418"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-07",
+      "title": "Unicamp apura autoria de cartazes discriminatórios em moradia estudantil",
+      "summary": "Cartazes com mensagens transfóbicas, homofóbicas e racistas foram achados e retirados no início do mês. A universidade acionou a Procuradoria, o conselho da moradia pediu sindicância e há apoio aos moradores afetados.",
+      "source": "Correio da Manhã",
+      "url": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/2026/12/341077-unicamp-investigacao-apura-autoria-de-cartazes-discriminatorios.html"
     },
     {
       "cat": "pratica",
@@ -1752,14 +1904,6 @@
       "summary": "Aos 84 anos, Gil lançou em São Paulo uma caixa com quatro vinis da turnê e afirmou que vai reduzir o ritmo, mas não parar. Em 9 de dezembro, ele recebe o título de doutor honoris causa da USP.",
       "source": "Tribuna de Minas (Estadão Conteúdo)",
       "url": "https://tribunademinas.com.br/noticias/cultura/28-11-2026/gilberto-gil-descarta-abandonar-a-musica-apos-turne-tempo-rei-ate-o-fim-da-vida.html"
-    },
-    {
-      "cat": "pratica",
-      "date": "2026-11-27",
-      "title": "CFP entrega o Prêmio Virgínia Bicudo de psicologia antirracista em 10/12",
-      "summary": "A cerimônia da 4ª edição premia dez trabalhos, a partir das 17h na Maloca da UnB, em Brasília, com transmissão pelo YouTube do CFP.",
-      "source": "Conselho Federal de Psicologia",
-      "url": "https://site.cfp.org.br/cfp-realiza-cerimonia-de-premiacao-do-iv-premio-profissional-virginia-bicudo-em-10-de-dezembro/"
     },
     {
       "cat": "psicanalise",
