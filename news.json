@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
+    {
+      "cat": "saude",
+      "date": "2026-12-11",
+      "title": "Ministério da Saúde discute diretrizes de saúde mental para comunidades quilombolas",
+      "summary": "Uma oficina nacional reuniu lideranças quilombolas, pesquisadores e gestores do SUS para montar diretrizes de atenção psicossocial a essa população. Os participantes pediram escuta qualificada, combate ao racismo e atenção à prevenção do suicídio entre crianças e adolescentes. Em caso de sofrimento, o CVV atende pelo 188.",
+      "source": "Atual MT (texto do Ministério da Saúde)",
+      "url": "https://atualmt.com.br/2026/12/11/oficina-nacional-debate-diretrizes-de-saude-mental-para-comunidades-quilombolas"
+    },
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-12",
+      "title": "SBPSP homenageia Virgínia Bicudo neste sábado",
+      "summary": "O encontro \"Virgínia Bicudo: Ancestralidade Presente\" acontece neste sábado (12), das 9h30 às 11h30, na sede da SBPSP, na Vila Olímpia (SP), e on-line, com Marcos Chor Maio (Fiocruz). A entrada é gratuita.",
+      "source": "SBPSP",
+      "url": "https://www.sbpsp.org.br/cursos-e-eventos/eventos/virginia-bicudo-ancestralidade-presente-524/"
+    },
     {
       "cat": "psicologia",
       "date": "2026-12-11",
@@ -8,6 +24,134 @@
       "summary": "Pesquisadores da USP e da Argentina viram que tuco-tucos, diurnos na natureza mas noturnos em gaiolas comuns, voltaram a ser ativos de dia quando mantidos em terrários com terra. O modelo pode ajudar a estudar os efeitos do trabalho noturno sobre o corpo e o humor.",
       "source": "Agência FAPESP",
       "url": "https://agencia.fapesp.br/pesquisa-com-roedor-subterraneo-pode-ajudar-a-entender-o-que-acontece-com-pessoas-que-trocam-o-dia-pela-noite/59802"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-11",
+      "title": "Proibição das bets perde a validade em março se o Congresso não votar a MP",
+      "summary": "Alckmin cobrou a votação da medida provisória que proíbe as apostas de quota fixa. A comissão mista que deve analisá-la ainda não foi instalada, e a proibição cai em 4 de março de 2027 se não for votada.",
+      "source": "TV Sim Brasil",
+      "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/11/proibicao-bets-perde-validade-marco-congresso-nao-votar"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-11",
+      "title": "SUS recebe 25 mil doses de vacina contra a mpox",
+      "summary": "O lote reforça o estoque do Ministério da Saúde e pode imunizar até 60 mil pessoas de grupos prioritários, como pessoas com HIV e usuários de PrEP. O país soma cerca de 2,6 mil casos e dois óbitos em 2026.",
+      "source": "Canaã Notícias",
+      "url": "https://www.canaanoticias.com.br/noticia/brasil/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox.html"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-11",
+      "title": "Ministério mantém alerta nacional para covid e reforça a vacinação",
+      "summary": "Dados do InfoGripe mostram seis semanas de alta nas internações graves, com DF, RJ, ES e MG em nível de alerta. O governo descarta risco de nova pandemia e pede vacinação de idosos, gestantes, crianças e imunocomprometidos.",
+      "source": "Gazeta da Amazônia",
+      "url": "https://gazetadaamazonia.com.br/11/12/2026/alerta-covid-19-alta-de-casos/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-11",
+      "title": "Financiamento público do SUS cresce pelo segundo ano seguido",
+      "summary": "Segundo relatório do Ministério da Saúde, o gasto público com o SUS chegou a R$ 514,5 bilhões em 2024, alta real de 10,35%. As famílias ainda pagam do próprio bolso cerca de um quarto dos gastos com saúde, sobretudo com remédios.",
+      "source": "Agência de Notícias das Favelas (ANF)",
+      "url": "https://www.anf.org.br/financiamento-do-sus-chega-a-r-5145-bilhoes-e-cresce-pelo-segundo-ano-consecutivo/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-11",
+      "title": "Mulheres não são mais inteligentes emocionalmente em tudo, mostra estudo com 609 mil pessoas",
+      "summary": "Uma meta-análise com participantes de 76 países encontrou vantagem feminina pequena e variável, maior em testes objetivos e na leitura das emoções dos outros. Em questionários de autoavaliação, a diferença praticamente some.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/new-psychology-research-on-609000-people-challenges-the-idea-that-women-are-more-emotionally-intelligent-across-the-board/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-11",
+      "title": "O jeito como os bons pensamentos sobre o parceiro se conectam pesa na relação",
+      "summary": "Num estudo com 253 casais no Canadá, quem tinha crenças positivas sobre o parceiro pouco ligadas entre si relatou relações de pior qualidade. Os autores tratam os resultados como preliminares.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/people-tend-to-have-better-relationships-when-their-good-thoughts-about-their-partner-fit-together-a-certain-way-study-finds/"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-11",
+      "title": "CFP e CRPs fazem neste fim de semana a última assembleia do ano",
+      "summary": "A APAF de 12 e 13 de dezembro, com transmissão no YouTube do CFP, discute o plano nacional de fiscalização, a revisão da Resolução CFP 002/2006, ações afirmativas e uma política contra o assédio.",
+      "source": "Conselho Federal de Psicologia",
+      "url": "https://site.cfp.org.br/presidentas-es-e-tesoureiras-os-do-sistema-conselhos-se-reunem-nesta-sexta-feira-11-12/"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-11",
+      "title": "Paraí (RS) seleciona dois psicólogos educacionais",
+      "summary": "A seleção (PSS 10/2026) paga R$ 7.354,84 por 30h semanais e é feita por análise de títulos. Inscrições presenciais na Prefeitura de 14 a 23/12, com taxa de R$ 30.",
+      "source": "Ache Concursos",
+      "url": "https://www.acheconcursos.com.br/concursos-rio-grande-do-sul/prefeitura-de-parai-rs-abre-edital-com-55-vagas-95313"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-11",
+      "title": "Bruna Benevides volta à ativa na Marinha após 14 anos",
+      "summary": "Afastada depois da transição de gênero, a sargenta, hoje presidenta da Antra, foi convocada de volta ao serviço ativo. A volta segue decisão do STJ de 2025 segundo a qual a transexualidade não é incapacidade para o serviço militar.",
+      "source": "Migalhas",
+      "url": "https://migalhas.com.br/quentes/470371/marinha-convoca-sargenta-trans-apos-14-anos-afastada-stj-vedou-discriminacao"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-11",
+      "title": "Entidades cobram buscas por ativista trans desaparecida em BH",
+      "summary": "Matuzza Sankoffa, fundadora da Casa Chama, que acolhe pessoas trans em situação de rua em São Paulo, está desaparecida em Belo Horizonte desde 6 de novembro. A Polícia Civil de Minas faz buscas; informações podem ser dadas pelo Disque-Denúncia 181.",
+      "source": "Metrópoles",
+      "url": "https://www.metropoles.com/minas-gerais/ativista-trans-desaparece-em-bh-e-mobiliza-entidades-por-buscas"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-11",
+      "title": "Inspeção aponta violações contra mulheres trans em presídio do DF",
+      "summary": "O Mecanismo Nacional de Prevenção e Combate à Tortura, a DPU e a Secretaria Nacional LGBTQIA+ relataram transfobia institucional e falta de hormonioterapia na Penitenciária Feminina do DF. A Antra pede ao STF a apuração individual dos responsáveis.",
+      "source": "Tribuna do Planalto",
+      "url": "https://tribunadoplanalto.com.br/relatorio-denuncia-violacoes-de-direitos-humanos-contra-mulheres-trans-em-penitenciaria-do-df/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-11",
+      "title": "Edimilson de Almeida Pereira vence o Prêmio Oceanos 2026 em poesia",
+      "summary": "O poeta mineiro ganhou com \"Porte Étoile\" (Cobalto Livros), e a portuguesa Judite Canha Fernandes levou a categoria prosa. Cada um recebe R$ 150 mil.",
+      "source": "Terra",
+      "url": "https://www.terra.com.br/diversao/conheca-os-livros-vencedores-do-premio-oceanos-2026-brasileiro-e-portuguesa-levam-r-150-mil-cada,91282b070de3ebb32c640a0808855a85vu5bq2ia.html"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-11",
+      "title": "Antonio Carlos Secchin é eleito presidente da ABL",
+      "summary": "O poeta e crítico foi eleito em chapa única e sucede Merval Pereira. A posse será em 18 de dezembro, no Petit Trianon, no Rio.",
+      "source": "O Hoje",
+      "url": "https://ohoje.com/2026/12/11/antonio-carlos-secchin-e-eleito-novo-presidente-da-abl/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-11",
+      "title": "Novo instituto quer ampliar o acesso à leitura digital no Brasil",
+      "summary": "O Instituto para a Democratização da Leitura Digital (IDLD) foi lançado na sexta (11), em São Paulo, para aproximar empresas, governo e especialistas e levar mais livros digitais aos leitores.",
+      "source": "PublishNews",
+      "url": "https://www.publishnews.com.br/materias/2026/12/11/instituto-para-a-democratizacao-da-leitura-digital-quer-conectar-negocios-e-politicas-publicas-de-leitura/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-11",
+      "title": "Carla Madeira fecha 2026 com novo romance e adaptações a caminho",
+      "summary": "A autora mineira lançou \"Quando\" (Record), sobre maternidade, luto e culpa, e passa de 1,4 milhão de exemplares vendidos. \"Véspera\" vai virar minissérie e \"Tudo é Rio\" deve chegar aos cinemas em 2027.",
+      "source": "Cidade Conecta",
+      "url": "https://www.cidadeconecta.com/melhores-do-ano/cultura-e-arte-carla-madeira/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-11",
+      "title": "Aos 86 anos, Zé Carlos Medeiros lança o primeiro álbum",
+      "summary": "\"Noite de Formatura\", com 11 faixas e produção de Tuninho Villas, chegou às plataformas na sexta (11), com Robertinho Silva, Carlos Malta e Kiko Continentino entre os convidados.",
+      "source": "Rio é Aqui",
+      "url": "https://rioeaqui.com.br/materia/2026_aos-86-anos-ze-carlos-medeiros-reune-feras-da-mpb--a9qr1q"
     },
     {
       "cat": "saude",
@@ -80,6 +224,94 @@
       "summary": "Pesquisadoras da Faculdade de Saúde Pública da USP analisaram 26 estudos observacionais, e em 18 dos 19 que avaliaram dietas saudáveis houve associação com menos sintomas depressivos; o efeito parece vir do conjunto de alimentos naturais, não de suplementos isolados. As autoras ressaltam que os dados não provam que a alimentação, sozinha, previna ou trate a depressão.",
       "source": "Agência Fapesp",
       "url": "https://agencia.fapesp.br/alimentacao-saudavel-esta-associada-a-menos-sintomas-de-depressao/59795"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-10",
+      "title": "Deputados lançam pacto para tratar as bets como questão de saúde pública",
+      "summary": "Parlamentares de vários partidos assinaram na Câmara o pacto \"Saúde não se aposta\", que prevê proteger crianças e adolescentes da publicidade e do acesso às plataformas. A MP que proíbe as apostas ainda espera votação.",
+      "source": "Vanity Brasil",
+      "url": "https://vanitybrasil.com.br/deputados-firmam-pacto-legislativo-para-tratar-apostas-virtuais-como-saude-publica/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-10",
+      "title": "Em Nova Iguaçu, prefeitura vai criar refúgios contra o calor extremo",
+      "summary": "A cidade vai montar uma rede de locais para descansar e se hidratar, começando por CRAS, creches e escolas, com prioridade para idosos e trabalhadores expostos ao sol. A medida faz parte do plano de contingência para o verão 2026-2027.",
+      "source": "Jornal Destaque Baixada",
+      "url": "https://www.jornaldestaquebaixada.com/2026/12/calor-extremo-cidade-da-baixada.html"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-10",
+      "title": "Em São João de Meriti, mamógrafo móvel faz exames sem agendamento até 18/12",
+      "summary": "A unidade móvel do Estado está na Praça dos Três Poderes, em Jardim Meriti, de segunda a sábado, com 70 mamografias por dia por ordem de chegada. As ultrassonografias atendem quem já está na fila municipal.",
+      "source": "Site da Baixada",
+      "url": "https://sitedabaixada.com.br/saude/2026/12/10/mamografo-movel-oferece-140-exames-por-dia-em-sao-joao-de-meriti-ate-18-de-dezembro"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-10",
+      "title": "Telas na primeira infância pedem mediação dos adultos, orienta psicóloga da USP",
+      "summary": "Uma pesquisadora da USP explica que o uso intenso de telas sem acompanhamento pode prejudicar atenção, linguagem e socialização das crianças pequenas. Ela sugere horários sem aparelhos e indica um guia gratuito do seu grupo de pesquisa.",
+      "source": "Jornal da USP",
+      "url": "https://jornal.usp.br/atualidades/uso-de-telas-na-primeira-infancia-exige-mediacao-ativa-e-limites-claros-dos-responsaveis"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-10",
+      "title": "Boletim do CFP discute IA, misoginia digital e transmasculinidades",
+      "summary": "A Comissão de Direitos Humanos do CFP lançou a 2ª edição do boletim \"Universais e Interdependentes\", com artigos sobre uso ético da IA na profissão, desigualdades na prevenção do suicídio, discursos masculinistas e uma entrevista sobre o movimento transmasculino.",
+      "source": "Conselho Federal de Psicologia",
+      "url": "https://site.cfp.org.br/comissao-de-direitos-humanos-do-cfp-lanca-segunda-edicao-do-boletim-universais-e-interdependentes"
+    },
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-10",
+      "title": "Café Freudiano de São Luís recebe o poeta Salgado Maranhão",
+      "summary": "O encontro, conduzido pelo poeta e psicanalista William Amorim, discute o desejo de recomeço e lança \"A Arte de Matar\". Será no sábado, 19/12, às 10h, no Teatro Sesc Napoleão Ewerton, com entrada mediante doação de 1 kg de alimento.",
+      "source": "Jornal Pequeno",
+      "url": "https://jornalpequeno.com.br/2026/12/10/cafe-freudiano-recebe-salgado-maranhao-para-lancamento-de-livro-em-sao-luis/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-10",
+      "title": "No Senado, MPF cobra leis e políticas para a população LGBTQIA+",
+      "summary": "Em audiência na Comissão de Direitos Humanos, o MPF lembrou que o Congresso nunca aprovou uma lei de proteção a essa população e defendeu dados oficiais no censo e o uso do Formulário Rogéria.",
+      "source": "Ministério Público Federal",
+      "url": "https://www.mpf.mp.br/o-mpf/unidades/procuradoria-geral-da-republica-pgr/noticias/no-senado-mpf-defende-avancos-legislativos-e-politicas-publicas-para-garantir-direitos-da-populacao-lgbtqia"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-10",
+      "title": "Prêmio em Alagoas destaca reportagem sobre vereador bissexual assassinado em 1993",
+      "summary": "A Mídia NINJA recebeu o Prêmio Alagoas de Direitos Humanos pela reportagem sobre Renildo José dos Santos, vereador de Coqueiro Seco perseguido por assumir a bissexualidade. Os condenados só começaram a cumprir pena em 2015.",
+      "source": "Mídia NINJA",
+      "url": "https://midianinja.org/midia-ninja-recebe-premio-alagoas-de-direitos-humanos-por-reportagem-sobre-assassinato-de-vereador-lgbtqiapn-em-alagoas/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-10",
+      "title": "Clarice, Socorro Acioli e Raphael Montes entre os mais vendidos da Amazon",
+      "summary": "Quatro autores brasileiros estão no top 10 da Amazon Brasil em dezembro, entre eles \"A hora da estrela\" e o suspense \"A estranha na cama\", de Raphael Montes.",
+      "source": "Sopa Cultural",
+      "url": "https://sopacultural.com/livros-mais-vendidos-amazon/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-10",
+      "title": "Shows de Liniker e Duquesa no Tiny Desk Brasil vão sair em vinil",
+      "summary": "O Noize Record Club abriu a pré-venda de um LP de tiragem limitada, com um lado para cada cantora; o envio está previsto para março de 2027.",
+      "source": "Alô Alô Bahia",
+      "url": "https://aloalobahia.com/noticias/2026/12/10/gravacoes-de-liniker-e-duquesa-no-tiny-desk-brasil-vao-ganhar-versao-em-vinil-saiba-mais"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-10",
+      "title": "Bloco do Bituca, que homenageia Milton, não sai no Carnaval de 2027",
+      "summary": "O bloco de Belo Horizonte cancelou o desfile após desentendimento com a empresa que agencia Milton Nascimento; a família diz que não autorizou uma vaquinha nem o uso da imagem do cantor.",
+      "source": "Estado de Minas",
+      "url": "https://em.com.br/gerais/2026/12/7552312-bloco-em-homenagem-a-milton-nascimento-e-cancelado-apos-desentendimentos.html"
     },
     {
       "cat": "saude",
@@ -208,6 +440,30 @@
       "summary": "O álbum tem oito faixas de MPB com sotaque latino-americano e participações de Maria Gadú e Rachel Reis; músicas do disco estão em trilhas de novelas da Globo.",
       "source": "Billboard Brasil",
       "url": "https://billboard.com.br/mariana-volker-balanco-2026-feitico/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-09",
+      "title": "No Rio, Câmara propõe R$ 120 milhões a mais para as Clínicas da Família em 2027",
+      "summary": "Uma emenda da Comissão de Orçamento remaneja R$ 120,2 milhões para a atenção básica sem aumentar o gasto total. A proposta surge em meio à crise de repasses na saúde municipal.",
+      "source": "Diário do Rio",
+      "url": "https://diariodorio.com/politica/2026/12/09/camara-do-rio-propoe-reforco-de-rs-120-milhoes-para-clinicas-da-familia-e-postos-de-saude-em-2027.html"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-09",
+      "title": "São Paulo recebe seminário sobre velhices LGBT+ na quarta (16)",
+      "summary": "A 8ª edição, com o tema \"Historiografia Viva\", será em 16/12, das 10h às 17h30, no Sesc Santo Amaro (SP), com João Silvério Trevisan e Renata Peron. Entrada gratuita mediante inscrição.",
+      "source": "Gay Blog BR",
+      "url": "https://gay.blog.br/noticias/seminario-sobre-velhices-lgbt-chega-a-8a-edicao-com-proposta-de-historiografia-viva/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-09",
+      "title": "Djavan faz dois shows no Pacaembu neste fim de semana",
+      "summary": "A turnê \"Djavanear 50 anos\" chega à Arena Pacaembu, em São Paulo, no sábado (12) e no domingo (13), às 20h. A próxima apresentação será no Réveillon de Copacabana.",
+      "source": "Tenho Mais Discos Que Amigos!",
+      "url": "https://www.tenhomaisdiscosqueamigos.com/2026/12/09/djavan-sao-paulo-pacaembu-ultimos-ingressos/"
     },
     {
       "cat": "saudegeral",
@@ -1906,14 +2162,6 @@
       "url": "https://tribunademinas.com.br/noticias/cultura/28-11-2026/gilberto-gil-descarta-abandonar-a-musica-apos-turne-tempo-rei-ate-o-fim-da-vida.html"
     },
     {
-      "cat": "psicanalise",
-      "date": "2026-11-27",
-      "title": "Mariano Horenstein lança “O divã e a bússola” em Fortaleza",
-      "summary": "A convite da Sociedade Psicanalítica de Fortaleza, o psicanalista argentino fez conferência e autografou o livro (Quina, 2026), que defende a ‘necessária estrangeiridade’ da psicanálise.",
-      "source": "O Povo",
-      "url": "https://mais.opovo.com.br/jornal/vidaearte/2026/11/27/psicanalista-mariano-horenstein-lanca-livro-em-fortaleza.html"
-    },
-    {
       "cat": "violencia",
       "date": "2026-11-26",
       "title": "Casal trans denuncia agressão em supermercado no Gama (DF)",
@@ -1970,14 +2218,6 @@
       "url": "https://site.cfp.org.br/do-recebimento-da-denuncia-ao-recurso-encontro-nacional-reune-comissoes-de-etica-para-alinhamento-de-processos-disciplinares-na-psicologia/"
     },
     {
-      "cat": "musica",
-      "date": "2026-11-18",
-      "title": "Pitty segue com a turnê do primeiro álbum de inéditas em sete anos",
-      "summary": "Depois de Belo Horizonte e Recife, a “Turnê Pitty” passa por Porto Alegre em 4 de dezembro, no Auditório Araújo Vianna.",
-      "source": "Portal Popline",
-      "url": "https://portalpopline.com.br/pitty-agenda-shows-2026/"
-    },
-    {
       "cat": "violencia",
       "date": "2026-11-18",
       "title": "Júri de Curitiba condena a 37 anos réu por morte de homem que defendeu casal gay",
@@ -2008,14 +2248,6 @@
       "summary": "Na 27ª edição, em Las Vegas, o Brasil também comemorou Leci Brandão em samba/pagode e o primeiro gramofone de Anitta, além de prêmios para Urias e Emicida.",
       "source": "O Hoje",
       "url": "https://ohoje.com/2026/11/12/grammy-latino-2026-confira-os-vencedores-e-indicados/"
-    },
-    {
-      "cat": "lgbt",
-      "date": "2026-11-11",
-      "title": "Trinidad e Tobago deixa de criminalizar relações homoafetivas",
-      "summary": "O Comitê Judicial do Privy Council, em Londres, decidiu por unanimidade que as leis eram inconstitucionais, encerrando a ação do ativista Jason Jones.",
-      "source": "TheGayUK",
-      "url": "https://www.thegayuk.com/lgbtq-news-11-november-2026/"
     }
   ]
 }
