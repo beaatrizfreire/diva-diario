@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "items": [
+    {
+      "cat": "psicologia",
+      "date": "2026-12-12",
+      "title": "Quase um em cada três pesquisadores em início de carreira tem sintomas de depressão",
+      "summary": "Meta-análise publicada na Nature Human Behaviour, com dados de mais de 138 mil doutorandos e pós-doutorandos, encontrou taxas de depressão e ansiedade de duas a cinco vezes maiores que as da população geral. Os autores defendem apoio psicológico estruturado na pós-graduação; no Brasil, o CVV atende pelo 188, 24 horas.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/nearly-30-of-early-career-researchers-screen-positive-for-depressive-symptoms-2-to-3-times-the-rate-in-the-general-public/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-12",
+      "title": "Moraes mantém afastamento de ex-oficial trans da Marinha por prescrição",
+      "summary": "O ministro do STF negou o pedido de Bianca Figueira Santos, reformada em 2008 com base em um diagnóstico da antiga CID que tratava a transexualidade como doença, por considerar o prazo prescrito, sem discutir o mérito. A PGR via caminho para o retorno, e ela vai recorrer à Primeira Turma; o caso contrasta com o de Bruna Benevides, reintegrada após decisão do STJ.",
+      "source": "TV Sim Brasil",
+      "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/12/moraes-mantem-afastamento-oficial-trans-marinha-prescricao"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-12",
+      "title": "Dois romances brasileiros aparecem em três listas de melhores de 2026",
+      "summary": "“Os Imortais”, de Paulliny Tort, e “Lia, Mira, Maria”, de Marília Garcia, foram escolhidos pela Quatro Cinco Um, pelo UOL e pela seleção de 27 livrarias paulistanas feita pela Bravo!. A Revista Bula cruzou as listas de fim de ano para chegar aos títulos mais citados.",
+      "source": "Revista Bula",
+      "url": "https://www.revistabula.com/181135-lista-das-listas-melhores-livros-2026/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-12",
+      "title": "Em São João de Meriti, tomografias sem agendamento de 14 a 18 de dezembro",
+      "summary": "Um tomógrafo cedido pelo governo do estado atende das 8h às 17h, por ordem de chegada, pacientes a partir de 14 anos com pedido médico original, RG, Cartão SUS e comprovante de residência. Não serão feitos exames com contraste nem angiotomografias.",
+      "source": "Site da Baixada",
+      "url": "https://sitedabaixada.com.br/saude/2026/12/12/sao-joao-de-meriti-tera-tomografias-sem-agendamento-entre-14-e-18-de-dezembro"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-11",
+      "title": "Inteligência artificial marcou o ano do mercado editorial",
+      "summary": "Levantamento do PublishNews com o Publitik analisou 3.619 matérias do setor em 2026 e encontrou a IA em cerca de uma a cada 12. O balanço passa por audiolivros sintéticos, acordos de licenciamento, livros e prêmios sob suspeita e o debate sobre regulação no Brasil.",
+      "source": "PublishNews",
+      "url": "https://www.publishnews.com.br/materias/2026/12/11/ano-da-ia-no-mercado-editorial-2026/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-11",
+      "title": "Em Nova Iguaçu, palhaças voluntárias alegram pacientes do Hospital Geral há 17 anos",
+      "summary": "O Projeto Alegria visita as enfermarias do HGNI toda quarta-feira com brincadeiras, mágicas e música, principalmente na pediatria, mas também para adultos internados. As atividades são combinadas com a equipe médica e adaptadas a cada paciente.",
+      "source": "Site da Baixada",
+      "url": "https://sitedabaixada.com.br/saude/2026/12/11/projeto-alegria-leva-magicas-e-brincadeiras-a-pacientes-do-hgni-ha-17-anos"
+    },
     {
       "cat": "saude",
       "date": "2026-12-11",
@@ -152,6 +200,22 @@
       "summary": "\"Noite de Formatura\", com 11 faixas e produção de Tuninho Villas, chegou às plataformas na sexta (11), com Robertinho Silva, Carlos Malta e Kiko Continentino entre os convidados.",
       "source": "Rio é Aqui",
       "url": "https://rioeaqui.com.br/materia/2026_aos-86-anos-ze-carlos-medeiros-reune-feras-da-mpb--a9qr1q"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-10",
+      "title": "Comissão aprova cuidado permanente em saúde mental para agentes de segurança",
+      "summary": "A Comissão de Saúde da Câmara aprovou o PL 2902/22, que prevê coleta de dados sobre transtornos mentais e suicídio entre policiais, espaços de escuta nas corporações, integração com o SUS e tratamento para uso de álcool e drogas. O texto ainda passa por outras comissões e pelo Senado.",
+      "source": "Vanity Brasil",
+      "url": "https://vanitybrasil.com.br/comissao-da-camara-aprova-medidas-permanentes-de-saude-mental-para-agentes-de-seguranca/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-10",
+      "title": "The Lancet lança edição especial sobre os 35 anos do SUS",
+      "summary": "A série da The Lancet Regional Health – Americas, com pesquisadores da Fiocruz, USP, Unicamp, UFBA, FGV e Ministério da Saúde, analisa participação social, regionalização, financiamento público e transformação digital do sistema. O SUS é apresentado como referência para sistemas universais na América Latina.",
+      "source": "Abrasco",
+      "url": "https://abrasco.org.br/the-lancet-lanca-edicao-especial-dedicada-aos-35-anos-do-sus-com-participacao-de-abrasquianos/"
     },
     {
       "cat": "saude",
@@ -466,6 +530,14 @@
       "url": "https://www.tenhomaisdiscosqueamigos.com/2026/12/09/djavan-sao-paulo-pacaembu-ultimos-ingressos/"
     },
     {
+      "cat": "pratica",
+      "date": "2026-12-08",
+      "title": "Cerejeiras (RO) seleciona psicólogo para cadastro reserva",
+      "summary": "Seleção sem prova, só com análise de títulos e experiência, para Técnico de Nível Superior – Psicólogo, com salário de R$ 4.057,58 mais auxílios. Inscrições gratuitas pela internet até 16 de dezembro.",
+      "source": "Monster Concursos",
+      "url": "https://www.monsterconcursos.com.br/blog/concurso-prefeitura-de-cerejeiras-ro-2026"
+    },
+    {
       "cat": "saudegeral",
       "date": "2026-12-08",
       "title": "Em Duque de Caxias, crianças com diabetes recebem sensor de glicose pelo SUS",
@@ -656,6 +728,14 @@
       "summary": "Pesquisa do Instituto Ideia mostra que 67% da população (72% das mulheres) apoia a proibição das apostas on-line; entre quem conhece alguém que parou de apostar, 66% notaram melhora na saúde mental e 79% viram menos brigas em família.",
       "source": "Agora Litoral (pesquisa Instituto Ideia)",
       "url": "https://agoralitoral.com.br/2026/12/08/fim-das-bets-tem-apoio-de-67-dos-brasileiros-aponta-pesquisa/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-07",
+      "title": "Estado do Rio: Magé, Mesquita e capital são certificados por evitar transmissão de infecções de mãe para filho",
+      "summary": "O Ministério da Saúde reconheceu seis municípios fluminenses por boas práticas contra a transmissão vertical de HIV, hepatite B e sífilis. Magé recebeu prata para HIV e a cidade do Rio, prata para hepatite B, ambas pela primeira vez; Mesquita, Barra Mansa e Petrópolis ganharam bronze para hepatite B, e Teresópolis, para sífilis.",
+      "source": "Site da Baixada",
+      "url": "https://sitedabaixada.com.br/saude/2026/12/07/mage-e-mesquita-recebem-reconhecimento-por-acoes-contra-transmissao-vertical-de-infeccoes"
     },
     {
       "cat": "pratica",
@@ -2232,22 +2312,6 @@
       "summary": "A investigação, concluída em Marilena (noroeste do estado), apurou ataques de ódio compartilhados em um grupo de aplicativo de mensagens.",
       "source": "Agora Litoral",
       "url": "https://agoralitoral.com.br/2026/11/13/policia-civil-indicia-homem-por-homofobia-e-transfobia-no-parana/"
-    },
-    {
-      "cat": "pratica",
-      "date": "2026-11-12",
-      "title": "CRP-05 (RJ) abre concurso público com banca FGV",
-      "summary": "São 37 vagas imediatas, a maioria para psicólogo, com salários de R$ 3.077,42 a R$ 7.313,35 (CLT). Inscrições até as 16h de 17 de dezembro, só pelo site da FGV.",
-      "source": "Diário do Rio",
-      "url": "https://diariodorio.com/economia/mercado-de-trabalho/2026/11/12/conselhor-regional-de-psicologia-abre-concurso-com-37-vagas.html"
-    },
-    {
-      "cat": "musica",
-      "date": "2026-11-12",
-      "title": "Grammy Latino: Amaro Freitas, Criolo e Dino D’Santiago levam melhor álbum de MPB",
-      "summary": "Na 27ª edição, em Las Vegas, o Brasil também comemorou Leci Brandão em samba/pagode e o primeiro gramofone de Anitta, além de prêmios para Urias e Emicida.",
-      "source": "O Hoje",
-      "url": "https://ohoje.com/2026/11/12/grammy-latino-2026-confira-os-vencedores-e-indicados/"
     }
   ]
 }
