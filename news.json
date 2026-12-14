@@ -1,6 +1,134 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
+    {
+      "cat": "saude",
+      "date": "2026-12-13",
+      "title": "União gasta 63 vezes mais com benefícios por transtornos mentais do que com prevenção",
+      "summary": "Estudo do Instituto Cactus com o Observatório da Qualidade do Gasto Público do Insper mostra que, em 2025, o governo federal destinou R$ 21,2 bilhões a benefícios do INSS ligados a transtornos mentais e só R$ 330 milhões a ações de prevenção. Os pesquisadores apontam que a fatia da RAPS no orçamento federal da saúde encolheu e atribuem o quadro à falta de planejamento.",
+      "source": "Jornal GGN (com informações da Folha)",
+      "url": "https://jornalggn.com.br/saude/governo-federal-gasta-63-vezes-mais-com-beneficios-por-transtornos-mentais-do-que-com-prevencao"
+    },
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-14",
+      "title": "Psicanalista da USP lança livro que olha a traição sem moralismo",
+      "summary": "Em “Do amor e seu avesso” (Planeta), Lucas Bulamah parte de Freud para tratar a traição como possibilidade presente em todo vínculo amoroso. Ele sustenta que nem os relacionamentos abertos desfazem essa tensão.",
+      "source": "O Hoje",
+      "url": "https://ohoje.com/coluna/psicanalista-defende-outro-olhar-sobre-a-traicao-em-novo-livro/"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-13",
+      "title": "Jovens de 18 a 25 anos têm a pior saúde mental entre todas as idades, aponta estudo em 92 países",
+      "summary": "Pesquisa com 53,8 mil pessoas, publicada na Social Indicators Research, encontrou sintomas moderados ou graves de ansiedade e depressão em 28,6% dos jovens adultos, contra 22,6% na média geral. O Brasil teve a quarta maior amostra, e os jovens brasileiros ficaram entre os de menor bem-estar.",
+      "source": "Gazeta do Povo",
+      "url": "https://www.gazetadopovo.com.br/saude/estudo-com-53-mil-pessoas-aponta-pior-saude-mental-entre-jovens-de-18-a-25-anos/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-13",
+      "title": "Estado do Rio registra a terceira morte por mpox no ano; vítima era de Magé",
+      "summary": "A pessoa, moradora de Magé, na Baixada Fluminense, estava internada no INI/Fiocruz, referência estadual para a doença. O estado já soma 769 casos confirmados em 2026, mais de seis vezes o total de 2025.",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/rio-de-janeiro-confirma-terceira-morte-por-mpox-vitima-era-de-mage/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-13",
+      "title": "Projeto quer receitas ilustradas no SUS para quem tem dificuldade de leitura",
+      "summary": "O PL 6.183/2026, apresentado na Câmara, prevê receitas com imagens indicando horários, doses e cuidados, como complemento à prescrição comum, para pacientes com baixa alfabetização ou barreiras de idioma. A proposta ainda vai passar pelas comissões.",
+      "source": "VG Notícias",
+      "url": "https://www.vgnoticias.com.br/politica/receitas-medicas-com-imagens-poderao-ser-obrigatorias-no-sus-em-todo-o-brasil/156382"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-13",
+      "title": "Último dia: seleção do Ministério da Saúde aceita psicólogos, com salários até R$ 10,3 mil",
+      "summary": "O processo seletivo temporário tem 759 vagas, e Psicologia está entre as formações aceitas para analista (R$ 7.647,20) e gestor (R$ 10.354,29, em Brasília). As inscrições terminam às 23h59 desta segunda (14), no site do Instituto Avalia, com taxa de R$ 60 paga até 15/12.",
+      "source": "Notícias Concursos",
+      "url": "https://noticiasconcursos.com.br/edital-publicado-ministerio-da-saude-abre-inscricoes-para-processo-seletivo-com-759-vagas/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-13",
+      "title": "Leci Brandão encerra o projeto Próxima Parada Samba com show gratuito no Centro do Rio",
+      "summary": "O encerramento do projeto criado por Luana Carvalho, filha de Beth Carvalho, foi no domingo (13), das 14h às 22h, nos pilotis do Palácio Capanema. Teve também roda do Cacique de Ramos e aula de Luiz Antonio Simas, e os encontros mensais seguem até fevereiro.",
+      "source": "DG RJ",
+      "url": "https://dgrj.com.br/cultura/leci-brandao-show-gratuito-palacio-capanema-domingo"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-13",
+      "title": "Festival Saravá reúne Caetano, Tom Zé, Seu Jorge e Luedji Luna em Florianópolis",
+      "summary": "A 12ª edição do festival foi no sábado (12) e no domingo (13), no Alcateia Park Campeche. No sábado tocaram Seu Jorge, Tom Zé, Gaby Amarantos e Luedji Luna, e no domingo Johnny Hooker, Rachel Reis, Caetano Veloso e Os Mutantes.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/festival-sarava-2026-abertura-programacao-domingo/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-13",
+      "title": "TV Brasil celebra os 91 anos de Alaíde Costa com especial raro de 1981",
+      "summary": "O programa Recordar TV exibiu no domingo (13) “Água Viva”, especial gravado pela antiga TVE do Rio, com a cantora ao lado de Maurício Tapajós. Há reprise às quintas, às 22h30, e o especial também está no app TV Brasil Play.",
+      "source": "Agenda do Poder",
+      "url": "https://agendadopoder.com.br/programa-celebra-os-91-anos-de-alaide-costa-com-show-historico/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-13",
+      "title": "Thiaguinho anuncia “Tempo”, álbum dos 25 anos de carreira",
+      "summary": "O disco do sambista terá 15 faixas, cada uma com uma palavra no título, e sai em janeiro de 2027. O primeiro single é “Gratidão”, e o cantor diz que este é o trabalho mais sensível que já fez.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/thiaguinho-entrevista-25-anos-album-tempo/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-13",
+      "title": "São Gonçalo faz a 23ª Parada da Liberdade LGBTI+",
+      "summary": "O Centro da cidade recebeu no domingo (13) a passeata com o tema “Liberdade, Dignidade e Respeito!”, com shows e artistas do Festival LIBERART. A pauta foi a defesa de direitos e o combate à discriminação.",
+      "source": "A Tribuna (RJ)",
+      "url": "https://www.atribunarj.com.br/materia/parada-lgbti-reune-participantes-no-centro-de-sao-goncalo"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-12",
+      "title": "Fumaça das queimadas causa a segunda morte em Santarém (PA)",
+      "summary": "A cidade, em emergência de saúde pública desde novembro, já teve 558 atendimentos ligados à fumaça. A Defesa Civil orienta crianças, idosos, gestantes e pessoas com doenças cardíacas ou respiratórias a evitar a exposição, usar máscara e manter janelas fechadas.",
+      "source": "O Tempo (Agência Brasil)",
+      "url": "https://www.otempo.com.br/brasil/2026/12/12/santarem-registra-2-morte-por-intoxicacao-causada-por-queimadas"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-12",
+      "title": "Força Nacional do SUS ganha base em Recife para emergências no Nordeste",
+      "summary": "A unidade vai reforçar a resposta a eventos climáticos extremos em Pernambuco, Paraíba e Rio Grande do Norte, em articulação com o Samu e a vigilância em saúde. Faz parte de uma rede de nove bases no país, com investimento de R$ 31,5 milhões.",
+      "source": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-inaugura-base-em-recife-para-agilizar-resposta-emergencias"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-12",
+      "title": "Parada de Taguatinga sai às ruas sem a verba prometida pelo GDF",
+      "summary": "A segunda maior parada do DF foi mantida para domingo (13) mesmo sem os R$ 750 mil de emenda parlamentar que o governo distrital não liberou. A organização tratou a edição como resposta política à falta de repasse.",
+      "source": "Guia Gay Brasília",
+      "url": "https://www.guiagaybrasilia.com.br/noticias/cidadania/mesmo-sem-dinheiro-parada-de-taguatinga-2026-sai-neste-domingo-13"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-12",
+      "title": "Rio passa Nova York como destino LGBTQIAPN+ preferido para o Réveillon",
+      "summary": "Relatório anual do aplicativo Grindr coloca o Rio, e a virada em Copacabana, à frente de Nova York, Bangcoc, Londres e Berlim. O Rock in Rio aparece entre os eventos que mais marcaram a comunidade em 2026.",
+      "source": "O Tempo",
+      "url": "https://www.otempo.com.br/comportamento/2026/12/12/rio-de-janeiro-supera-nova-york-e-vira-destino-favorito-da-comunidade-lgbtqiapn-no-reveillon"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-12",
+      "title": "Gaslighting atinge jovens de ambos os sexos, sugere estudo",
+      "summary": "Na pesquisa com 217 universitários eslovacos, a maioria disse já ter sofrido manipulação do tipo gaslighting em um namoro, e o gênero não explicou quem foi mais exposto. Pesaram mais a duração do comportamento e a idade em que ele começou.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/do-women-experience-more-gaslighting-than-men-new-study-of-young-adults-complicates-the-picture/"
+    },
     {
       "cat": "psicologia",
       "date": "2026-12-12",
@@ -32,6 +160,70 @@
       "summary": "Um tomógrafo cedido pelo governo do estado atende das 8h às 17h, por ordem de chegada, pacientes a partir de 14 anos com pedido médico original, RG, Cartão SUS e comprovante de residência. Não serão feitos exames com contraste nem angiotomografias.",
       "source": "Site da Baixada",
       "url": "https://sitedabaixada.com.br/saude/2026/12/12/sao-joao-de-meriti-tera-tomografias-sem-agendamento-entre-14-e-18-de-dezembro"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-11",
+      "title": "Novo livro-reportagem de Daniela Arbex vai virar obra audiovisual",
+      "summary": "A Boutique Filmes comprou os direitos de “Para onde voam as gaivotas”, livro de Daniela Arbex que a Intrínseca ainda vai lançar. A autora de “Holocausto brasileiro” narra a história esquecida de uma brasileira, com pesquisa feita entre o Brasil e a Inglaterra.",
+      "source": "Tela Viva",
+      "url": "https://telaviva.com.br/11/12/2026/boutique-filmes-adaptara-para-onde-voam-as-gaivotas-novo-livro-de-daniela-arbex/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-11",
+      "title": "Fux adia de novo no STF o julgamento da lei de Londrina contra atletas trans",
+      "summary": "O ministro pediu mais tempo e travou por mais 90 dias a análise da lei municipal que exclui pessoas trans de equipes e competições na cidade. O relator, Cristiano Zanin, já votou para derrubar a norma, questionada pela Aliança Nacional LGBTI+ e pela ABRAFH.",
+      "source": "CartaCapital",
+      "url": "https://www.cartacapital.com.br/justica/fux-volta-a-suspender-julgamento-de-lei-que-proibe-atletas-trans-em-competicoes/"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-11",
+      "title": "MPF denuncia homem de MS por post contra pessoas LGBTQIA+",
+      "summary": "O Ministério Público Federal acusou um morador de Brasilândia (MS) de incitar discriminação em publicação no X, após representação da Aliança Nacional LGBTI+. O órgão recusou acordo e pede condenação e indenização por dano moral coletivo.",
+      "source": "MPF",
+      "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-ms/noticias/mpf-denuncia-homem-por-crime-de-discriminacao-contra-a-comunidade-lgbtqia-em-publicacao-em-rede-social"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-11",
+      "title": "Entidade prepara ações contra Aguinaldo Silva por comentário sobre Liniker",
+      "summary": "A Associação do Orgulho LGBTQIAPN+ de São Paulo anunciou que vai entrar na Justiça, na esfera civil e na criminal, contra o autor de novelas por um comentário considerado transfóbico sobre a cantora. O pedido de indenização é de R$ 1 milhão.",
+      "source": "POPline",
+      "url": "https://portalpopline.com.br/aguinaldo-silva-alvo-acao-transfobia-contra-liniker"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-11",
+      "title": "Sono melhor depende da luz da manhã, não do sol do dia todo",
+      "summary": "Um levantamento da Universidade Federal de Ouro Preto com 1.762 adultos, analisado junto a um estudo norte-americano, mostra que a luz antes das 10h foi a única exposição ligada a adormecer mais cedo e mais rápido. O total de sol recebido ao longo do dia não fez diferença clara.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/psychology-says-better-rest-isnt-tied-to-how-much-sun-you-get-all-day-but-to-a-time-of-day-most-people-spend-indoors/"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-11",
+      "title": "Leopoldina (MG) seleciona psicólogo para a assistência social",
+      "summary": "O cadastro de reserva paga R$ 3.422,89 por 40 horas semanais, com mais R$ 800 de auxílio-alimentação. As inscrições são gratuitas e vão de 14 a 18 de dezembro, pela internet.",
+      "source": "PCI Concursos",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-leopoldina-mg-abre-selecao-para-psicologo-na-assistencia-social"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-11",
+      "title": "Juruena (MT) abre seleção para psicólogo",
+      "summary": "A vaga é na secretaria de Assistência Social, com salário de R$ 2.901,69 por 40 horas semanais e formação de cadastro de reserva. A inscrição é presencial e vai até 18 de dezembro.",
+      "source": "PCI Concursos",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-juruena-mt-abre-processo-seletivo-para-o-cargo-de-psicologo"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-11",
+      "title": "OAB do Tocantins credencia psicólogos para atender advogados",
+      "summary": "A OAB-TO e a Caixa de Assistência dos Advogados abriram credenciamento gratuito para psicólogas e clínicas com inscrição no CRP-23. As sessões on-line pagam R$ 100 e as presenciais, R$ 150, e o edital fica aberto por 12 meses.",
+      "source": "Agora Tocantins",
+      "url": "https://agora-to.com.br/oabto-e-caato-abrem-credenciamento-de-profissionais-de-psicologia-para-o-programa-acolher-para-fortalecer"
     },
     {
       "cat": "livros",
@@ -200,6 +392,30 @@
       "summary": "\"Noite de Formatura\", com 11 faixas e produção de Tuninho Villas, chegou às plataformas na sexta (11), com Robertinho Silva, Carlos Malta e Kiko Continentino entre os convidados.",
       "source": "Rio é Aqui",
       "url": "https://rioeaqui.com.br/materia/2026_aos-86-anos-ze-carlos-medeiros-reune-feras-da-mpb--a9qr1q"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-10",
+      "title": "TV Brasil exibe nesta segunda (14) reportagem sobre a saúde da população trans",
+      "summary": "O Caminhos da Reportagem \"Ser tão, ser trans\" vai ao ar às 23h e mostra o acesso ao processo transexualizador no SUS, as filas e as críticas às regras mais restritivas do CFM, com depoimentos de sete pessoas trans.",
+      "source": "TV Brasil",
+      "url": "https://tvbrasil.ebc.com.br/caminhos-da-reportagem/2026/12/ser-tao-ser-trans-saude-integral-para-populacao-trans-no-brasil"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-10",
+      "title": "Vera Pinto lança romance de autoficção que passa pela Baixada Fluminense",
+      "summary": "“Anatomia insana” (Sebo Vermelho) acompanha uma mulher que revê a própria vida afetiva entre Natal, Coimbra, Madri e a Baixada Fluminense da infância, na época da ditadura. O lançamento foi no sábado (12), em Natal (RN).",
+      "source": "Saiba Mais",
+      "url": "https://saibamais.jor.br/2026/12/vera-pinto-lanca-anatomia-insana-romance-de-autoficcao-em-natal/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-10",
+      "title": "Miguel D'Alte vence o Prêmio José Saramago com romance que a Record vai publicar",
+      "summary": "O escritor do Porto venceu o prêmio para romances inéditos de autores com até 40 anos, no valor de 40 mil euros, com “O lugar onde tudo se desvanece”. O livro sairá no Brasil pelo Grupo Editorial Record.",
+      "source": "PublishNews",
+      "url": "https://www.publishnews.com.br/materias/2026/12/10/miguel-dalte-premio/"
     },
     {
       "cat": "saude",
@@ -380,6 +596,22 @@
     {
       "cat": "saude",
       "date": "2026-12-09",
+      "title": "Curso gratuito de arte, cultura e saúde mental tem inscrições até quarta (16)",
+      "summary": "Ministério da Cultura, Ministério da Saúde e Fiocruz fazem nesta segunda (14), às 9h30, um webinário no YouTube do LAPS/Fiocruz para divulgar o curso on-line \"Arte-Cultura e Saúde Mental\". São 180 vagas gratuitas, com 30 horas de carga horária.",
+      "source": "Minuto MT",
+      "url": "https://minutomt.com.br/geral/minc-participa-de-webinario-sobre-arte-cultura-e-saude-mental-nesta-segunda-feira-14/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-09",
+      "title": "Psicólogas baianas lançam livros sobre autismo e sobre luto em Salvador",
+      "summary": "Jaciara Lino Dias escreveu sobre o papel do psicólogo na capacitação de mães de crianças autistas, e Juliana Sales Correia lançou “O anel que tu me destes”, romance sobre o luto não reconhecido. Os lançamentos foram no sábado (12), na Livraria LDM do Shopping Bela Vista.",
+      "source": "Bahia Social Vip",
+      "url": "https://bahiasocialvip.com.br/2026/12/livraria-ldm-recebe-dois-lancamentos-de-livros-de-psicologas-baianas/"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-09",
       "title": "Senado vai debater a proibição das bets, incluindo os danos à saúde mental",
       "summary": "A Comissão de Assuntos Econômicos aprovou audiência pública sobre a proposta de banir as apostas on-line, com data a ser marcada ainda em dezembro. O debate vai tratar da medida provisória sobre o tema e dos impactos das bets na saúde mental.",
       "source": "Tribuna do Sertão",
@@ -528,6 +760,14 @@
       "summary": "A turnê \"Djavanear 50 anos\" chega à Arena Pacaembu, em São Paulo, no sábado (12) e no domingo (13), às 20h. A próxima apresentação será no Réveillon de Copacabana.",
       "source": "Tenho Mais Discos Que Amigos!",
       "url": "https://www.tenhomaisdiscosqueamigos.com/2026/12/09/djavan-sao-paulo-pacaembu-ultimos-ingressos/"
+    },
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-08",
+      "title": "Romance de Tadeu Sarmento leva Winnicott à ficção",
+      "summary": "“OMNI: Objeto Materno Não-Identificado” (Caos & Letras) mistura óvnis, maternidade e negligência na infância, inspirado na ideia da mãe suficientemente boa. O livro foi lançado em Belo Horizonte no sábado (12).",
+      "source": "Estado de Minas",
+      "url": "https://www.em.com.br/pensar/2026/12/7551149-tadeu-sarmento-lanca-em-bh-romance-que-junta-maternidade-psicanalise-e-discos-voadores.html"
     },
     {
       "cat": "pratica",
@@ -1826,14 +2066,6 @@
       "url": "https://billboard.com.br/vini-vercillo-2o-album-licoes-pai-jorge/"
     },
     {
-      "cat": "musica",
-      "date": "2026-12-02",
-      "title": "No Rio, Trem do Samba sai da Central neste sábado",
-      "summary": "A 31ª edição, em 5/12, tem shows a partir das 15h na Central do Brasil, com Velhas Guardas e Marquinhos de Oswaldo Cruz, e trens especiais às 18h24 para três palcos em Oswaldo Cruz.",
-      "source": "ABIH-RJ",
-      "url": "https://abihrj.com.br/noticias/trem-do-samba-2026-central-do-brasil-oswaldo-cruz-5-dezembro"
-    },
-    {
       "cat": "saude",
       "date": "2026-12-02",
       "title": "SUS vai capacitar profissionais para reconhecer sinais de violência contra mulheres",
@@ -2306,12 +2538,12 @@
       "url": "https://ubirataonline.com.br/homem-denunciado-pelo-mppr-por-crimes-de-transfobia-e-homicidio-praticados-em-onibus-biarticulado-em-curitiba-em-2024-e-condenado-a-37-anos-de-prisao/"
     },
     {
-      "cat": "violencia",
-      "date": "2026-11-13",
-      "title": "Polícia do Paraná indicia homem por áudios homofóbicos e transfóbicos",
-      "summary": "A investigação, concluída em Marilena (noroeste do estado), apurou ataques de ódio compartilhados em um grupo de aplicativo de mensagens.",
-      "source": "Agora Litoral",
-      "url": "https://agoralitoral.com.br/2026/11/13/policia-civil-indicia-homem-por-homofobia-e-transfobia-no-parana/"
+      "cat": "pratica",
+      "date": "2026-11-16",
+      "title": "Últimos dias: CRP-RJ tem concurso com 18 vagas para psicólogo",
+      "summary": "O concurso do Conselho Regional de Psicologia do Rio (CRP-05), organizado pela FGV, tem 37 vagas, 18 delas para psicólogo na sede e nas subsedes, com salário de R$ 6.532,76. As inscrições vão até 17 de dezembro.",
+      "source": "TV Sim Brasil",
+      "url": "https://tvsimbrasil.com.br/rj/rio-de-janeiro/concursos/noticia/2026/11/16/crp-rj-abre-concurso-37-vagas-psicologo"
     }
   ]
 }
