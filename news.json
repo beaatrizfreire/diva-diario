@@ -1,13 +1,181 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
     {
       "cat": "saude",
-      "date": "2026-12-13",
-      "title": "União gasta 63 vezes mais com benefícios por transtornos mentais do que com prevenção",
-      "summary": "Estudo do Instituto Cactus com o Observatório da Qualidade do Gasto Público do Insper mostra que, em 2025, o governo federal destinou R$ 21,2 bilhões a benefícios do INSS ligados a transtornos mentais e só R$ 330 milhões a ações de prevenção. Os pesquisadores apontam que a fatia da RAPS no orçamento federal da saúde encolheu e atribuem o quadro à falta de planejamento.",
-      "source": "Jornal GGN (com informações da Folha)",
-      "url": "https://jornalggn.com.br/saude/governo-federal-gasta-63-vezes-mais-com-beneficios-por-transtornos-mentais-do-que-com-prevencao"
+      "date": "2026-12-14",
+      "title": "Recife acumula quase 74 mil pedidos em saúde mental, com espera de mais de um ano",
+      "summary": "Dados entregues ao MPPE mostram filas longas para psicologia e psiquiatria no SUS do Recife, com mediana de 432 dias para consulta com psicólogo. O Ministério Público deu à prefeitura 90 dias para apresentar plano de ampliação do atendimento.",
+      "source": "Diário de Pernambuco",
+      "url": "https://diariodepernambuco.com.br/pernambuco/2026/12/11731528-recife-tem-quase-74-mil-pedidos-de-atendimento-em-saude-mental-e-espera-supera-dois-anos.html"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-14",
+      "title": "TRT-2 mantém indenização de R$ 1,5 milhão a bancária que adoeceu pelo trabalho",
+      "summary": "A Justiça do Trabalho confirmou que metas abusivas e cortes de pessoal levaram uma funcionária do Bradesco a desenvolver burnout, depressão, ansiedade e TEPT. Além da indenização, foi mantida pensão vitalícia de metade da média salarial.",
+      "source": "Correio (Salvador)",
+      "url": "https://www.correio24horas.com.br/brasil/banco-e-condenado-a-pagar-r-15-milhao-a-funcionaria-que-desenvolveu-burnout-por-pressao-no-trabalho-1226"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-14",
+      "title": "Fiocruz lança rede de pesquisa sobre o cuidado à população em situação de rua",
+      "summary": "Seminário na ENSP/Fiocruz, no Rio, nesta terça (15) cria a rede Olhar das Ruas e lança publicações, entre elas um livro sobre atenção psicossocial para pessoas em situação de rua.",
+      "source": "Combate Racismo Ambiental / Informe Ensp",
+      "url": "https://racismoambiental.net.br/2026/12/14/fiocruz-reune-pesquisadores-gestores-e-movimentos-sociais-para-debater-o-cuidado-a-populacao-em-situacao-de-rua/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-14",
+      "title": "Testes de QI medem pior a inteligência de quem tem habilidade alta",
+      "summary": "Meta-análise com 42 mil crianças e adolescentes, publicada no Psychological Bulletin, mostra que o fator geral de inteligência explica bem menos o desempenho nas faixas de QI alto. Os autores pedem cautela ao usar o escore total para identificar altas habilidades.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/after-nearly-a-century-of-debate-psychologists-analyzed-42000-kids-to-test-whether-iq-works-the-same-for-everyone/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-14",
+      "title": "Médicos convocam greve nacional de 24 horas para sexta (18)",
+      "summary": "A Federação Nacional dos Médicos chamou a paralisação contra terceirização, pejotização, plantões mais baratos e salários atrasados; a adesão depende dos sindicatos estaduais e urgências e emergências devem ser mantidas.",
+      "source": "SP Diário",
+      "url": "https://spdiario.com.br/noticias/saude/medicos-convocam-greve-nacional-para-18-de-dezembro-contra-precarizacao-do-trabalho.html"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-14",
+      "title": "No Rio, cidade entra no nível 3 de calor e prefeitura reforça cuidados",
+      "summary": "Com índice de calor entre 36°C e 40°C previsto por pelo menos três dias, a orientação é evitar sol entre 10h e 16h, beber água mesmo sem sede, evitar álcool e procurar uma unidade de saúde em caso de tontura ou mal-estar.",
+      "source": "Correio da Manhã",
+      "url": "https://www.correiodamanha.com.br/rio-de-janeiro/2026/12/343281-rio-atinge-nivel-3-de-calor-e-temperatura-pode-chegar-aos-40c.html"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-14",
+      "title": "Estado do Rio passa a transferir pacientes adultos de helicóptero entre hospitais",
+      "summary": "No primeiro voo, um jovem ferido em acidente de moto em Búzios chegou ao Hospital Alberto Torres, em São Gonçalo, em cerca de 30 minutos, contra 2h30 por terra. Antes o serviço aeromédico estadual atendia só bebês e crianças.",
+      "source": "Manchete Rio",
+      "url": "https://mancheterio.com.br/helicoptero-da-saude-realiza-primeiro-transporte-inter-hospitalar-de-adulto-no-rio/"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-14",
+      "title": "Instituto Federal Fluminense (RJ) abre concurso com cargo de psicólogo",
+      "summary": "O edital de técnicos-administrativos do IFFluminense inclui psicólogo, com vencimento básico entre R$ 2.607,70 e R$ 5.215,39 conforme cargo e jornada. Inscrições de 15/12 a 18/01/2027 pelo Instituto AOCP (taxa de R$ 95); provas em 4/4 em Campos, Itaperuna, Macaé e Cabo Frio.",
+      "source": "Concursos no Brasil",
+      "url": "https://concursosnobrasil.com/concursos/rj/2026/12/14/concurso-ifflu-rj-e-divulgado-com-131-vagas"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-14",
+      "title": "Lucas do Rio Verde (MT) paga R$ 8,7 mil a psicólogo em concurso",
+      "summary": "A prefeitura forma cadastro reserva para psicólogo, com salário de R$ 8.756,39. Inscrições de 16/12/2026 a 20/01/2027 no site do Instituto Selecon; pedidos de isenção em 16 e 17/12.",
+      "source": "Ache Concursos",
+      "url": "https://www.acheconcursos.com.br/concursos-mato-grosso/prefeitura-de-lucas-do-rio-verde-mt-concurso-edital-95346"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-14",
+      "title": "Camapuã (MS) seleciona psicólogo educacional por R$ 8,1 mil",
+      "summary": "Seleção gratuita da prefeitura inclui a função de psicólogo educacional, com salário de R$ 8.103,96. Inscrições pela internet de 15/12 (7h) a 21/12/2026 (23h59).",
+      "source": "Concursos no Brasil",
+      "url": "https://concursosnobrasil.com/concursos/ms/2026/12/14/processo-seletivo-prefeitura-de-camapua-ms-tem-edital-divulgado"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-14",
+      "title": "Silveirânia (MG) tem vaga de psicólogo com inscrição nesta semana",
+      "summary": "Uma vaga para psicólogo, com salário de R$ 2.930,81 e exigência de registro no conselho. A inscrição é presencial em 16 e 17/12, com agendamento prévio por telefone ou e-mail em 14 e 15/12.",
+      "source": "Concursos no Brasil",
+      "url": "https://concursosnobrasil.com/concursos/mg/2026/12/14/processo-seletivo-silveirania-mg-prefeitura-abre-2-editais"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-14",
+      "title": "Governo apresenta sistema que mapeia a rede de atendimento LGBTQIA+",
+      "summary": "No fechamento do Seminário Nacional LGBTQIA+, a secretaria do Ministério dos Direitos Humanos lançou o Simona, ferramenta que localiza serviços da rede de proteção no país. Também foram divulgados um balanço do programa Bem Viver+ e uma cartilha com o Acnur sobre pessoas LGBTQIA+ refugiadas.",
+      "source": "Minuto MT",
+      "url": "https://minutomt.com.br/geral/seminario-nacional-lgbtqia-marca-o-encerramento-do-ano-com-novas-entregas-e-avancos-nas-politicas-de-cidadania/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-14",
+      "title": "Parada de Taguatinga acontece mesmo sem a verba do GDF",
+      "summary": "A 19ª edição reuniu público de várias gerações na Praça do Relógio, com o tema da resistência e artistas locais. Os organizadores contam que a falta de repasse prejudicou a estrutura do evento, e a mediação do MPDFT não resolveu o financiamento.",
+      "source": "Jornal de Brasília",
+      "url": "https://jornaldebrasilia.com.br/brasilia/parada-do-orgulho-lgbtqia-movimenta-o-centro-de-taguatinga-com-musica-e-diversidade/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-14",
+      "title": "Documentário sobre a imprensa LGBT+ brasileira estreia na quinta (17)",
+      "summary": "O filme de Lufe Steffen conta seis décadas de publicações, do Snob, de 1963, ao Lampião da Esquina e aos portais digitais. Ele estreia no Canal Brasil às 20h e também fica disponível no streaming.",
+      "source": "Rolling Stone Brasil",
+      "url": "https://rollingstone.com.br/cinema/documentario-sobre-historia-da-imprensa-lgbtqia-brasileira-estreia-no-canal-brasil"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-14",
+      "title": "Parlamento de Gana aprova pela terceira vez lei que criminaliza pessoas LGBTQ+",
+      "summary": "O texto prevê prisão para pessoas LGBTQ+ e para quem as apoiar ou promover, e agora vai à sanção do presidente John Mahama, que já disse que vai assinar. Uma versão anterior, aprovada em 2024, caducou sem sanção.",
+      "source": "PinkNews",
+      "url": "https://www.thepinknews.com/2026/12/14/ghana-anti-lgbtq-bill-2026-2/"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-14",
+      "title": "Mulher trans com medida protetiva é morta em Rio Verde (GO); ex-namorado é preso",
+      "summary": "Dannyela Pereira da Silva, de 24 anos, foi assassinada no domingo (13), e o ex-companheiro foi preso em flagrante pela PM de Goiás. A Polícia Civil investiga o caso como feminicídio e vai apurar por que a medida protetiva não bastou para protegê-la.",
+      "source": "Jornal Opção",
+      "url": "https://www.jornalopcao.com.br/policia/mulher-trans-e-morta-com-golpe-de-faca-em-rio-verde-ex-namorado-e-preso-904833/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-14",
+      "title": "Thriller de Riley Sager segue no topo; Socorro Acioli é a 2ª em ficção",
+      "summary": "\"O massacre da família Hope\", suspense da Intrínseca, lidera a lista Nielsen-PublishNews pela segunda semana. Entre os brasileiros, \"A cabeça do santo\", de Socorro Acioli, é o 2º em ficção, e a psicanalista Ana Suy aparece com \"A gente mira no amor e acerta na solidão\".",
+      "source": "PublishNews",
+      "url": "https://www.publishnews.com.br/materias/2026/12/14/riley-sager-mantem-a-lideranca-da-lista-nielsen-publishnews-pela-segunda-semana-seguida/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-14",
+      "title": "Livro reúne histórias inéditas de Manoel de Barros nos 110 anos do poeta",
+      "summary": "O jornalista Bosco Martins lança a 2ª edição ampliada de \"Diálogos do Ócio – Inventário de Amizade\" (Editora UFMS), fruto de quase 30 anos de convivência com o poeta. O lançamento é nesta quarta (16/12), em Campo Grande (MS).",
+      "source": "JD1 Notícias",
+      "url": "https://www.jd1noticias.com/cidade/2026/12/14/jornalista-lanca-livro-com-historias-ineditas-de-manoel-de-barros-pelos-110-anos-do-poeta.html"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-14",
+      "title": "Editora Bloomsbury recebe primeira parcela de acordo com empresa de IA",
+      "summary": "A Bloomsbury recebeu £ 7,2 milhões como primeira parte do acordo coletivo de US$ 1,5 bilhão sobre livros pirateados usados para treinar inteligência artificial. Ainda não está claro como o valor será dividido com os autores.",
+      "source": "PublishNews",
+      "url": "https://www.publishnews.com.br/materias/2026/12/14/bloomsbury-anthropic/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-14",
+      "title": "Djavan encerra temporada paulistana no Pacaembu com emoção",
+      "summary": "No domingo (13/12), na Mercado Livre Arena Pacaembu, Djavan fez o último de quatro shows da turnê \"Djavanear 50 Anos\" em São Paulo. Teve bloco acústico, homenagem a Gal Costa e painéis com obras de Portinari e Vik Muniz.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/djavan-ultima-noite-sao-paulo/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-14",
+      "title": "Carlinhos Brown recebe Os Garotin, Tiago Iorc e Xand Avião em Salvador",
+      "summary": "O \"Sarau du Brown\" celebrou a música e a cultura afro-brasileira no domingo (13/12), no Candyall Guetho Square, em Salvador. A próxima edição está marcada para 10/01/2027.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/carlinhos-brown-os-garotin-tiago-iorc-xand-aviao/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-14",
+      "title": "Titãs reúnem formação clássica em turnê dos 30 anos do \"Acústico MTV\"",
+      "summary": "Com Nando Reis, Paulo Miklos e orquestra no palco, a turnê começa em 07/08/2027 em São Paulo; no Rio, o show é em 20/11/2027, na Farmasi Arena. A pré-venda abre nesta terça (15/12) e a venda geral em 17/12, pela Eventim.",
+      "source": "Diário do Grande ABC",
+      "url": "https://www.dgabc.com.br/Noticia/4374229/titas-volta-a-se-reunir-para-turne-de-30-anos-do-acustico-mtv-veja-as-datas"
     },
     {
       "cat": "psicanalise",
@@ -16,6 +184,62 @@
       "summary": "Em “Do amor e seu avesso” (Planeta), Lucas Bulamah parte de Freud para tratar a traição como possibilidade presente em todo vínculo amoroso. Ele sustenta que nem os relacionamentos abertos desfazem essa tensão.",
       "source": "O Hoje",
       "url": "https://ohoje.com/coluna/psicanalista-defende-outro-olhar-sobre-a-traicao-em-novo-livro/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-13",
+      "title": "Conversar com as filhas sobre machismo pode aproximar pais da igualdade de gênero",
+      "summary": "Estudos com mais de 1.300 pais indicam que ter filha, por si só, não muda atitudes; o que pesa são as conversas sobre tratamento injusto vividas por elas. Em experimento, relembrar essas conversas aumentou o apoio à igualdade.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/when-daughters-describe-sexism-an-unexpected-emotion-aligns-with-fathers-support-for-equality-new-psychology-research-finds/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-13",
+      "title": "Pais com mais dificuldade de vínculo reconhecem melhor o cheiro do filho",
+      "summary": "Em estudo com 86 pares de pais e bebês de até 3 anos, os pais identificaram o odor do próprio filho acima do acaso. Ao contrário do esperado, quem relatou mais dificuldade de vínculo acertou mais.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/parents-who-experience-bonding-difficulties-are-better-at-recognizing-their-childs-scent/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-13",
+      "title": "Anvisa tira de circulação lote de coxinha congelada e suplementos Tomix",
+      "summary": "O lote de coxinha da Tutti Quitute tinha Salmonella e E. coli acima do permitido; já os suplementos Tomix foram recolhidos por falta de notificação sanitária, sem indício de contaminação. Quem tiver os produtos deve parar de consumir.",
+      "source": "IstoÉ",
+      "url": "https://istoe.com.br/anvisa-coxinha-tutti-quitute-suplementos-tomix-recolhimento"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-13",
+      "title": "Ultraprocessados aparecem ligados a oito tipos de risco à saúde em análise com 8,8 milhões de pessoas",
+      "summary": "Revisão de 51 estudos publicada em revista do grupo BMJ associou o consumo alto desses alimentos a mais problemas digestivos, cardiometabólicos e emocionais, entre outros. Os autores lembram que são associações, não prova de causa.",
+      "source": "Rondoniaovivo",
+      "url": "https://www.rondoniaovivo.com/noticia/brasilemundo/2026/12/13/ultraprocessados-estudo-com-88-milhoes-de-pessoas-aponta-8-riscos-associados-ao-consumo.html"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-13",
+      "title": "Maria Gadú faz 40 anos; Ecad aponta suas músicas mais tocadas",
+      "summary": "Levantamento do Ecad para os 40 anos da cantora mostra \"Shimbalaiê\" como sua canção mais executada nos últimos cinco anos. \"Dona Cila\" é a mais regravada, com 22 versões.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/maria-gadu-musicas-mais-tocadas-brasil/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-13",
+      "title": "TRIVIA, banda de filho e netos de Djavan, lança primeiro audiovisual",
+      "summary": "O trio lançou \"TRV Sessions\", com versões ao vivo em estúdio de faixas do disco de estreia \"MOMENTUM\", sob direção de Max Viana. O primeiro show está previsto para 2027.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/trivia-djavan-trv-sessions-audiovisual-2026/"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-13",
+      "title": "União gasta 63 vezes mais com benefícios por transtornos mentais do que com prevenção",
+      "summary": "Estudo do Instituto Cactus com o Observatório da Qualidade do Gasto Público do Insper mostra que, em 2025, o governo federal destinou R$ 21,2 bilhões a benefícios do INSS ligados a transtornos mentais e só R$ 330 milhões a ações de prevenção. Os pesquisadores apontam que a fatia da RAPS no orçamento federal da saúde encolheu e atribuem o quadro à falta de planejamento.",
+      "source": "Jornal GGN (com informações da Folha)",
+      "url": "https://jornalggn.com.br/saude/governo-federal-gasta-63-vezes-mais-com-beneficios-por-transtornos-mentais-do-que-com-prevencao"
     },
     {
       "cat": "saude",
@@ -40,14 +264,6 @@
       "summary": "O PL 6.183/2026, apresentado na Câmara, prevê receitas com imagens indicando horários, doses e cuidados, como complemento à prescrição comum, para pacientes com baixa alfabetização ou barreiras de idioma. A proposta ainda vai passar pelas comissões.",
       "source": "VG Notícias",
       "url": "https://www.vgnoticias.com.br/politica/receitas-medicas-com-imagens-poderao-ser-obrigatorias-no-sus-em-todo-o-brasil/156382"
-    },
-    {
-      "cat": "pratica",
-      "date": "2026-12-13",
-      "title": "Último dia: seleção do Ministério da Saúde aceita psicólogos, com salários até R$ 10,3 mil",
-      "summary": "O processo seletivo temporário tem 759 vagas, e Psicologia está entre as formações aceitas para analista (R$ 7.647,20) e gestor (R$ 10.354,29, em Brasília). As inscrições terminam às 23h59 desta segunda (14), no site do Instituto Avalia, com taxa de R$ 60 paga até 15/12.",
-      "source": "Notícias Concursos",
-      "url": "https://noticiasconcursos.com.br/edital-publicado-ministerio-da-saude-abre-inscricoes-para-processo-seletivo-com-759-vagas/"
     },
     {
       "cat": "musica",
@@ -88,6 +304,22 @@
       "summary": "O Centro da cidade recebeu no domingo (13) a passeata com o tema “Liberdade, Dignidade e Respeito!”, com shows e artistas do Festival LIBERART. A pauta foi a defesa de direitos e o combate à discriminação.",
       "source": "A Tribuna (RJ)",
       "url": "https://www.atribunarj.com.br/materia/parada-lgbti-reune-participantes-no-centro-de-sao-goncalo"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-12",
+      "title": "Compra de antidepressivos e ansiolíticos cresce 12%, puxada pela geração Z",
+      "summary": "Levantamento com cerca de 35 mil beneficiários de um plano de medicamentos mostra alta maior entre jovens de 14 a 29 anos. Psiquiatras lembram que o dado mede compras, não diagnósticos, e pode refletir mais sofrimento, menos estigma ou mais acesso.",
+      "source": "Tribuna Online (ES)",
+      "url": "https://tribunaonline.com.br/cotidiano/saude/remedios-para-depressao-jovens-z/"
+    },
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-12",
+      "title": "Congresso de Psicanálise de Língua Portuguesa recebe trabalhos até 11 de janeiro",
+      "summary": "A Febrapsi abriu a chamada de resumos (até 200 palavras) para o VII Congresso de Psicanálise de Língua Portuguesa, que será em Lisboa em 23 e 24/4/2027, sobre desamparo e desumanização. As propostas vão por e-mail até 11/1/2027.",
+      "source": "Febrapsi",
+      "url": "https://febrapsi.org/publicacoes/noticias/vii-cplp-abre-inscricoes-e-recebe-propostas-de-trabalhos-ate-11-de-janeiro/"
     },
     {
       "cat": "saudegeral",
@@ -160,6 +392,14 @@
       "summary": "Um tomógrafo cedido pelo governo do estado atende das 8h às 17h, por ordem de chegada, pacientes a partir de 14 anos com pedido médico original, RG, Cartão SUS e comprovante de residência. Não serão feitos exames com contraste nem angiotomografias.",
       "source": "Site da Baixada",
       "url": "https://sitedabaixada.com.br/saude/2026/12/12/sao-joao-de-meriti-tera-tomografias-sem-agendamento-entre-14-e-18-de-dezembro"
+    },
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-11",
+      "title": "Heloísa Ditolvo lê Shakespeare e Caetano à luz da psicanálise",
+      "summary": "No segundo episódio da série da Febrapsi, a psicanalista usa obras de Shakespeare e de Caetano Veloso para pensar amor e ódio, adoecimento, solidão e desejo.",
+      "source": "Febrapsi",
+      "url": "https://febrapsi.org/publicacoes/noticias/arte-afeto-e-psicanalise-com-heloisa-ditolvo-parte-2/"
     },
     {
       "cat": "livros",
@@ -1554,14 +1794,6 @@
       "url": "https://www.opovo.com.br/noticias/brasil/2026/12/04/comissao-de-anistia-reconhece-perseguicao-a-populacao-lgbt-na-ditadura.html"
     },
     {
-      "cat": "lgbt",
-      "date": "2026-12-04",
-      "title": "Seminário em Natal debate o atendimento de pessoas trans no SUS",
-      "summary": "O III TRANSvivendo o SUS, neste domingo (7), no Instituto Ágora da UFRN, discute o desrespeito ao nome social nas UBS e sedia o primeiro encontro dos ambulatórios trans do Rio Grande do Norte.",
-      "source": "Saiba Mais",
-      "url": "https://saibamais.jor.br/2026/12/transvivendo-o-sus-discute-desafios-da-saude-de-pessoas-trans-no-rn"
-    },
-    {
       "cat": "violencia",
       "date": "2026-12-04",
       "title": "TST mantém condenação de cooperativa por homofobia contra engenheiro",
@@ -1666,14 +1898,6 @@
       "url": "https://diariodorio.com/saude/2026/12/03/sindicato-dos-medicos-se-reunira-com-governo-do-rj-na-proxima-semana-para-definir-o-futuro-da-greve.html"
     },
     {
-      "cat": "livros",
-      "date": "2026-12-03",
-      "title": "Alexandre Pilati reúne 22 anos de poesia em antologia",
-      "summary": "O poeta brasiliense lança 'Dado chumbado' (7Letras), com mais de duas décadas de produção; o lançamento foi em 4/12 na Livraria Platô, em Brasília.",
-      "source": "Correio Braziliense",
-      "url": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/12/7548098-poeta-alexandre-pilati-lanca-antologia-com-22-anos-de-producao-literaria.html"
-    },
-    {
       "cat": "saude",
       "date": "2026-12-03",
       "title": "Senado aprova inclusão digital de idosos para cuidar da saúde mental",
@@ -1776,14 +2000,6 @@
       "summary": "O Instituto Ideas, que administrava o Hospital Estadual Alberto Torres e a UPA Colubandê, em São Gonçalo, fica impedido de prestar serviços médicos no estado por não quitar pagamentos de maio e junho.",
       "source": "O Povo",
       "url": "https://www.opovo.com.br/noticias/saude/2026/12/03/cremerj-cancela-registro-de-organizacao-social-por-falta-de-pagamento.html"
-    },
-    {
-      "cat": "livros",
-      "date": "2026-12-03",
-      "title": "Miriam Leitão lança o romance distópico “A dança de Elisa”",
-      "summary": "Pela Intrínseca, o livro imagina um Estado que, a pretexto de proteger as mulheres, suprime seus direitos. Lançamento em BH nesta quinta, 3/12, às 19h, na Livraria Leitura do Pátio Savassi.",
-      "source": "Estado de Minas",
-      "url": "https://www.em.com.br/cultura/2026/12/7548287-miriam-leitao-lanca-o-romance-distopico-a-danca-de-elisa-em-bh.html"
     },
     {
       "cat": "psicologia",
@@ -2036,14 +2252,6 @@
     {
       "cat": "livros",
       "date": "2026-12-02",
-      "title": "Jovina Souza lança o livro de poemas “Reviramundo” em Salvador",
-      "summary": "Pela Pallas, a obra trata de memória, identidade e diáspora negra. Lançamento no sábado, 5/12, às 17h, na Livraria LDM do Shopping Bela Vista, com entrada gratuita.",
-      "source": "Bahia Social Vip",
-      "url": "https://bahiasocialvip.com.br/2026/12/escritora-baiana-jovina-souza-lanca-livro-reviramundo-em-salvador/"
-    },
-    {
-      "cat": "livros",
-      "date": "2026-12-02",
       "title": "“Boca de cachorro louco”, de Kah Dantas, ganha nova edição",
       "summary": "O romance da autora cearense, pela Moinhos, aborda relações abusivas, manipulação emocional e culpabilização das vítimas.",
       "source": "Jornal Nota",
@@ -2136,14 +2344,6 @@
       "summary": "Em programa sobre saúde mental, a psicóloga Josiplessis Marques lembra que as redes mostram só recortes positivos da rotina e sugere rever quem se segue e evitar comparações.",
       "source": "Paraíba Online",
       "url": "https://paraibaonline.com.br/saude-e-bem-estar/2026/12/02/psicologa-alerta-sobre-vidas-idealizadas-nas-redes-sociais-e-comparacoes/"
-    },
-    {
-      "cat": "livros",
-      "date": "2026-12-02",
-      "title": "Paulo Camargo estreia no romance com história sobre homofobia na Curitiba de 1985",
-      "summary": "“Alguém que Vi de Passagem” (Editora Minimalismos) é uma novela de formação. O lançamento é neste sábado, 5/12, às 10h, com entrada gratuita.",
-      "source": "Leite Quentee News",
-      "url": "https://www.leitequenteenews.com.br/2026/12/literatura-atual.html"
     },
     {
       "cat": "saude",
