@@ -1,6 +1,166 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
+    {
+      "cat": "psicologia",
+      "date": "2026-12-15",
+      "title": "Sofrimento psíquico abaixo do limiar de diagnóstico já prejudica jovens, mostra coorte brasileira",
+      "summary": "Estudo com 1.288 participantes acompanhados desde a infância em escolas públicas de São Paulo e Porto Alegre mostra que quem tem sintomas importantes, mas ainda sem fechar diagnóstico, já tem mais chance de ficar fora da escola e do trabalho e de precisar de emergência psiquiátrica. Menos da metade dos jovens nos estágios mais graves buscou tratamento.",
+      "source": "Jornal da USP",
+      "url": "https://jornal.usp.br/ciencias/sofrimento-mental-prejudica-jovens-antes-mesmo-de-um-diagnostico-formal-aponta-estudo/"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-15",
+      "title": "Nova lei inclui o acesso à tecnologia no cuidado da saúde mental de pessoas idosas",
+      "summary": "A Lei 15.582/2026 altera o Estatuto da Pessoa Idosa para incluir o acesso a tecnologias de informação e comunicação, e a capacitação para usá-las, entre as ações de preservação da saúde mental e cognitiva. A norma entra em vigor 180 dias após a publicação.",
+      "source": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/15/lei-facilita-acesso-de-idosos-a-tecnologias-voltadas-a-saude-mental-e-cognitiva"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-15",
+      "title": "Câmara aprova prevenção da depressão e do suicídio entre pessoas autistas",
+      "summary": "O PL 5538/26 inclui a prevenção da depressão, da autolesão e do suicídio na política nacional para pessoas com TEA, prevê canais de apoio emocional acessíveis, inclusive por texto e chat, e capacitação de profissionais para perceber sinais precoces de sofrimento. O texto segue para o Senado.",
+      "source": "Tribuna do Sertão",
+      "url": "https://www.tribunadosertao.com.br/geral/2026/12/15/1045814-camara-aprova-projeto-que-preve-medidas-de-prevencao-da-depressao-e-do-suicidio-de-pessoas-com-tea"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-15",
+      "title": "MP que proíbe as bets fica fora das prioridades do governo no fim do ano legislativo",
+      "summary": "A medida provisória que veta as apostas de quota fixa não entrou na lista de sete votações prioritárias do governo para a última semana do Congresso. Se não for aprovada até 4 de março de 2027, perde a validade.",
+      "source": "Focus GN",
+      "url": "https://focusgn.com/brasil/mp-bets-fora-prioridades-governo-congresso"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-15",
+      "title": "Farmácia Popular vai oferecer remédios manipulados gratuitos para crianças",
+      "summary": "O programa Aqui Tem Dose Certa prevê farmácias de manipulação credenciadas em todas as capitais, com doses líquidas para tratar tuberculose, hanseníase, toxoplasmose congênita, malária, influenza e outras doenças. A estimativa é atender cerca de 73 mil crianças e adolescentes; o atendimento começa depois do edital de credenciamento.",
+      "source": "Ministério da Saúde",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-lanca-aqui-tem-dose-certa-para-ampliar-acesso-a-medicamentos-pediatricos-no-sus"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-15",
+      "title": "Mpox: Brasil chega perto de 3 mil casos no ano; Estado do Rio tem 861",
+      "summary": "Segundo o Ministério da Saúde, o país soma 2.932 casos confirmados e quatro mortes em 2026, três delas no Estado do Rio, que é o segundo em número de casos, atrás de São Paulo. A maioria dos casos não precisou de internação.",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/nacional/brasil/mpox-brasil-se-aproxima-de-3-mil-casos-no-ano-quatro-mortes-confirmadas/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-15",
+      "title": "Estado do Rio: comissão da Alerj propõe R$ 25 milhões para a saúde nas favelas",
+      "summary": "A Comissão Especial de Favelas e Periferias apresentou uma emenda ao orçamento estadual para um plano integrado de saúde nesses territórios e propôs uma comissão permanente para fiscalizar investimentos e políticas públicas. As duas propostas ainda dependem de aprovação.",
+      "source": "Jornal da Ki",
+      "url": "https://www.jornaldaki.com.br/comiss%C3%A3o-da-alerj-prop%C3%B5e-r-25-milh%C3%B5es-para-sa%C3%BAde-nas-favelas-e-fiscaliza%C3%A7%C3%A3o-permanente-de-investime"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-15",
+      "title": "Metade dos médicos especialistas do país está no Sudeste, aponta CFM",
+      "summary": "A Demografia Médica 2026 mostra que o Sudeste reúne 51% dos especialistas e o Norte, só 4%. O Brasil tem mais de 607 mil médicos ativos, com média de 2,85 por mil habitantes, e 57% dos especialistas trabalham nas capitais.",
+      "source": "Francês News",
+      "url": "https://francesnews.com.br/post/2026/12/15/49611-sudeste-concentra-51-dos-medicos-especialistas-do-pais-enquanto-norte-reune-apenas-4-aponta-cfm"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-15",
+      "title": "Fiocruz vai acompanhar por 15 anos a saúde dos atingidos pelo desastre de Mariana",
+      "summary": "A Rede de Pesquisa em Saúde do Rio Doce, lançada nesta terça (15), vai monitorar moradores de 49 municípios de Minas Gerais e do Espírito Santo e avaliar a exposição a contaminantes, com seis universidades e institutos parceiros. A iniciativa integra o acordo de reparação com Samarco, Vale e BHP.",
+      "source": "Agência Brasil (via Acessa.com)",
+      "url": "https://www.acessa.com/noticias/2026/12/346291-saude-de-atingidos-por-crime-da-samarco-sera-monitorada-por-15-anos.html"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-15",
+      "title": "Frente da Psicologia no Paraná propõe R$ 16 milhões em emendas para 2027",
+      "summary": "Em reunião nesta terça (15), a frente parlamentar da Assembleia do Paraná, com o CRP-PR, apresentou emendas ao orçamento: R$ 10 milhões para cargos efetivos de psicólogo na Secretaria de Saúde, R$ 4 milhões para hospitais universitários e R$ 2 milhões para atenção psicossocial e telessaúde.",
+      "source": "Pio do Jacu",
+      "url": "https://piodojacu.com/frente-parlamentar-da-psicologia-propoe-r-16-milhoes-em-emendas-a-loa-de-2027"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-15",
+      "title": "CRP de Mato Grosso do Sul inaugura sede própria na sexta (18)",
+      "summary": "Aos 30 anos, o CRP14/MS abre em Campo Grande a sede que vai concentrar inscrições, as comissões de orientação e fiscalização e de ética e a entrega das carteiras profissionais. A visitação na sexta vai das 8h30 às 10h e das 17h30 às 19h30.",
+      "source": "CRP14/MS",
+      "url": "https://crpms.org.br/sede-propria-marca-trajetoria-de-30-anos-do-crp14-ms-em-mato-grosso-do-sul/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-15",
+      "title": "Defensoria do Pará reserva 2% das vagas de concursos para pessoas trans",
+      "summary": "O Conselho Superior da Defensoria Pública do Pará aprovou por unanimidade a cota para pessoas trans e travestis em concursos para defensor, seleções de servidores e de estagiários. É a primeira instituição autônoma do estado a adotar a medida.",
+      "source": "Estado do Pará Online",
+      "url": "https://estadodoparaonline.com/defensoria-do-para-aprova-cotas-de-2-para-pessoas-trans-em-concursos-publicos"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-15",
+      "title": "Técnica de enfermagem trans de MS recebe prêmio internacional de humanização",
+      "summary": "Daniela Teixeira Lima, que trabalha no Hospital Albert Einstein, em São Paulo, foi uma das 27 profissionais brasileiras homenageadas com o Daisy Award, por levar uma paciente em cuidados paliativos para sentir o sol ao ar livre ao som das músicas de que ela gostava.",
+      "source": "A Gazeta de Dourados",
+      "url": "https://www.agazetadedourados.com.br/noticias/estado/gesto-de-humanidade-rendeu-premio-a-tecnica-de-enfermagem-trans/15/12/2026/"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-15",
+      "title": "Polícia do DF indicia médico por homotransfobia contra Erika Hilton",
+      "summary": "A Polícia Civil do Distrito Federal concluiu que um ginecologista cometeu homotransfobia em ataques à deputada federal nas redes sociais, em março. O caso segue para o Ministério Público, que decide se oferece denúncia; a pena prevista chega a cinco anos.",
+      "source": "Metrópoles",
+      "url": "https://www.metropoles.com/distrito-federal/na-mira/medico-do-df-e-indiciado-por-homotransfobia-contra-a-erika-hilton"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-15",
+      "title": "Micheliny Verunschk e Julia Codo vencem o Prêmio São Paulo de Literatura",
+      "summary": "Verunschk levou melhor romance com “Depois do Trovão”, ambientado na Guerra dos Bárbaros, e Julia Codo venceu como estreante com “Caderno de Ossos”, sobre desaparecidos da ditadura e a vala de Perus. Cada uma recebe R$ 200 mil.",
+      "source": "Tribuna do Sertão",
+      "url": "https://www.tribunadosertao.com.br/variedades/2026/12/15/1045760-micheliny-verunschk-e-julia-codo-vencem-o-premio-sao-paulo-de-literatura-2026"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-15",
+      "title": "Vencedor do Jabuti, o baiano Abáz assina com a Companhia das Letras",
+      "summary": "Premiado em contos com “Massaranduba”, o autor de Salvador prepara um romance ambientado na Bahia dos anos 1960 e inspirado em um fato real. O título ainda é sigiloso, e a previsão de lançamento é 2027 ou 2028.",
+      "source": "BNews",
+      "url": "https://www.bnews.com.br/noticias/bnews-pop/escritor-baiano-abaz-assina-com-a-companhia-das-letras-para-livro-ambientado-na-bahia-dos-anos-60.html"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-15",
+      "title": "Maria Luiza Jobim prepara disco inédito para o centenário de Tom Jobim",
+      "summary": "Depois de lançar “Rosa no Céu” em 2026, a cantora trabalha num álbum para os 100 anos do pai, em 2027, com participação de Marcelo Camelo. Ela também está confirmada no Festivalzinho, em São Paulo, em 31 de julho de 2027, cantando Tom.",
+      "source": "Rolling Stone Brasil",
+      "url": "https://rollingstone.com.br/musica/maria-luiza-jobim-celebra-2026-e-revela-planos-para-o-centenario-do-pai-muito-emocionante-e-especial/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-15",
+      "title": "Valéria Barcellos volta a Porto Alegre com o show “Ela” nesta quarta (16)",
+      "summary": "A cantora apresenta músicas do álbum “Saraval”, sucessos da carreira e a inédita “Transparente”, composta para ela por Claudio Lins. O show é às 21h, no Opinião (Rua José do Patrocínio, 834), com ingressos de R$ 95 a R$ 190.",
+      "source": "Jornal do Comércio",
+      "url": "https://www.jornaldocomercio.com/cultura/2026/12/1274119-valeria-barcellos-volta-a-porto-alegre-com-o-show-ela-no-opiniao.html"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-15",
+      "title": "Sentir-se sempre sem tempo pode fazer a pessoa se sentir “menos humana”",
+      "summary": "Em quatro estudos publicados no British Journal of Psychology, a sensação de pobreza de tempo esteve ligada a uma autoimagem mais desumanizada, em parte pela crença reduzida no próprio livre-arbítrio. Reforçar a ideia de escolha amorteceu o efeito.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/how-feeling-constantly-rushed-makes-us-feel-less-human/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-15",
+      "title": "Trauma na infância se liga a pior sono na adolescência por meio do estresse diário",
+      "summary": "Pesquisa que acompanhou 284 estudantes de 11 a 15 anos por um ano e meio encontrou que o estresse percebido no dia a dia explica parte da relação entre trauma infantil e problemas de sono, em meninos e meninas.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/childhood-trauma-is-linked-to-adolescent-sleep-problems-through-everyday-stress-study-suggests/"
+    },
     {
       "cat": "saude",
       "date": "2026-12-14",
