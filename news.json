@@ -2,20 +2,20 @@
   "updated": "2026-12-17",
   "items": [
     {
-      "cat": "saude",
-      "date": "2026-12-16",
-      "title": "Congresso deixa para depois do Carnaval a MP que proíbe as bets",
-      "summary": "Sem acordo e sem a comissão mista instalada, a análise da medida provisória que proibiu as apostas on-line fica para meados de fevereiro; se não for votada, ela perde a validade em 4 de março. Parte dos parlamentares quer liberar as apostas esportivas e manter o veto aos cassinos on-line.",
-      "source": "TV Sim Brasil",
-      "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/16/congresso-adia-debate-mp-bets-carnaval"
-    },
-    {
       "cat": "saudegeral",
       "date": "2026-12-17",
       "title": "Estado do Rio cria plano de saúde para a população LGBTIA+ no SUS",
       "summary": "Deliberação da Comissão Intergestores Bipartite publicada no Diário Oficial organiza o plano em seis eixos, do acolhimento humanizado ao combate à violência. Os municípios fluminenses terão de garantir o nome social, indicar uma referência técnica e oferecer prevenção combinada de IST e HIV a partir da atenção primária.",
       "source": "Atlas Público",
       "url": "https://atlaspublico.com.br/estados/rj/noticias/cib-rj-institui-plano-estadual-de-saude-para-a-populacao-112059"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-16",
+      "title": "Congresso deixa para depois do Carnaval a MP que proíbe as bets",
+      "summary": "Sem acordo e sem a comissão mista instalada, a análise da medida provisória que proibiu as apostas on-line fica para meados de fevereiro; se não for votada, ela perde a validade em 4 de março. Parte dos parlamentares quer liberar as apostas esportivas e manter o veto aos cassinos on-line.",
+      "source": "TV Sim Brasil",
+      "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/16/congresso-adia-debate-mp-bets-carnaval"
     },
     {
       "cat": "saude",
