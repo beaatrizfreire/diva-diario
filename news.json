@@ -1,6 +1,110 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
+    {
+      "cat": "saude",
+      "date": "2026-12-16",
+      "title": "Congresso deixa para depois do Carnaval a MP que proíbe as bets",
+      "summary": "Sem acordo e sem a comissão mista instalada, a análise da medida provisória que proibiu as apostas on-line fica para meados de fevereiro; se não for votada, ela perde a validade em 4 de março. Parte dos parlamentares quer liberar as apostas esportivas e manter o veto aos cassinos on-line.",
+      "source": "TV Sim Brasil",
+      "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/16/congresso-adia-debate-mp-bets-carnaval"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-17",
+      "title": "Estado do Rio cria plano de saúde para a população LGBTIA+ no SUS",
+      "summary": "Deliberação da Comissão Intergestores Bipartite publicada no Diário Oficial organiza o plano em seis eixos, do acolhimento humanizado ao combate à violência. Os municípios fluminenses terão de garantir o nome social, indicar uma referência técnica e oferecer prevenção combinada de IST e HIV a partir da atenção primária.",
+      "source": "Atlas Público",
+      "url": "https://atlaspublico.com.br/estados/rj/noticias/cib-rj-institui-plano-estadual-de-saude-para-a-populacao-112059"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-16",
+      "title": "CCJ da Câmara libera verba da segurança pública para a saúde mental de policiais",
+      "summary": "O projeto permite usar o Fundo Nacional de Segurança Pública em apoio psicossocial a policiais, bombeiros e guardas municipais, e também a seus cônjuges e dependentes, com foco em prevenção de crises. O texto segue para o Senado, salvo recurso para votação no plenário.",
+      "source": "BRA 1 (Agência Câmara)",
+      "url": "https://www.bra1.com.br/geral/id-750220/camara_aprova_uso_de_verbas_do_fundo_nacional_de_seguranca_para_saude_mental_dos_policiais"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-16",
+      "title": "Medo de efeitos colaterais pode distorcer os resultados das terapias psicodélicas",
+      "summary": "Pesquisa de Stanford com pacientes de dor lombar crônica mostrou que quem tem expectativas negativas tende a recusar estudos com psilocibina. Para os autores, isso pode deixar nos ensaios só os mais otimistas e fazer o tratamento parecer mais eficaz do que seria na prática clínica.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/a-hidden-bias-could-be-making-psychedelic-therapies-look-more-effective-than-they-are-stanford-study-suggests/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-16",
+      "title": "Pular vídeos para fugir do tédio costuma deixar a pessoa ainda mais entediada",
+      "summary": "Experimentos mostram que trocar rapidamente de vídeo aumenta o tédio em vez de aliviá-lo, e um estudo com mais de 6 mil universitários chineses liga cansaço e desânimo à perda de controle sobre vídeos curtos e a noites mais curtas de sono.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/fascinating-psychology-research-shows-rapidly-skipping-through-videos-to-escape-boredom-often-leaves-you-even-more-bored/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-16",
+      "title": "Em Nova Iguaçu, vacina da gripe segue disponível nas 62 unidades de saúde",
+      "summary": "Qualquer pessoa a partir de 6 meses pode se vacinar contra a influenza levando documento com foto e caderneta de vacinação; bebês que tomam a primeira dose precisam de duas aplicações.",
+      "source": "Correio da Lavoura",
+      "url": "https://www.correiodalavoura.com/2026/12/vacina-contra-influenza-segue.html"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-16",
+      "title": "Mais Médicos dobra o número de profissionais entre 2022 e 2026",
+      "summary": "Segundo o Ministério da Saúde, o programa passou de cerca de 13 mil para 26,5 mil médicos em atuação, presentes em 4.537 municípios e em todos os distritos sanitários indígenas. A satisfação dos médicos com o programa subiu para quase 75%.",
+      "source": "Leiagora (Ministério da Saúde)",
+      "url": "https://leiagora.com.br/mais-medicos-dobra-numero-de-profissionais-em-atuacao-no-pais-entre-2022-e-2026/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-16",
+      "title": "Governo recebe o Plano Nacional de Direitos LGBTQIA+ para os próximos dez anos",
+      "summary": "Elaborado pelo Conselho Nacional com participação da sociedade civil, o plano fixa prioridades de longo prazo para que as políticas resistam às trocas de governo. Ele ainda depende de responsáveis definidos, orçamento e monitoramento para sair do papel.",
+      "source": "Athos GLS",
+      "url": "https://athosgls.com.br/governo-lula-recebe-plano-nacional-de-direitos-lgbtqia-para-os-proximos-dez-anos/"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-16",
+      "title": "Transfobia foi o tipo de ataque político mais comum nas redes durante a eleição",
+      "summary": "Levantamento do Instituto Democracia em Xeque sobre violência política de gênero validou 247 ataques: 22% eram transfóbicos ou negavam a identidade das vítimas. Erika Hilton foi o principal alvo, e 71% dos ataques contra ela foram transfóbicos.",
+      "source": "Diário Carioca",
+      "url": "https://diariocarioca.com/2026/12/16/politica/erika-hilton-marina-e-janja-lideram-ataques-politicos"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-16",
+      "title": "Novo selo infantil estreia com livro sobre acolher os sentimentos das crianças",
+      "summary": "O Tumtum, da Buzz Editora, lança “Tem outro coração aqui”, de Elisa Gatti, com orientação emocional da psicóloga Marcela Ondei: a história de uma criança sensível que descobre o poder de um abraço, com canção acessível por QR code.",
+      "source": "PublishNews",
+      "url": "https://www.publishnews.com.br/materias/2026/12/16/selo-tumtum/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-16",
+      "title": "Romance gaúcho “Pasta senza vino” vai virar coprodução Brasil-Itália",
+      "summary": "A produtora Equator Pictures comprou os direitos do livro de Eduardo Krause, da Dublinense, sobre um jovem garçom da Florença dos anos 1960 que atravessa o oceano atrás de uma turista carioca.",
+      "source": "PublishNews",
+      "url": "https://www.publishnews.com.br/materias/2026/12/16/romance-dubli-audiov/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-16",
+      "title": "Acervo da Biblioteca Nacional vai treinar uma inteligência artificial brasileira",
+      "summary": "A Fundação Biblioteca Nacional, a Abin e o Laboratório Nacional de Computação Científica assinaram carta de intenções para criar um modelo de IA em português a partir dos milhões de documentos da instituição.",
+      "source": "PublishNews",
+      "url": "https://www.publishnews.com.br/materias/2026/12/16/ia-brasileira-fbn/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-15",
+      "title": "Péricles transforma “Eu Te Amo”, de Chico e Tom, em samba",
+      "summary": "A releitura saiu pela Biscoito Fino e faz parte da série “Leve Chico”, do Canal Curta!, em que artistas de hoje revisitam canções de Chico Buarque ao longo de 13 episódios.",
+      "source": "Folha de Pernambuco",
+      "url": "https://www.folhape.com.br/cultura/eu-te-amo-chico-buarque-pericles/529662/"
+    },
     {
       "cat": "psicologia",
       "date": "2026-12-15",
@@ -160,6 +264,30 @@
       "summary": "Pesquisa que acompanhou 284 estudantes de 11 a 15 anos por um ano e meio encontrou que o estresse percebido no dia a dia explica parte da relação entre trauma infantil e problemas de sono, em meninos e meninas.",
       "source": "PsyPost",
       "url": "https://www.psypost.org/childhood-trauma-is-linked-to-adolescent-sleep-problems-through-everyday-stress-study-suggests/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-14",
+      "title": "Anvisa aprova remédio inédito para hemofilia A e outros três medicamentos",
+      "summary": "O destaque é uma aplicação subcutânea para prevenir sangramentos em pacientes de todas as idades, com doses semanais, quinzenais ou mensais. Também foram aprovados dois biossimilares (para neutropenia na quimioterapia e esclerose múltipla) e um remédio para um tipo de câncer de pulmão avançado.",
+      "source": "Correio Braziliense",
+      "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2026/12/7554125-anvisa-aprova-medicamento-inedito-para-tratamento-de-hemofilia-a.html"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-14",
+      "title": "Último dia: inscrições no concurso do CRP-RJ terminam nesta quinta (17), às 16h",
+      "summary": "São 18 vagas de psicólogo(a), com salário de R$ 6.532,76, entre as 37 do concurso do Conselho Regional do Rio. A inscrição é só pela internet, no portal da FGV Conhecimento, e o boleto pode ser pago até sexta (18).",
+      "source": "Portal Viu",
+      "url": "https://www.portalviu.com.br/concurso/concurso-crp-05-inscricoes-terminam-quarta"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-14",
+      "title": "TRE-SP multa influenciadora por vídeo impulsionado contra Erika Hilton",
+      "summary": "A Justiça Eleitoral aplicou multa de R$ 5 mil por propaganda negativa paga que associava a deputada a crimes sexuais; dois outros vídeos não foram considerados irregulares.",
+      "source": "Metrópoles",
+      "url": "https://metropoles.com/sao-paulo/tre-sp-condena-trans-de-direita-por-ataques-pagos-contra-erika-hilton"
     },
     {
       "cat": "saude",
@@ -464,6 +592,30 @@
       "summary": "O Centro da cidade recebeu no domingo (13) a passeata com o tema “Liberdade, Dignidade e Respeito!”, com shows e artistas do Festival LIBERART. A pauta foi a defesa de direitos e o combate à discriminação.",
       "source": "A Tribuna (RJ)",
       "url": "https://www.atribunarj.com.br/materia/parada-lgbti-reune-participantes-no-centro-de-sao-goncalo"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-12",
+      "title": "São José dos Pinhais (PR) abre concurso com vaga de psicólogo",
+      "summary": "O edital da prefeitura tem uma vaga imediata de psicólogo entre as 83 oferecidas; os salários do concurso vão de R$ 3,1 mil a R$ 11,7 mil, mais auxílio-alimentação. Inscrições até 11 de fevereiro de 2027, pelo Instituto AOCP.",
+      "source": "Ache Concursos",
+      "url": "https://www.acheconcursos.com.br/concursos-parana/concurso-sao-jose-do-pinhais-pr-2026-edital-abre-83-vagas-de-ate-r-11-6-mil-95323"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-12",
+      "title": "Proposta de PEC pelos direitos civis LGBTQIAPN+ passa de 60 mil apoios no Senado",
+      "summary": "A ideia legislativa quer pôr na Constituição garantias como casamento, herança, pensão e registro de filhos. Agora é a Sugestão Legislativa 44/2026 e aguarda relator na Comissão de Direitos Humanos; o caminho até virar emenda constitucional ainda é longo.",
+      "source": "Alma Preta",
+      "url": "https://almapreta.com.br/sessao/politica/proposta-pec-direitos-civis-lgbtbqiapn-senado"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-12",
+      "title": "Festival da posse de Lula terá Zeca Pagodinho, Maria Rita e Chico César",
+      "summary": "O Festival do Brasil acontece em 5 de janeiro de 2027, na Esplanada dos Ministérios, em Brasília, com 38 atrações, entre elas Teresa Cristina, Roberta Sá, Zélia Duncan, Geraldo Azevedo e Fafá de Belém. Os horários ainda não foram divulgados.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/posse-lula-2027-shows-artistas-confirmados/"
     },
     {
       "cat": "saude",
@@ -1168,14 +1320,6 @@
       "summary": "“OMNI: Objeto Materno Não-Identificado” (Caos & Letras) mistura óvnis, maternidade e negligência na infância, inspirado na ideia da mãe suficientemente boa. O livro foi lançado em Belo Horizonte no sábado (12).",
       "source": "Estado de Minas",
       "url": "https://www.em.com.br/pensar/2026/12/7551149-tadeu-sarmento-lanca-em-bh-romance-que-junta-maternidade-psicanalise-e-discos-voadores.html"
-    },
-    {
-      "cat": "pratica",
-      "date": "2026-12-08",
-      "title": "Cerejeiras (RO) seleciona psicólogo para cadastro reserva",
-      "summary": "Seleção sem prova, só com análise de títulos e experiência, para Técnico de Nível Superior – Psicólogo, com salário de R$ 4.057,58 mais auxílios. Inscrições gratuitas pela internet até 16 de dezembro.",
-      "source": "Monster Concursos",
-      "url": "https://www.monsterconcursos.com.br/blog/concurso-prefeitura-de-cerejeiras-ro-2026"
     },
     {
       "cat": "saudegeral",
@@ -2896,14 +3040,6 @@
       "summary": "O caso, denunciado pelo MPPR como homicídio qualificado e transfobia, aconteceu em 2024 dentro de um ônibus biarticulado; a vítima tentou proteger um casal homoafetivo.",
       "source": "Ubiratã Online (MPPR)",
       "url": "https://ubirataonline.com.br/homem-denunciado-pelo-mppr-por-crimes-de-transfobia-e-homicidio-praticados-em-onibus-biarticulado-em-curitiba-em-2024-e-condenado-a-37-anos-de-prisao/"
-    },
-    {
-      "cat": "pratica",
-      "date": "2026-11-16",
-      "title": "Últimos dias: CRP-RJ tem concurso com 18 vagas para psicólogo",
-      "summary": "O concurso do Conselho Regional de Psicologia do Rio (CRP-05), organizado pela FGV, tem 37 vagas, 18 delas para psicólogo na sede e nas subsedes, com salário de R$ 6.532,76. As inscrições vão até 17 de dezembro.",
-      "source": "TV Sim Brasil",
-      "url": "https://tvsimbrasil.com.br/rj/rio-de-janeiro/concursos/noticia/2026/11/16/crp-rj-abre-concurso-37-vagas-psicologo"
     }
   ]
 }
