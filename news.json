@@ -1,6 +1,94 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
+    {
+      "cat": "pratica",
+      "date": "2026-12-17",
+      "title": "Câmara aprova avaliação psicológica em todas as renovações da CNH",
+      "summary": "A reforma do Código de Trânsito (PL 8085/2014) aprovada pelos deputados torna o exame psicológico obrigatório em toda renovação da carteira, não só na primeira habilitação, e cria um prontuário nacional de perícias. O texto volta ao Senado antes de ir à sanção.",
+      "source": "Conselho Federal de Psicologia",
+      "url": "https://site.cfp.org.br/camara-aprova-reforma-do-codigo-de-transito-com-avaliacao-psicologica-em-todas-as-renovacoes-da-cnh/"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-17",
+      "title": "CFP pede que projeto garanta psicólogo fixo para atletas profissionais",
+      "summary": "O Conselho defende na Câmara o PL 7.683/2017, que obriga clubes a manter acompanhamento psicológico contínuo dos atletas. O parecer do relator na CCJ limita a assistência aos casos em que o atleta pedir, mudança que o CFP considera esvaziar a proposta.",
+      "source": "Conselho Federal de Psicologia",
+      "url": "https://site.cfp.org.br/saude-mental-de-atletas-cfp-defende-assistencia-psicologica-continua-para-atletas-profissionais-durante-agenda-na-camara-dos-deputados/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-17",
+      "title": "Lula sanciona lei que torna a Força Nacional do SUS permanente",
+      "summary": "Criado por decreto em 2011, o programa de resposta a emergências passa a ser política de Estado e só poderá ser extinto pelo Congresso. Já foram mais de 170 missões, como Brumadinho e as enchentes no Rio Grande do Sul.",
+      "source": "Agência Brasil (via Acessa.com)",
+      "url": "https://www.acessa.com/politica/2026/12/346500-governo-institucionaliza-forca-nacional-do-sus-e-premia-cientistas.html"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-17",
+      "title": "Prontuário das UBS passa a pedir consultas e exames especializados direto ao sistema de regulação",
+      "summary": "A versão 6.0 do e-SUS APS envia automaticamente os pedidos feitos na consulta ao e-SUS Regulação, permite notificar doenças no próprio prontuário e mostra no mapa os imóveis cadastrados pelos agentes comunitários. A ferramenta é usada em 75% dos municípios.",
+      "source": "Agência Gov",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/prontuario-eletronico-das-ubs-passa-a-encaminhar-pedidos-de-consultas-e-exames-diretamente-ao-atendimento-especializado-no-sus"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-17",
+      "title": "Em Belford Roxo, TCE mantém suspensa licitação de R$ 103,5 milhões para hospitais e UPAs",
+      "summary": "O tribunal apontou exigências que restringiriam a concorrência no edital para quatro unidades municipais, incluindo o Hospital Infantil e duas UPAs. A prefeitura deve corrigir ou cancelar a contratação e explicar como manterá os atendimentos, que seguem funcionando.",
+      "source": "NC News",
+      "url": "https://ncnews.com.br/2026/12/17/tce-suspende-licitacao-saude-belford-roxo-2/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-17",
+      "title": "Estado do Rio: covid-19 desacelera, mas Secretaria reforça a vacinação",
+      "summary": "O novo Panorama Covid da SES-RJ mostra queda na positividade dos testes e nos atendimentos por síndrome gripal nas UPAs; o estado soma 33,4 mil casos e 94 mortes no ano. Idosos são a maioria dos internados.",
+      "source": "Rádio Manchete Rio",
+      "url": "https://mancheterio.com.br/saude-estadual-registra-desaceleracao-da-covid-19-e-reforca-importancia-da-vacinacao/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-17",
+      "title": "Em Natal, ambulatório trans muda de endereço e passa a funcionar com o Centro LGBT",
+      "summary": "O Ambulatório TT, que oferece atendimento médico, psicológico e acompanhamento da hormonização pelo SUS, agora fica em Lagoa Nova, no mesmo prédio do Centro de Cidadania LGBT. Em 21/12 haverá um grupo de usuários sobre saúde mental.",
+      "source": "Saiba Mais",
+      "url": "https://saibamais.jor.br/2026/12/ambulatorio-muda-de-local-e-amplia-acesso-a-populacao-trans/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-17",
+      "title": "Lei Cortez sai da pauta do Senado e pode ser arquivada",
+      "summary": "O projeto que limita a 10% o desconto de livros novos no primeiro ano foi discutido em plenário, mas retirado sem votação após seis discursos contrários. Como a legislatura acaba, pode ser arquivado de vez.",
+      "source": "PublishNews",
+      "url": "https://publishnews.com.br/materias/2026/12/17/lei-cortez-quem-foi-a-favor-e-contra"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-17",
+      "title": "Processo nos EUA indica que a Meta planejou digitalizar milhões de livros para treinar IA",
+      "summary": "Documentos do caso Kadrey v. Meta apontam que a empresa comprou mais de 2 milhões de livros impressos para cortar e escanear. Editoras contestam; a Meta diz que a prática é uso legítimo.",
+      "source": "PublishNews",
+      "url": "https://www.publishnews.com.br/materias/2026/12/17/meta-processo-livros/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-17",
+      "title": "IZA anuncia a turnê “Rádio ZAZA”, com show no Rio em maio",
+      "summary": "A estreia é em 10/4/2027 no Araújo Vianna, em Porto Alegre; no Rio, o show é em 8/5 na Fundição Progresso, e em São Paulo em 15/5 no Tokio Marine Hall. O palco recria o estúdio do filme do álbum “ZAZA”.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/iza-estreia-nova-turne-nacional-radio-zaza/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-17",
+      "title": "Segundo volume de “Chico 2.0” leva canções de Chico Buarque ao rap",
+      "summary": "O projeto da CUFA com a Universal reúne nove releituras, como “Jorge Maravilha” com MD Chefe e “Vai Trabalhar Vagabundo” com Raflow, e chega às plataformas nesta sexta (18).",
+      "source": "Rolling Stone Brasil",
+      "url": "https://rollingstone.com.br/musica/raflow-e-md-chefe-falam-sobre-interpretar-chico-buarque-em-chico-2-0-privilegiado/"
+    },
     {
       "cat": "saudegeral",
       "date": "2026-12-17",
@@ -8,6 +96,70 @@
       "summary": "Deliberação da Comissão Intergestores Bipartite publicada no Diário Oficial organiza o plano em seis eixos, do acolhimento humanizado ao combate à violência. Os municípios fluminenses terão de garantir o nome social, indicar uma referência técnica e oferecer prevenção combinada de IST e HIV a partir da atenção primária.",
       "source": "Atlas Público",
       "url": "https://atlaspublico.com.br/estados/rj/noticias/cib-rj-institui-plano-estadual-de-saude-para-a-populacao-112059"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-16",
+      "title": "TRT de Mato Grosso abre concurso com vaga de analista em Psicologia",
+      "summary": "O edital do TRT-23 prevê cadastro de reserva para analista judiciário com formação em Psicologia, com remuneração inicial de R$ 16.040,88 mais auxílio-alimentação. Inscrições de 11/1 a 12/2/2027 no site da FCC; prova em 16/5/2027, em Cuiabá.",
+      "source": "Fato Educacional",
+      "url": "https://www.fatoeducacional.com.br/site/2026/12/16/concurso-trt-mt-publicado-edital-com-remuneracoes-de-ate-r-16-mil-para-tecnicos-e-analistas-judiciarios/"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-16",
+      "title": "Comissão aprova regras para a polícia abordar pessoas em crise de saúde mental",
+      "summary": "A Comissão de Segurança Pública da Câmara aprovou protocolos para abordagens a pessoas em crise, com limites ao uso da força, equipes treinadas, técnicas de desescalada e encaminhamento ao SUS ou ao SUAS. O texto segue em caráter conclusivo e depois vai ao Senado.",
+      "source": "Atlas Público",
+      "url": "https://atlaspublico.com.br/camara/noticias/comissao-aprova-parecer-favoravel-a-regras-para-abordagens-111559"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-16",
+      "title": "Com o fim da escala 6x1, 7 em cada 10 trabalhadores esperam mais tempo para a saúde mental",
+      "summary": "Pesquisa da Metadados com 500 profissionais, divulgada no dia em que a jornada de 42 horas passou a valer após decisão do STF, mostra expectativa de mais descanso e convívio familiar; 23% temem perder renda e 18% receiam sobrecarga nos dias úteis.",
+      "source": "Novo Momento",
+      "url": "https://novomomento.com.br/fim-da-escala-6x1-67-projet-descan-saude-mental/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-16",
+      "title": "Cérebro de pessoas com dependência de opioides se recupera em parte após a abstinência",
+      "summary": "Pesquisa chinesa na Psychological Medicine encontrou redes de substância branca desorganizadas em pessoas com transtorno por uso de opioides, com recuperação parcial após cerca de oito meses sem a droga. A amostra foi pequena e o estudo não prova causa.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/opioid-use-disorder-linked-to-disrupted-white-matter-networks-in-the-brain-with-partial-recovery-after-abstinence/"
+    },
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-16",
+      "title": "Observatório da Febrapsi discute a criminalização da pobreza",
+      "summary": "Em ensaio, o psicanalista Avelino Neto parte da ação da Guarda Civil contra pessoas em situação de rua na Mooca (SP) e recorre a Freud e ao conceito de aporofobia para pedir políticas de moradia e reflexão ética das instituições psicanalíticas.",
+      "source": "Observatório Psicanalítico (Febrapsi)",
+      "url": "https://observatoriopsicanalitico.substack.com/p/quando-a-pobreza-se-torna-caso-de"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-16",
+      "title": "Projeto quer transformar em lei a política nacional de direitos LGBTQIA+",
+      "summary": "O PL 2054/2026, de Erika Hilton, Duda Salabert e outras deputadas, dá status de lei à política hoje criada por portaria, para que ela não dependa do governo de turno. O texto está pronto para a pauta da Comissão de Direitos Humanos da Câmara.",
+      "source": "Athos GLS",
+      "url": "https://athosgls.com.br/projeto-de-erika-hilton-e-duda-salabert-para-garantir-politicas-permanentes-lgbtqia-avanca-na-camara/"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-16",
+      "title": "TJDFT mantém condenação de moradora por homofobia em grupo de condomínio",
+      "summary": "Por unanimidade, a 2ª Turma Criminal confirmou a pena por injúria discriminatória contra um vizinho gay em mensagens de WhatsApp, convertida em penas alternativas, mais R$ 2 mil de indenização. A defesa alegava que era brincadeira.",
+      "source": "Gay1",
+      "url": "https://gay1.com.br/2026/12/justica-condena-mulher-por-homofobia-em-grupo-do-condominio-no-whatsapp.html"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-16",
+      "title": "Zeca Baleiro lança livro de memórias em São Luís",
+      "summary": "“A Casca no Caibro – Memórias, Impressões e Confissões” (Ponto de Bala) teve lançamento com bate-papo e autógrafos na quinta (17), na Casa Brisa, no Centro Histórico da capital maranhense.",
+      "source": "Mirante FM (Imirante)",
+      "url": "https://imirante.com/mirantefm/entretenimento/sao-luis/2026/12/16/zeca-baleiro-lanca-livro-casa-brisa-luis"
     },
     {
       "cat": "saude",
@@ -96,6 +248,38 @@
       "summary": "A Fundação Biblioteca Nacional, a Abin e o Laboratório Nacional de Computação Científica assinaram carta de intenções para criar um modelo de IA em português a partir dos milhões de documentos da instituição.",
       "source": "PublishNews",
       "url": "https://www.publishnews.com.br/materias/2026/12/16/ia-brasileira-fbn/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-15",
+      "title": "Adolescentes que usam chatbots educacionais têm desempenho cognitivo mais baixo",
+      "summary": "Estudo americano publicado na BMC Medicine acompanhou 780 jovens e viu que os usuários de IA para estudar pontuaram cerca de 9 pontos abaixo dos demais, sobretudo em vocabulário e memória. Os autores ressaltam que não dá para saber se a IA é causa ou consequência.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/"
+    },
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-15",
+      "title": "Coletânea gratuita reúne psicanalistas sobre o mal-estar na universidade",
+      "summary": "“Psicanálise, Mal-estar e Saúde Mental na Universidade”, organizado por Rose Gurski, Luciana Gageiro Coutinho e Miriam Debieux Rosa, junta pesquisas de 14 universidades sobre escuta e acolhimento de estudantes. O livro, da Editora da UFRB, pode ser lido on-line.",
+      "source": "Notícias da UFSC",
+      "url": "https://noticias.ufsc.br/2026/12/pesquisadores-da-ufsc-participam-de-coletanea-sobre-psicanalise-mal-estar-e-saude-mental-na-universidade"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-15",
+      "title": "Juiz de Fora (MG) ganha centro de acolhimento LGBTQIA+ com apoio psicológico",
+      "summary": "O espaço, que homenageia a ativista travesti Tynna Medsan, será inaugurado em 21/12 e atende a partir de 4/1/2027, com psicólogos, assistentes sociais e advogados, ajuda na retificação de nome e apoio para o emprego.",
+      "source": "Acessa.com",
+      "url": "https://www.acessa.com/cidade/2026/12/346288-juiz-de-fora-ganha-espaco-inedito-de-acolhimento-cidadania-e-defesa-de-direitos-lgbtqia-.html"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-15",
+      "title": "Polícia do RN indicia síndica por discriminação contra nordestinos e injúria homofóbica",
+      "summary": "O inquérito sobre falas em uma assembleia de condomínio em Ponta Negra, Natal, foi concluído e enviado à Justiça; o Ministério Público decidirá sobre a denúncia. Uma testemunha também foi indiciada por falso testemunho.",
+      "source": "TCM Notícia",
+      "url": "https://tcmnoticia.com.br/estado/policia-indicia-sindica-de-75-anos-por-discriminacao-contra-nordestinos-e-injuria-homofobica-em-natal/"
     },
     {
       "cat": "musica",
@@ -274,14 +458,6 @@
       "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2026/12/7554125-anvisa-aprova-medicamento-inedito-para-tratamento-de-hemofilia-a.html"
     },
     {
-      "cat": "pratica",
-      "date": "2026-12-14",
-      "title": "Último dia: inscrições no concurso do CRP-RJ terminam nesta quinta (17), às 16h",
-      "summary": "São 18 vagas de psicólogo(a), com salário de R$ 6.532,76, entre as 37 do concurso do Conselho Regional do Rio. A inscrição é só pela internet, no portal da FGV Conhecimento, e o boleto pode ser pago até sexta (18).",
-      "source": "Portal Viu",
-      "url": "https://www.portalviu.com.br/concurso/concurso-crp-05-inscricoes-terminam-quarta"
-    },
-    {
       "cat": "violencia",
       "date": "2026-12-14",
       "title": "TRE-SP multa influenciadora por vídeo impulsionado contra Erika Hilton",
@@ -368,14 +544,6 @@
       "summary": "Seleção gratuita da prefeitura inclui a função de psicólogo educacional, com salário de R$ 8.103,96. Inscrições pela internet de 15/12 (7h) a 21/12/2026 (23h59).",
       "source": "Concursos no Brasil",
       "url": "https://concursosnobrasil.com/concursos/ms/2026/12/14/processo-seletivo-prefeitura-de-camapua-ms-tem-edital-divulgado"
-    },
-    {
-      "cat": "pratica",
-      "date": "2026-12-14",
-      "title": "Silveirânia (MG) tem vaga de psicólogo com inscrição nesta semana",
-      "summary": "Uma vaga para psicólogo, com salário de R$ 2.930,81 e exigência de registro no conselho. A inscrição é presencial em 16 e 17/12, com agendamento prévio por telefone ou e-mail em 14 e 15/12.",
-      "source": "Concursos no Brasil",
-      "url": "https://concursosnobrasil.com/concursos/mg/2026/12/14/processo-seletivo-silveirania-mg-prefeitura-abre-2-editais"
     },
     {
       "cat": "lgbt",
@@ -1146,14 +1314,6 @@
       "url": "https://em.com.br/gerais/2026/12/7552312-bloco-em-homenagem-a-milton-nascimento-e-cancelado-apos-desentendimentos.html"
     },
     {
-      "cat": "saude",
-      "date": "2026-12-09",
-      "title": "Curso gratuito de arte, cultura e saúde mental tem inscrições até quarta (16)",
-      "summary": "Ministério da Cultura, Ministério da Saúde e Fiocruz fazem nesta segunda (14), às 9h30, um webinário no YouTube do LAPS/Fiocruz para divulgar o curso on-line \"Arte-Cultura e Saúde Mental\". São 180 vagas gratuitas, com 30 horas de carga horária.",
-      "source": "Minuto MT",
-      "url": "https://minutomt.com.br/geral/minc-participa-de-webinario-sobre-arte-cultura-e-saude-mental-nesta-segunda-feira-14/"
-    },
-    {
       "cat": "livros",
       "date": "2026-12-09",
       "title": "Psicólogas baianas lançam livros sobre autismo e sobre luto em Salvador",
@@ -1384,14 +1544,6 @@
       "summary": "A comissão especial que analisa o PL 3.080/2020, que cria a política nacional para pessoas com TEA e trata da cobertura de terapias por planos de saúde, adiou a votação sem nova data. A presidência diz que o texto do relator ainda será ajustado em diálogo com a comunidade autista.",
       "source": "Diário PcD",
       "url": "https://diariopcd.com.br/camara-dos-deputados-adia-novamente-votacao-do-estatuto-do-autista/"
-    },
-    {
-      "cat": "saude",
-      "date": "2026-12-08",
-      "title": "Duque de Caxias promove fórum sobre saúde mental e conflito com a lei",
-      "summary": "O XIX Fórum de Saúde Mental da prefeitura acontece nesta quarta (9), a partir das 13h, no auditório do Hospital Municipal Dr. Moacyr Rodrigues do Carmo, com entrada gratuita. O público-alvo são profissionais da saúde, assistência social, socioeducação e Justiça.",
-      "source": "Notícias de Duque de Caxias",
-      "url": "https://www.noticiasdeduquedecaxias.com/2026/12/secretaria-de-saude-de-duque-de-caxias.html"
     },
     {
       "cat": "saude",
@@ -1644,14 +1796,6 @@
     {
       "cat": "musica",
       "date": "2026-12-07",
-      "title": "No Rio, espetáculo de dança grátis revisita Chico Buarque e Geraldo Vandré",
-      "summary": "“MPB – Amor, Guerra e Paz”, do Laboratório de Dança Daniel Cortez, percorre a história recente do país pelas canções dos dois compositores. A apresentação é nesta quarta (9), às 19h30, na Sala Mário Tavares, anexo do Theatro Municipal, com entrada gratuita e tradução em Libras.",
-      "source": "ABIH-RJ",
-      "url": "https://abihrj.com.br/noticias/rio-mpb-amor-guerra-e-paz-danca-theatro-municipal-gratis-9-dezembro-2026"
-    },
-    {
-      "cat": "musica",
-      "date": "2026-12-07",
       "title": "Una Menino, artista não binárie do Recife, faz balanço do ano com o disco “Costura”",
       "summary": "Lançado em novembro, o segundo álbum mistura sanfona, percussão e batidas eletrônicas com referências nordestinas; para 2027, o projeto deve virar espetáculo.",
       "source": "Billboard Brasil",
@@ -1728,14 +1872,6 @@
       "summary": "Um casal gay registrou ocorrência dizendo ter sido alvo de ofensas homofóbicas e agredido por dois homens num camarote durante show de Lauana Prado, no sábado (5). A cantora interrompeu a apresentação, e a Polícia Civil de Minas Gerais apura o caso.",
       "source": "Metrópoles",
       "url": "https://www.metropoles.com/minas-gerais/policia-civil-investiga-ataque-homofobico-em-show-de-lauana-prado-em-bh"
-    },
-    {
-      "cat": "livros",
-      "date": "2026-12-07",
-      "title": "Senado pode votar nesta quarta (9) a Lei Cortez, que limita descontos em livros novos",
-      "summary": "O projeto proíbe vender livros impressos ou digitais por menos de 90% do preço de capa no primeiro ano após o lançamento, para proteger livrarias e editoras diante das grandes plataformas. Compras públicas, bibliotecas e livros didáticos ficam de fora; se aprovado, segue para a Câmara.",
-      "source": "CartaCapital",
-      "url": "https://www.cartacapital.com.br/cultura/senado-pode-votar-projeto-que-limita-desconto-de-livros-a-10-no-primeiro-ano/"
     },
     {
       "cat": "psicologia",
@@ -1972,14 +2108,6 @@
     {
       "cat": "musica",
       "date": "2026-12-04",
-      "title": "Prêmio Multishow terá tributo a Alceu Valença nesta quarta (9)",
-      "summary": "A 33ª edição acontece em 9 de dezembro, no Rio, com abertura de Anitta, Liniker e Mart'nália; Elba Ramalho, Geraldo Azevedo, João Gomes, Mestrinho e Luedji Luna homenageiam Alceu.",
-      "source": "Terra",
-      "url": "https://www.terra.com.br/diversao/anitta-liniker-e-martnalia-vao-dividir-o-palco-do-premio-multishow,6eef54f3b94d2a5c53b72b6c87094bedsmytajpx.html"
-    },
-    {
-      "cat": "musica",
-      "date": "2026-12-04",
       "title": "Karinah homenageia grandes damas do samba em novo álbum",
       "summary": "A cantora lança 'As Damas do Samba', com releituras de repertório ligado a Clementina de Jesus, Dona Ivone Lara, Clara Nunes, Elza Soares, Beth Carvalho, Jovelina Pérola Negra, Alcione e Leci Brandão.",
       "source": "Portal Sucesso!",
@@ -2000,14 +2128,6 @@
       "summary": "Na primeira avaliação formal do tema, a Iarc pôs a cannabis fumada no grupo 2A, com base em evidências limitadas para câncer de testículo e em dados de laboratório. A classificação não mede risco individual e não vale para formas não fumadas.",
       "source": "Gazeta do Povo",
       "url": "https://www.gazetadopovo.com.br/mundo/estudo-da-oms-associa-o-habito-de-fumar-maconha-a-risco-provavel-de-cancer/"
-    },
-    {
-      "cat": "pratica",
-      "date": "2026-12-04",
-      "title": "FAMESP (Botucatu-SP) abre seleção para psicólogo hospitalar",
-      "summary": "Vaga CLT de psicólogo hospitalar com salário de R$ 4.482,05 por 40 horas semanais, mais benefícios. Inscrições de 8 a 17 de dezembro no site da FAMESP (taxa de R$ 110); prova em 22/12.",
-      "source": "PCI Concursos",
-      "url": "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-processos-seletivos-para-medicos-e-psicologos"
     },
     {
       "cat": "pratica",
@@ -2056,14 +2176,6 @@
       "summary": "Segundo a Secretaria de Estado de Saúde, já são 634 casos confirmados no ano, com circulação dos clados Ib e IIb. A vacina é indicada para pessoas que vivem com HIV, usuários de PrEP e contatos próximos avaliados pela vigilância.",
       "source": "Diário do Rio",
       "url": "https://diariodorio.com/saude/2026/12/04/rio-registra-segunda-morte-por-mpox-em-2026-casos-confirmados-chegam-a-634.html"
-    },
-    {
-      "cat": "pratica",
-      "date": "2026-12-04",
-      "title": "Frente parlamentar da Psicologia no Paraná se reúne na segunda (7)",
-      "summary": "A frente da Assembleia Legislativa vai discutir a psicologia jurídica no TJ-PR e emendas de R$ 16 milhões ao orçamento de 2027, como R$ 10 milhões para cargos de psicólogo na Secretaria de Saúde. A reunião é às 9h30, no auditório da Alep, em Curitiba.",
-      "source": "O Paraná",
-      "url": "https://oparana.com.br/politica/frente-parlamentar-em-defesa-da-psicologia-se-reune-na-proxima-segunda-feira-7"
     },
     {
       "cat": "psicanalise",
@@ -2170,14 +2282,6 @@
       "url": "https://agencia.fapesp.br/jovens-extrovertidos-tendem-a-manter-estilo-de-vida-mais-saudavel-na-universidade/59746"
     },
     {
-      "cat": "lgbt",
-      "date": "2026-12-04",
-      "title": "Marcha LGBTQIA+ de São José dos Campos incentiva denúncias de LGBTfobia",
-      "summary": "A 4ª edição da marcha foi no domingo (6), no Largo da Igreja São Benedito. Os organizadores lembram que a cidade tem só um caso oficial de LGBTfobia registrado desde 2019, número que não reflete a realidade.",
-      "source": "OVALE",
-      "url": "https://sampi.net.br/ovale/noticias/3023238/vale-do-paraiba/2026/12/4-marcha-lgbtqia-mobiliza-sjc-no-domingo-contra-o-preconceito"
-    },
-    {
       "cat": "musica",
       "date": "2026-12-04",
       "title": "Octavio Cardozzo volta ao samba em disco novo",
@@ -2192,14 +2296,6 @@
       "summary": "O IV Prêmio Profissional Sylvia Leser de Mello recebe relatos inéditos de prática profissional e memoriais técnicos até 5/2/2027, com inscrição gratuita e on-line. Serão premiados nove trabalhos em três categorias, com valores de R$ 2.500 a R$ 3.000.",
       "source": "Conselho Federal de Psicologia",
       "url": "https://site.cfp.org.br/cfp-abre-inscricoes-para-premio-que-divulga-inovacoes-na-psicologia/"
-    },
-    {
-      "cat": "saudegeral",
-      "date": "2026-12-03",
-      "title": "Estado do Rio: greve dos médicos das UPAs tem reunião decisiva nesta segunda (7)",
-      "summary": "Os médicos das UPAs estaduais estão em greve desde 30/11 contra a redução do valor dos plantões. Reunião mediada pela Fundação Saúde com a categoria e as empresas contratantes deve definir os rumos da paralisação.",
-      "source": "Diário do Rio",
-      "url": "https://diariodorio.com/saude/2026/12/03/sindicato-dos-medicos-se-reunira-com-governo-do-rj-na-proxima-semana-para-definir-o-futuro-da-greve.html"
     },
     {
       "cat": "saude",
@@ -2316,14 +2412,6 @@
     {
       "cat": "saudegeral",
       "date": "2026-12-03",
-      "title": "No Rio, hospitais oferecem exame gratuito de pele neste sábado",
-      "summary": "No mutirão do Dezembro Laranja, sábado (5), das 9h às 15h, sem agendamento, dermatologistas avaliam manchas suspeitas na Santa Casa (Centro), no Hospital Pedro Ernesto (Vila Isabel), no Hospital Central do Exército (Benfica) e no Antônio Pedro, em Niterói; basta levar documento.",
-      "source": "Manchete Rio",
-      "url": "https://mancheterio.com.br/mutirao-oferece-exames-gratuitos-para-identificar-cancer-de-pele-neste-sabado/"
-    },
-    {
-      "cat": "saudegeral",
-      "date": "2026-12-03",
       "title": "Estado do Rio está entre as áreas com alta de casos graves de covid-19",
       "summary": "Boletim InfoGripe da Fiocruz aponta aumento de casos graves no DF e em dez estados, incluindo o Rio, onde a alta é puxada por covid-19, influenza A e metapneumovírus; a orientação é manter a vacinação em dia, com reforço semestral para idosos e imunossuprimidos.",
       "source": "O Povo",
@@ -2416,14 +2504,6 @@
       "summary": "Os direitos do romance, publicado pela Record e já na quarta edição, foram comprados pela produtora de Aly Muritiba, diretor de “Barba ensopada de sangue”.",
       "source": "PublishNews",
       "url": "https://publishnews.com.br/materias/2026/12/03/bethania-pires-amaro-vende-os-direitos-de-ressalga-para-aly-muritiba"
-    },
-    {
-      "cat": "musica",
-      "date": "2026-12-03",
-      "title": "Tiago Barbosa volta de Paris para homenagear Milton em São Paulo",
-      "summary": "O cantor interpreta clássicos de Milton com a Orquestra Sinfônica Villa-Lobos no concerto beneficente do Natal Solidário, nesta quinta (3), no Teatro Sérgio Cardoso.",
-      "source": "Rolling Stone Brasil",
-      "url": "https://rollingstone.com.br/musica/tiago-barbosa-da-pausa-em-espetaculo-em-paris-para-homenagear-milton-nascimento-em-concerto-beneficente"
     },
     {
       "cat": "saude",
@@ -2898,14 +2978,6 @@
       "url": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/01/conitec-recomenda-nao-incorporar-cabotegravir-sus"
     },
     {
-      "cat": "saudegeral",
-      "date": "2026-12-01",
-      "title": "SUS avalia remédio para câncer de mama HER2+ metastático; consulta vai até 7/12",
-      "summary": "A Conitec analisa incorporar o trastuzumabe deruxtecana, e pacientes, familiares e profissionais podem opinar no Portal Brasil Participativo até 7 de dezembro.",
-      "source": "Diário do Pará",
-      "url": "https://diariodopara.com.br/dr-responde/sus-avalia-oferecer-novo-medicamento-para-pacientes-com-cancer-de-mama-metastatico/"
-    },
-    {
       "cat": "psicanalise",
       "date": "2026-12-01",
       "title": "Febrapsi lança site do 31º Congresso Brasileiro de Psicanálise",
@@ -2920,14 +2992,6 @@
       "summary": "A primeira parte do terceiro álbum da mineira sai nesta sexta (4); o show de lançamento é em 20 de dezembro, às 19h, no Sesc Palladium, em Belo Horizonte.",
       "source": "O Tempo",
       "url": "https://www.otempo.com.br/entretenimento/2026/12/1/augusta-barna-lanca-o-dia-do-peso-pesado-em-novo-disco-mineira-assume-teatralidade-como-metodo"
-    },
-    {
-      "cat": "musica",
-      "date": "2026-12-01",
-      "title": "Xênia França faz show intimista e sem celulares em São Paulo",
-      "summary": "Em formato de trio, a cantora baiana se apresenta na quinta (10), às 21h, na BONA Casa de Música (Sumaré, SP), para 400 pessoas, com celulares guardados em armários na entrada. O show adianta faixas do terceiro álbum e abre a comemoração de dez anos de carreira solo.",
-      "source": "Catraca Livre",
-      "url": "https://catracalivre.com.br/gira/xenia-franca-faz-show-intimista-e-sem-celulares-na-bona-casa-de-musica-para-encerrar-o-ano/"
     },
     {
       "cat": "musica",
