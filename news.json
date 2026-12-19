@@ -3,19 +3,19 @@
   "items": [
     {
       "cat": "saude",
-      "date": "2026-12-18",
-      "title": "Sensação de boa saúde mental cresce com a idade, mostra pesquisa do IBGE",
-      "summary": "Dados da Pesquisa Nacional de Demografia e Saúde indicam que a proporção de mulheres que avaliam bem a própria saúde mental sobe de cerca de 59% entre 15 e 24 anos para 71% entre 40 e 49 anos. Os homens se avaliam melhor que as mulheres em todas as faixas, enquanto a percepção da saúde física cai com a idade.",
-      "source": "Agência Gov",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/sensacao-de-boa-saude-mental-e-maior-entre-homens-e-mulheres-mais-velhos"
-    },
-    {
-      "cat": "saude",
       "date": "2026-12-19",
       "title": "“Dezembrite”: psicóloga lista sinais de que o fim de ano está pesando",
       "summary": "Uma psicóloga da rede municipal de São Paulo explica que o termo não é diagnóstico, mas descreve o esgotamento de fim de ano, e aponta sinais como irritação, sono alterado, cansaço persistente, falta de concentração e isolamento. A orientação é procurar UBS e CAPS quando o mal-estar persistir.",
       "source": "O Tempo",
       "url": "https://www.otempo.com.br/saude-e-bem-estar/2026/12/19/dezembrite-5-sinais-de-que-o-estresse-de-fim-de-ano-pode-estar-afetando-sua-saude-mental"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-18",
+      "title": "Sensação de boa saúde mental cresce com a idade, mostra pesquisa do IBGE",
+      "summary": "Dados da Pesquisa Nacional de Demografia e Saúde indicam que a proporção de mulheres que avaliam bem a própria saúde mental sobe de cerca de 59% entre 15 e 24 anos para 71% entre 40 e 49 anos. Os homens se avaliam melhor que as mulheres em todas as faixas, enquanto a percepção da saúde física cai com a idade.",
+      "source": "Agência Gov",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/sensacao-de-boa-saude-mental-e-maior-entre-homens-e-mulheres-mais-velhos"
     },
     {
       "cat": "saude",
