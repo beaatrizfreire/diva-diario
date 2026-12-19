@@ -1,6 +1,134 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
+    {
+      "cat": "saude",
+      "date": "2026-12-18",
+      "title": "Sensação de boa saúde mental cresce com a idade, mostra pesquisa do IBGE",
+      "summary": "Dados da Pesquisa Nacional de Demografia e Saúde indicam que a proporção de mulheres que avaliam bem a própria saúde mental sobe de cerca de 59% entre 15 e 24 anos para 71% entre 40 e 49 anos. Os homens se avaliam melhor que as mulheres em todas as faixas, enquanto a percepção da saúde física cai com a idade.",
+      "source": "Agência Gov",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/sensacao-de-boa-saude-mental-e-maior-entre-homens-e-mulheres-mais-velhos"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-19",
+      "title": "“Dezembrite”: psicóloga lista sinais de que o fim de ano está pesando",
+      "summary": "Uma psicóloga da rede municipal de São Paulo explica que o termo não é diagnóstico, mas descreve o esgotamento de fim de ano, e aponta sinais como irritação, sono alterado, cansaço persistente, falta de concentração e isolamento. A orientação é procurar UBS e CAPS quando o mal-estar persistir.",
+      "source": "O Tempo",
+      "url": "https://www.otempo.com.br/saude-e-bem-estar/2026/12/19/dezembrite-5-sinais-de-que-o-estresse-de-fim-de-ano-pode-estar-afetando-sua-saude-mental"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-18",
+      "title": "Assembleia do Ceará aprova semana de prevenção à dependência em apostas",
+      "summary": "O projeto cria, na primeira semana de setembro, uma campanha anual sobre os efeitos das bets na saúde mental, nas finanças e nas famílias, com alerta sobre a publicidade dessas plataformas. O texto segue para sanção do governador.",
+      "source": "Sobral em Revista",
+      "url": "https://sobralemrevista.com.br/2026/12/18/alece-aprova-projeto-de-lia-gomes-que-institui-semana-de-conscientizacao-sobre-dependencia-em-apostas-no-ceara/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-18",
+      "title": "SUS lança estratégia nacional para formar doulas",
+      "summary": "O Ministério da Saúde prevê 810 vagas em cursos gratuitos, com investimento inicial de R$ 3,8 milhões, além do registro das doulas no cadastro nacional de profissionais. O primeiro edital, com o IFBA, deve sair até meados de janeiro de 2027.",
+      "source": "Agência Gov",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/sus-passa-a-ter-uma-estrategia-nacional-para-a-formacao-de-doulas-em-todo-o-territorio-nacional"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-18",
+      "title": "Estado do Rio: internações por gripe quase dobram e Saúde alerta para o H1N1",
+      "summary": "Em 18 dias de dezembro, 39 pessoas foram internadas por influenza no estado, quase o dobro de novembro, com predomínio do H1N1. A Secretaria de Saúde pediu aos 92 municípios que vacinem todas as pessoas a partir de seis meses e ampliem o horário dos postos.",
+      "source": "Agenda do Poder",
+      "url": "https://agendadopoder.com.br/internacoes-por-gripe-quase-dobram-no-rio-e-saude-emite-alerta-para-h1n1/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-18",
+      "title": "No Rio, CasaNem oferece ceia de Natal a pessoas LGBTQIA+ expulsas de casa",
+      "summary": "O (Des)Natal 2026 acontece em 24 de dezembro, a partir das 19h, no KuzinhaNem (Rua da Lapa, 145, Centro), com ceia aberta a pessoas LGBTQIA+ em situação de vulnerabilidade. O coletivo Transrevolução está arrecadando alimentos e doações.",
+      "source": "Gay Blog BR",
+      "url": "https://gay.blog.br/projetos-sociais/lgbts-expulsos-de-casa-terao-acolhimento-na-noite-de-natal-em-evento-da-casanem/"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-18",
+      "title": "Rapper Diego Rivera denuncia ataques homofóbicos de funcionários de obra da Prefeitura de SP",
+      "summary": "O artista contou nas redes que foi alvo de deboche de trabalhadores de uma obra municipal na Zona Leste enquanto caminhava com a mãe. Ele diz que não registrou boletim de ocorrência por dificuldades em denúncias anteriores; homotransfobia é crime equiparado ao racismo e pode ser denunciada pelo Disque 100.",
+      "source": "Metrópoles",
+      "url": "https://metropoles.com/celebridades/rapper-desabafa-apos-caso-de-homofobia-com-funcionarios-da-prefeitura-de-sp"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-18",
+      "title": "“Os Imortais”, de Paulliny Tort, lidera também a lista de melhores livros da Folha",
+      "summary": "Vinte críticos e jornalistas indicaram 78 obras de 2026; o romance de Paulliny Tort teve sete votos, seguido por “Nódoa”, de Calila das Mercês, e “Parcelado”, de Kauê Lopes dos Santos.",
+      "source": "Folha de S.Paulo (via Beloud)",
+      "url": "https://www.beloud.com/news/153051730"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-18",
+      "title": "Centenário de Tom Jobim terá festival gratuito na Praia de Ipanema",
+      "summary": "O Rio Bossa Nossa acontece de 22 a 24 de janeiro de 2027, perto do Posto 10, com shows das 16h30 às 22h30. Estão confirmados Zeca Pagodinho, Seu Jorge, Toquinho, Maria Gadú, Daniel e Maria Luiza Jobim, Roberto Menescal e a Orquestra Petrobras Sinfônica.",
+      "source": "Diário Carioca",
+      "url": "https://www.diariocarioca.com/2026/12/18/artes/centenario-de-tom-jobim-tera-festival-gratuito-na-praia-de-ipanema/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-18",
+      "title": "Belo prepara projeto com lados B e disco de inéditas para 2027",
+      "summary": "O cantor de pagode já gravou um audiovisual com músicas do seu repertório que nunca chegaram às rádios e prevê lançar um álbum de canções inéditas no primeiro trimestre de 2027.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/exclusivo-belo-lado-b-album-ineditas-2027/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-17",
+      "title": "Incentivar a criança tímida não faz mal quando há escolha e afeto",
+      "summary": "Revisão de estudos internacionais sugere que estimular crianças tímidas a enfrentar desafios pode reduzir a ansiedade, enquanto a superproteção tende a manter a timidez. O que separa incentivo de pressão, segundo as pesquisas, é oferecer escolhas e manter um vínculo caloroso.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/nudging-a-shy-child-past-their-comfort-zone-isnt-automatically-harmful-psychology-says-the-real-divide-between-encouragement-and-pressure-comes-down-to-choice-and-warmth/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-17",
+      "title": "Obrigar a criança a “raspar o prato” pode atrapalhar os sinais de fome e saciedade",
+      "summary": "Reunião de estudos mostra que pressionar os filhos a comer tudo ou usar doces como recompensa tende a confundir a percepção de fome e deixar as refeições mais tensas. A abordagem com melhor evidência é a alimentação estruturada e responsiva aos sinais da criança.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/psychology-says-when-parents-tell-kids-to-clean-their-plates-it-isnt-harmless-coaxing-it-tends-to-dull-the-signal-that-matters-most/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-17",
+      "title": "Vacina de gestantes contra o VSR ajuda a reduzir em 38% as mortes de bebês",
+      "summary": "Em um ano, o SUS vacinou mais de 2,1 milhões de grávidas contra o vírus sincicial respiratório, causador da bronquiolite. Entre 2025 e 2026, os casos graves em bebês de até seis meses caíram 44% e os óbitos, 38,6%, segundo o Ministério da Saúde.",
+      "source": "Ministério da Saúde",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/em-um-ano-sus-vacina-mais-de-2-milhoes-de-gestantes-contra-o-virus-sincicial-respiratorio-vsr"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-17",
+      "title": "Transplantes de medula óssea pelo SUS crescem e recebem R$ 1,5 bilhão",
+      "summary": "O número anual de transplantes passou de 2.385 em 2022 para 3.993 em 2025, e a rede habilitada subiu de 53 para 64 serviços. A Semana de Mobilização pela Doação de Medula vai até 21 de dezembro; o Redome já tem mais de 6 milhões de voluntários.",
+      "source": "Atual MT (texto do Ministério da Saúde)",
+      "url": "https://atualmt.com.br/2026/12/17/sus-destina-mais-de-r-15-bilhao-a-transplantes-de-medula-ossea-e-amplia-rede-de-atendimento"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-17",
+      "title": "Estado do Rio: Alerj aprova regras para planos de saúde justificarem reajustes e cancelamentos",
+      "summary": "O projeto, nascido da CPI dos Planos de Saúde, obriga as operadoras a explicar aumentos, justificar por escrito negativas de cobertura e avisar cancelamentos com 30 dias de antecedência. O texto vai à sanção do governador em exercício.",
+      "source": "Agenda do Poder",
+      "url": "https://agendadopoder.com.br/planos-de-saude-terao-de-justificar-reajustes-e-cancelamentos-de-contratos-no-rio"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-17",
+      "title": "No Senado, CFP pede ciência e proteção integral no debate sobre consumo de pornografia",
+      "summary": "Em audiência da Comissão de Direitos Humanos, o Conselho lembrou que nem a CID-11 nem o DSM-5 reconhecem “vício em pornografia” como diagnóstico próprio e alertou contra patologizar a sexualidade. O CFP propôs educação sexual e digital, regulação de plataformas e de IA e mecanismos de fiscalização.",
+      "source": "Conselho Federal de Psicologia",
+      "url": "https://site.cfp.org.br/no-senado-cfp-defende-ciencia-e-protecao-integral-no-debate-sobre-consumo-problematico-de-conteudo-adulto/"
+    },
     {
       "cat": "pratica",
       "date": "2026-12-17",
@@ -96,6 +224,22 @@
       "summary": "Deliberação da Comissão Intergestores Bipartite publicada no Diário Oficial organiza o plano em seis eixos, do acolhimento humanizado ao combate à violência. Os municípios fluminenses terão de garantir o nome social, indicar uma referência técnica e oferecer prevenção combinada de IST e HIV a partir da atenção primária.",
       "source": "Atlas Público",
       "url": "https://atlaspublico.com.br/estados/rj/noticias/cib-rj-institui-plano-estadual-de-saude-para-a-populacao-112059"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-16",
+      "title": "CFP lança primeira campanha de letramento racial indígena para a Psicologia",
+      "summary": "Com o mote “Antes da Psicologia, o cuidado já existia!”, a campanha da Comissão de Direitos Humanos busca ampliar o conhecimento da categoria sobre os povos indígenas e combater o racismo anti-indígena na formação e na prática clínica.",
+      "source": "Conselho Federal de Psicologia",
+      "url": "https://site.cfp.org.br/cfp-lanca-campanha-inedita-de-letramento-racial-indigena-para-combater-o-racismo-na-psicologia/"
+    },
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-16",
+      "title": "Psicanálise é ciência? Reportagem ouve Dunker e outros pesquisadores",
+      "summary": "O Jornal do Campus, da USP, revisita a crítica de Popper e ouve psicanalistas, filósofos e psiquiatras sobre se a psicanálise deve ser avaliada por critérios próprios. O texto também discute a aproximação com a neurociência e a medicalização da saúde mental.",
+      "source": "Jornal do Campus (USP)",
+      "url": "https://jornaldocampus.usp.br/index.php/2026/12/freud-explica-os-limites-entre-psicanalise-e-ciencia/"
     },
     {
       "cat": "pratica",
@@ -874,6 +1018,14 @@
       "url": "https://sitedabaixada.com.br/saude/2026/12/12/sao-joao-de-meriti-tera-tomografias-sem-agendamento-entre-14-e-18-de-dezembro"
     },
     {
+      "cat": "violencia",
+      "date": "2026-12-11",
+      "title": "MPF denuncia morador de MS por incitar discriminação contra pessoas LGBTQIA+ na internet",
+      "summary": "A denúncia, motivada por uma publicação na rede X e por representação da Aliança Nacional LGBTI+, pede pena de dois a cinco anos de prisão, multa e indenização por danos morais coletivos. O caso agora será analisado pela Justiça Federal.",
+      "source": "O Alto Acre",
+      "url": "https://oaltoacre.com/mpf-denuncia-homem-por-crime-de-discriminacao-contra-a-comunidade-lgbtqia-em-publicacao-em-rede-social/"
+    },
+    {
       "cat": "psicanalise",
       "date": "2026-12-11",
       "title": "Heloísa Ditolvo lê Shakespeare e Caetano à luz da psicanálise",
@@ -920,22 +1072,6 @@
       "summary": "Um levantamento da Universidade Federal de Ouro Preto com 1.762 adultos, analisado junto a um estudo norte-americano, mostra que a luz antes das 10h foi a única exposição ligada a adormecer mais cedo e mais rápido. O total de sol recebido ao longo do dia não fez diferença clara.",
       "source": "PsyPost",
       "url": "https://www.psypost.org/psychology-says-better-rest-isnt-tied-to-how-much-sun-you-get-all-day-but-to-a-time-of-day-most-people-spend-indoors/"
-    },
-    {
-      "cat": "pratica",
-      "date": "2026-12-11",
-      "title": "Leopoldina (MG) seleciona psicólogo para a assistência social",
-      "summary": "O cadastro de reserva paga R$ 3.422,89 por 40 horas semanais, com mais R$ 800 de auxílio-alimentação. As inscrições são gratuitas e vão de 14 a 18 de dezembro, pela internet.",
-      "source": "PCI Concursos",
-      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-leopoldina-mg-abre-selecao-para-psicologo-na-assistencia-social"
-    },
-    {
-      "cat": "pratica",
-      "date": "2026-12-11",
-      "title": "Juruena (MT) abre seleção para psicólogo",
-      "summary": "A vaga é na secretaria de Assistência Social, com salário de R$ 2.901,69 por 40 horas semanais e formação de cadastro de reserva. A inscrição é presencial e vai até 18 de dezembro.",
-      "source": "PCI Concursos",
-      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-juruena-mt-abre-processo-seletivo-para-o-cargo-de-psicologo"
     },
     {
       "cat": "pratica",
@@ -1580,26 +1716,10 @@
     {
       "cat": "pratica",
       "date": "2026-12-08",
-      "title": "Vitória (ES) abre seleção com vaga para psicólogo",
-      "summary": "A prefeitura de Vitória oferece 1 vaga mais cadastro de reserva para psicólogo, com 30 horas semanais e salário de R$ 3.236,23. As inscrições vão de 9 a 18 de dezembro, pela internet.",
-      "source": "Concursos no Brasil",
-      "url": "https://concursosnobrasil.com/concursos/es/2026/12/08/seletivo-prefeitura-de-vitoria-es-editais-e-inscricoes"
-    },
-    {
-      "cat": "pratica",
-      "date": "2026-12-08",
       "title": "União do Oeste (SC) tem concurso com duas vagas de psicólogo",
       "summary": "O concurso da prefeitura, organizado pelo Instituto Fucap, tem uma vaga de psicólogo (20h, R$ 5.214,47) e uma de psicólogo na educação básica (20h, R$ 4.255,30). Inscrições de 8/12 a 7/01/2027; prova em 17/01.",
       "source": "Concurseira com TDAH",
       "url": "https://concurseiracomtdah.com.br/noticias/uniao-do-oeste-sc-prefeitura-lanca-edital-de-concurso-01-2026"
-    },
-    {
-      "cat": "pratica",
-      "date": "2026-12-08",
-      "title": "Amajari (RR) seleciona psicólogo para a assistência social",
-      "summary": "O seletivo da prefeitura tem 1 vaga imediata e 1 de reserva para psicólogo, com 30 horas semanais e salário de R$ 3.500. Inscrições gratuitas e presenciais de 14 a 18 de dezembro, na sede da Semas.",
-      "source": "Folha BV",
-      "url": "https://www.folhabv.com.br/concursos-e-emprego/prefeitura-abre-seletivo-com-oito-vagas-e-salarios-de-ate-r-35-mil/"
     },
     {
       "cat": "psicanalise",
@@ -1616,14 +1736,6 @@
       "summary": "Por maioria, a 3ª Turma do STJ, com relatoria de Nancy Andrighi, permitiu que siga o mandado de injunção da Defensoria Pública de Goiás que cobra da corregedoria do TJ-GO uma norma para registrar o gênero não binário. O mérito, ou seja, se a regra deve ser editada, ainda será julgado.",
       "source": "ConJur",
       "url": "https://conjur.com.br/2026-dez-08/stj-autoriza-acao-que-pede-registro-de-genero-nao-binario-em-cartorios-de-go/"
-    },
-    {
-      "cat": "lgbt",
-      "date": "2026-12-08",
-      "title": "Brasília recebe seminário nacional sobre políticas LGBTQIA+ até quinta",
-      "summary": "De 8 a 10 de dezembro, o Seminário Nacional LGBTQIA+ Cidadania, aberto pela ministra dos Direitos Humanos, Janine Mello, reúne gestores estaduais para discutir a Política Nacional dos Direitos das Pessoas LGBTQIA+. Na programação está o lançamento da publicação “Memória e Verdade LGBTQIA+: uma agenda para o Brasil”.",
-      "source": "Grupo Portal de Notícias",
-      "url": "https://grupoportaldenoticias.com.br/secretaria-da-diversidade-do-ceara-participa-de-agenda-nacional-sobre-politicas-publicas-para-a-populacao-lgbti-em-brasilia/"
     },
     {
       "cat": "livros",
@@ -1938,14 +2050,6 @@
       "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-resgata-apresentacao-historica-de-belchior"
     },
     {
-      "cat": "pratica",
-      "date": "2026-12-06",
-      "title": "Transpetro: provas aplicadas; gabarito e recursos nesta semana",
-      "summary": "Mais de 451 mil candidatos fizeram as provas objetivas no domingo (6). Pelo cronograma revisado, os gabaritos preliminares saem na segunda (7) e os recursos podem ser enviados até terça (8); professores comentaram também a prova da área de saúde, que inclui Psicologia.",
-      "source": "Estratégia Concursos",
-      "url": "https://concursos.estrategia.com/portal/concurso-transpetro-2026-comentarios-de-prova/"
-    },
-    {
       "cat": "lgbt",
       "date": "2026-12-05",
       "title": "Recife faz cirurgia de afirmação de gênero com pele de tilápia",
@@ -2008,14 +2112,6 @@
       "summary": "A cantora baiana estreia na literatura infantil com “CleMenina e o Brilho Dourado”, nos 125 anos de Clementina, com a história ambientada no quilombo em Valença (RJ) onde ela cresceu. O lançamento foi no sábado (5), no espaço Caramurê, em Salvador.",
       "source": "Portal MF",
       "url": "https://portalmf.com.br/index.php/2026/12/05/juliana-ribeiro-lanca-seu-primeiro-livro-infantil/"
-    },
-    {
-      "cat": "musica",
-      "date": "2026-12-05",
-      "title": "Emílio Santiago faria 80 anos e ganha homenagem no rádio",
-      "summary": "A Rádio Cultura Brasil dedica a programação deste domingo (6) ao cantor: Chat MPB às 12h, entrevista de arquivo às 18h e seleção comentada às 20h, em 77,9 MHz em São Paulo, no site ou no app Cultura Play.",
-      "source": "Billboard Brasil",
-      "url": "https://billboard.com.br/emilio-santiago-80-anos-radio-cultura-brasil/"
     },
     {
       "cat": "musica",
@@ -2224,14 +2320,6 @@
       "summary": "Levantamento de Yara Fers, da editora Arpillera, mostra que 85,7% das posições de destaque no Jabuti, no São Paulo de Literatura e no Biblioteca Nacional (2022–2026) foram de editoras do Sudeste; Norte e Nordeste somam 3,2%.",
       "source": "PublishNews",
       "url": "https://www.publishnews.com.br/materias/2026/12/04/grandes-premios-literarios-brasileiros/"
-    },
-    {
-      "cat": "livros",
-      "date": "2026-12-04",
-      "title": "Cortez estreia selo jovem adulto com romance sobre Gaza",
-      "summary": "“A menina que queimava livros em Gaza”, de Marcia Camargos, abre o novo selo da editora. O lançamento é neste sábado (5), das 11h às 14h, na Livraria das Perdizes, em São Paulo.",
-      "source": "PublishNews",
-      "url": "https://www.publishnews.com.br/materias/2026/12/04/cortez-jovem-gaza/"
     },
     {
       "cat": "livros",
@@ -2456,14 +2544,6 @@
       "summary": "Texto da Febrapsi lembra a obra “O Ego e os Mecanismos de Defesa” e o trabalho com crianças separadas das famílias durante a Segunda Guerra.",
       "source": "Febrapsi",
       "url": "https://febrapsi.org/publicacoes/noticias/anna-freud-131-anos-do-nascimento-de-uma-pioneira-da-psicanalise-infantil/"
-    },
-    {
-      "cat": "lgbt",
-      "date": "2026-12-03",
-      "title": "Comissão de Anistia analisa reparação a travestis e lésbicas perseguidas",
-      "summary": "Pedido da Antra e da ABGLT, em pauta nesta sexta (4), quer que o Estado reconheça como perseguição política operações policiais como Rondão, Sapatão e Tarântula, peça desculpas e adote medidas de reparação e memória.",
-      "source": "CartaCapital",
-      "url": "https://www.cartacapital.com.br/justica/comissao-de-anistia-vai-analisar-pedido-de-reparacao-a-travestis-e-lesbicas-perseguidas-pela-ditadura/"
     },
     {
       "cat": "lgbt",
@@ -2922,14 +3002,6 @@
       "url": "https://www.brasil247.com/tendencias/2026/12/01/psicologos-explicam-por-que-tantas-pessoas-adiam-a-hora-de-dormir-mesmo-sentindo-cansaco"
     },
     {
-      "cat": "psicanalise",
-      "date": "2026-12-01",
-      "title": "“Entrenós” reúne sete autores em torno do pensamento de Lacan",
-      "summary": "O livro, da editora Ex-Libris, será lançado em 11 de dezembro, das 18h30 às 22h, na Livraria da Vila da Rua Fradique Coutinho, em São Paulo, com mesa de debate entre os autores.",
-      "source": "Canal Tadeu Ramos",
-      "url": "https://www.canaltadeuramos.com.br/2026/12/entrenos-sete-autores-pensamento-de-lacan-livraria-da-vila.html"
-    },
-    {
       "cat": "livros",
       "date": "2026-12-01",
       "title": "Bienal do Livro de Pernambuco anuncia tema e datas de 2027",
@@ -3050,14 +3122,6 @@
       "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/casal-trans-denuncia-agressao-por-dois-homens-em-supermercado-no-df"
     },
     {
-      "cat": "pratica",
-      "date": "2026-11-25",
-      "title": "Concursos para psicólogo com inscrições abertas",
-      "summary": "Contagem (MG) prorrogou até 3/12 as inscrições para 5 vagas com inicial de R$ 6.009,99; a Fundação Liberato (RS) estendeu o prazo até 18/12, com vencimento de R$ 10.370,94; e a CETESB (SP) está com inscrições abertas, prova em 21/02.",
-      "source": "Psicologia Nova",
-      "url": "https://psicologianova.com.br/noticia/concurso-seedf-10604-vagas-e-psicologia-no-cargo-de-gestor-em-politicas-publicas-e-gestao-educacional"
-    },
-    {
       "cat": "musica",
       "date": "2026-11-25",
       "title": "Liniker se despede do álbum “Caju” na Arena Fonte Nova",
@@ -3096,14 +3160,6 @@
       "summary": "No Encontro Nacional das Comissões de Ética, em Brasília, o Sistema Conselhos discutiu todo o caminho do processo ético, do recebimento da denúncia ao recurso.",
       "source": "Conselho Federal de Psicologia",
       "url": "https://site.cfp.org.br/do-recebimento-da-denuncia-ao-recurso-encontro-nacional-reune-comissoes-de-etica-para-alinhamento-de-processos-disciplinares-na-psicologia/"
-    },
-    {
-      "cat": "violencia",
-      "date": "2026-11-18",
-      "title": "Júri de Curitiba condena a 37 anos réu por morte de homem que defendeu casal gay",
-      "summary": "O caso, denunciado pelo MPPR como homicídio qualificado e transfobia, aconteceu em 2024 dentro de um ônibus biarticulado; a vítima tentou proteger um casal homoafetivo.",
-      "source": "Ubiratã Online (MPPR)",
-      "url": "https://ubirataonline.com.br/homem-denunciado-pelo-mppr-por-crimes-de-transfobia-e-homicidio-praticados-em-onibus-biarticulado-em-curitiba-em-2024-e-condenado-a-37-anos-de-prisao/"
     }
   ]
 }
