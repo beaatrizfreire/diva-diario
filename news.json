@@ -1,6 +1,70 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "items": [
+    {
+      "cat": "psicologia",
+      "date": "2026-12-19",
+      "title": "Desabafar com um chatbot pode diminuir a empatia de quem ouve a história",
+      "summary": "Em quatro estudos com adultos dos EUA, saber que alguém buscou apoio numa IA durante uma semana difícil deixou as pessoas menos dispostas a ajudar e menos empáticas. Os autores chamam o efeito de “terceirização da empatia”, mas lembram que ele foi pequeno e medido em cenários hipotéticos.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/confiding-in-an-ai-chatbot-during-a-tough-week-comes-with-a-hidden-social-cost-new-psychology-research-suggests/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-19",
+      "title": "Imaginar vividamente “e se tivesse sido diferente” se liga a mais sintomas de estresse pós-traumático",
+      "summary": "Estudo norueguês acompanhou 452 sobreviventes de violência sexual por seis meses: quem imaginava com mais frequência ou nitidez um desfecho alternativo tinha sintomas de TEPT mais intensos, embora isso não tenha previsto a velocidade da melhora.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/vivid-what-if-thoughts-may-contribute-to-posttraumatic-stress-reactions-study-finds/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-19",
+      "title": "Brasil tem o menor número de casos de malária em décadas e mira eliminação até 2035",
+      "summary": "Até 8 de dezembro foram cerca de 95,6 mil casos em 2026, e o país pode fechar o ano abaixo de 100 mil; entre indígenas a queda foi de 34% desde 2023. Áreas de garimpo e comunidades isoladas seguem como os maiores desafios.",
+      "source": "Agência Gov",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-se-aproxima-da-meta-de-eliminacao-da-malaria-com-acoes-de-prevencao-diagnostico-e-controle"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-19",
+      "title": "Em Japeri, nova UBS em Vila Laranjal amplia o atendimento na Baixada",
+      "summary": "A unidade inaugurada pela prefeitura começou a atender em 17 de dezembro, com consultas médicas e de enfermagem, dentista, vacinação, pré-natal, acompanhamento de crianças e aferição de pressão.",
+      "source": "Site da Baixada",
+      "url": "https://sitedabaixada.com.br/saude/2026/12/19/ubs-vila-laranjal-e-inaugurada-e-amplia-atendimento-de-saude-em-japeri"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-19",
+      "title": "Em Duque de Caxias, programa de dentaduras gratuitas passa de 15 mil entregas",
+      "summary": "Criado em 2023, o programa municipal já fez mais de 75 mil atendimentos em Xerém e na Vila Operária; o acesso é por avaliação odontológica e encaminhamento pela regulação, e casos simples recebem a prótese em até 15 dias.",
+      "source": "Site da Baixada",
+      "url": "https://sitedabaixada.com.br/saude/2026/12/19/programa-de-proteses-dentarias-de-duque-de-caxias-supera-15-mil-entregas-gratuitas/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-19",
+      "title": "Projeto Casacájá grava a cena musical LGBTQIAPN+ independente de Brasília",
+      "summary": "A segunda temporada do Casacájá Abre Portas reúne sessões ao vivo em plano-sequência com artistas como Larissa Umaytá, Asú, Beatriz Águida e Margaridas, todas disponíveis no YouTube do projeto.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/casacaja-abre-portas-sessoes-ao-vivo-brasilia/"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-19",
+      "title": "Em Niterói, polícia investiga agressão a homem que defendeu casal de mulheres em bar",
+      "summary": "Segundo a reportagem, ele foi atacado por um grupo depois de intervir no assédio contra o casal, em Santa Rosa. O caso foi registrado e está com a 77ª DP (Icaraí); até a publicação, ninguém tinha sido preso.",
+      "source": "Diário do Rio",
+      "url": "https://diariodorio.com/seguranca/2026/12/19/em-niteroi-homem-apanha-ao-defender-casal-homoafetivo-de-assedio-sexual.html"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-19",
+      "title": "Pesquisa da UFF mostra o retrato do Brasil nas canções gravadas por Bezerra da Silva",
+      "summary": "Na tese de doutorado, o historiador Marcos Raddi analisa sambas de compositores populares gravados pelo cantor entre os anos 1980 e 2000, com críticas à desigualdade, à inflação, à violência policial e à corrupção.",
+      "source": "Site da Baixada",
+      "url": "https://sitedabaixada.com.br/cultura/2026/12/19/pesquisa-da-uff-mostra-como-bezerra-da-silva-retratou-desigualdade-e-violencia-no-brasil/"
+    },
     {
       "cat": "saude",
       "date": "2026-12-19",
@@ -8,6 +72,62 @@
       "summary": "Uma psicóloga da rede municipal de São Paulo explica que o termo não é diagnóstico, mas descreve o esgotamento de fim de ano, e aponta sinais como irritação, sono alterado, cansaço persistente, falta de concentração e isolamento. A orientação é procurar UBS e CAPS quando o mal-estar persistir.",
       "source": "O Tempo",
       "url": "https://www.otempo.com.br/saude-e-bem-estar/2026/12/19/dezembrite-5-sinais-de-que-o-estresse-de-fim-de-ano-pode-estar-afetando-sua-saude-mental"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-18",
+      "title": "Psicologia ganha especialidade em Cuidados Paliativos",
+      "summary": "A APAF aprovou por unanimidade a nova especialidade, que altera a Resolução CFP 23/2022. A assembleia também aprovou o orçamento do CFP para 2027, encerrou dez grupos de trabalho e criou um comitê nacional de comunicação com os CRPs.",
+      "source": "Conselho Federal de Psicologia",
+      "url": "https://site.cfp.org.br/apaf-aprova-especialidade-em-cuidados-paliativos-encerra-dez-gts-e-cria-comite-nacional-de-comunicacao/"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-18",
+      "title": "CFP reafirma posição contra a redução da maioridade penal",
+      "summary": "O Conselho aderiu a nota do Fórum das Entidades Nacionais da Psicologia que defende a maioridade aos 18 anos e o fortalecimento do sistema socioeducativo, alertando que a redução aprofundaria desigualdades raciais e sociais.",
+      "source": "Conselho Federal de Psicologia",
+      "url": "https://site.cfp.org.br/cfp-reafirma-defesa-da-maioridade-penal-aos-18-anos-e-do-fortalecimento-do-sistema-socioeducativo/"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-18",
+      "title": "AGU processa Meta e TikTok por anúncios de bets após a proibição",
+      "summary": "A ação pede ao menos R$ 3,1 milhões, danos morais coletivos e bloqueio automático de novos anúncios de apostas, depois que o monitoramento do governo achou milhares de propagandas ativas, inclusive voltadas a menores de 18 anos.",
+      "source": "Agência Gov",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/agu-processa-meta-e-tiktok-por-lucrarem-com-anuncios-de-bets"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-18",
+      "title": "IBGE: ao menos 8,8 milhões de brasileiras sofreram violência sexual antes dos 18 anos",
+      "summary": "A Pesquisa Nacional de Demografia e Saúde mostra que 19,2% das mulheres de 15 a 49 anos relatam violência sexual na vida e que poucas buscam ajuda profissional, muitas vezes por medo; a violência psicológica foi a mais citada no último ano.",
+      "source": "Agência Gov",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/ao-menos-8-8-milhoes-de-brasileiras-sofreram-violencia-sexual-entre-os-nove-e-os-18-anos"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-18",
+      "title": "Adaptações da Netflix multiplicam as vendas de livros brasileiros como “Pssica”",
+      "summary": "Segundo dados da plataforma, adaptações somam quase 20% das horas vistas; no Brasil, “Pssica”, de Edyr Augusto, vendeu oito vezes mais após a série, e “Todo dia a mesma noite”, de Daniela Arbex, triplicou as vendas.",
+      "source": "PublishNews",
+      "url": "https://www.publishnews.com.br/materias/2026/12/18/efeito-netflix-adaptacoes-de-livros/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-18",
+      "title": "Xande de Pilares lança “Xande Canta Caetano – Ao Vivo”, com Caetano em quatro faixas",
+      "summary": "O álbum gravado no Vivo Rio tem 23 faixas e direção musical de Pretinho da Serrinha; Caetano divide “Irene”, “Odara”, “Desde Que o Samba É Samba” e “Luz de Tieta”, e o show completo estreou em vídeo na sexta (18).",
+      "source": "O Liberal",
+      "url": "https://www.oliberal.com/cultura/musica/xande-de-pilares-lanca-audiovisual-com-participacao-de-caetano-veloso-1.1205305"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-18",
+      "title": "Gilberto Gil é tema do “Globo Repórter Personalidades”",
+      "summary": "O especial exibido na sexta (18) percorre da infância em Ituaçu ao Tropicalismo, à prisão e ao exílio, com depoimentos de Maria Bethânia, Daniela Mercury, Herbert Vianna e da família.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/gilberto-gil-globo-reporter-personalidades/"
     },
     {
       "cat": "saude",
@@ -80,6 +200,14 @@
       "summary": "O cantor de pagode já gravou um audiovisual com músicas do seu repertório que nunca chegaram às rádios e prevê lançar um álbum de canções inéditas no primeiro trimestre de 2027.",
       "source": "Billboard Brasil",
       "url": "https://billboard.com.br/exclusivo-belo-lado-b-album-ineditas-2027/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-17",
+      "title": "Djavan será a principal atração do Planeta Brasil 2027",
+      "summary": "É a primeira vez do cantor no festival, marcado para 15 e 16 de maio de 2027, com Gilberto Gil, Maria Rita, Seu Jorge, Martinho da Vila e Mart'nália; a venda do passaporte começou em 17 de dezembro.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/djavan-headliner-planeta-brasil-2027/"
     },
     {
       "cat": "psicologia",
@@ -224,6 +352,30 @@
       "summary": "Deliberação da Comissão Intergestores Bipartite publicada no Diário Oficial organiza o plano em seis eixos, do acolhimento humanizado ao combate à violência. Os municípios fluminenses terão de garantir o nome social, indicar uma referência técnica e oferecer prevenção combinada de IST e HIV a partir da atenção primária.",
       "source": "Atlas Público",
       "url": "https://atlaspublico.com.br/estados/rj/noticias/cib-rj-institui-plano-estadual-de-saude-para-a-populacao-112059"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-16",
+      "title": "Concurso da Saúde do DF tem 30 vagas imediatas para psicólogo",
+      "summary": "O edital da SES-DF, pelo Cebraspe, oferece 30 vagas e 230 de cadastro reserva para psicólogo, com salário de R$ 4.191,37 por 20 horas semanais. Inscrições de 17 de fevereiro a 9 de março de 2027, com taxa de R$ 108.",
+      "source": "Concursos no Brasil",
+      "url": "https://concursosnobrasil.com/concursos/df/2026/12/16/concurso-ses-df-secretaria-divulga-edital-com-2-379-vagas"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-16",
+      "title": "Exame de sangue do Sírio-Libanês antecipa em meses a piora de cânceres de pulmão e mama",
+      "summary": "A biópsia líquida detectou sinais de resistência ao tratamento até cerca de 5 meses antes dos exames de imagem no câncer de pulmão e até 9 meses no de mama, num estudo com 48 pacientes; ainda falta mostrar ganho de sobrevida.",
+      "source": "Agência FAPESP",
+      "url": "https://agencia.fapesp.br/biopsia-liquida-preve-avanco-do-cancer-meses-antes-dos-exames-de-imagem/59837"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-16",
+      "title": "Céu prepara “Opala”, disco de inéditas para o início de 2027",
+      "summary": "Produzido com Pupillo, é o primeiro álbum desde “Novela” (2024); a cantora encerrou 2026 celebrando os 20 anos da estreia com turnê e reedição em vinil.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/ceu-prepara-disco-de-ineditas-para-2027/"
     },
     {
       "cat": "pratica",
@@ -392,6 +544,14 @@
       "summary": "A Fundação Biblioteca Nacional, a Abin e o Laboratório Nacional de Computação Científica assinaram carta de intenções para criar um modelo de IA em português a partir dos milhões de documentos da instituição.",
       "source": "PublishNews",
       "url": "https://www.publishnews.com.br/materias/2026/12/16/ia-brasileira-fbn/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-15",
+      "title": "Uso de anabolizantes pode ter dobrado em uma década, aponta revisão da USP",
+      "summary": "Análise de 51 estudos latino-americanos, quase todos brasileiros, mostra o uso médio subindo de 9% para 19,3%; os autores propõem ver essas substâncias como “drogas laborais”, ligadas à pressão por imagem e produtividade.",
+      "source": "Agência FAPESP",
+      "url": "https://agencia.fapesp.br/uso-de-anabolizante-pode-ter-dobrado-na-ultima-decada-aponta-revisao-de-estudos/59818"
     },
     {
       "cat": "psicologia",
@@ -1104,14 +1264,6 @@
       "summary": "Uma oficina nacional reuniu lideranças quilombolas, pesquisadores e gestores do SUS para montar diretrizes de atenção psicossocial a essa população. Os participantes pediram escuta qualificada, combate ao racismo e atenção à prevenção do suicídio entre crianças e adolescentes. Em caso de sofrimento, o CVV atende pelo 188.",
       "source": "Atual MT (texto do Ministério da Saúde)",
       "url": "https://atualmt.com.br/2026/12/11/oficina-nacional-debate-diretrizes-de-saude-mental-para-comunidades-quilombolas"
-    },
-    {
-      "cat": "psicanalise",
-      "date": "2026-12-11",
-      "title": "SBPSP homenageia Virgínia Bicudo neste sábado",
-      "summary": "O encontro \"Virgínia Bicudo: Ancestralidade Presente\" acontece neste sábado (12), das 9h30 às 11h30, na sede da SBPSP, na Vila Olímpia (SP), e on-line, com Marcos Chor Maio (Fiocruz). A entrada é gratuita.",
-      "source": "SBPSP",
-      "url": "https://www.sbpsp.org.br/cursos-e-eventos/eventos/virginia-bicudo-ancestralidade-presente-524/"
     },
     {
       "cat": "psicologia",
@@ -2322,14 +2474,6 @@
       "url": "https://www.publishnews.com.br/materias/2026/12/04/grandes-premios-literarios-brasileiros/"
     },
     {
-      "cat": "livros",
-      "date": "2026-12-04",
-      "title": "Curitiba recebe a 9ª Flibi, festa literária gratuita da Biblioteca do Paraná",
-      "summary": "De 7 a 12 de dezembro, a Biblioteca Pública do Paraná homenageia o poeta Marcos Prado, com mesas sobre poesia, ficção brasileira, mercado editorial e psicanálise, além da programação infantil Flibinha.",
-      "source": "PublishNews",
-      "url": "https://www.publishnews.com.br/materias/2026/12/04/biblioteca-parana-flibi/"
-    },
-    {
       "cat": "musica",
       "date": "2026-12-04",
       "title": "Chico, Gil e Caetano voltam a gravar juntos",
@@ -3152,14 +3296,6 @@
       "summary": "O etnólogo e escritor baiano, estudioso das culturas afro-brasileiras e amigo de Jorge Amado, será o homenageado da festa do Pelourinho, de 11 a 15 de agosto de 2027, com programação gratuita.",
       "source": "Correio",
       "url": "https://www.correio24horas.com.br/salvador/amigo-de-jorge-amado-edison-carneiro-sera-o-homenageado-da-flipelo-2027-1126"
-    },
-    {
-      "cat": "pratica",
-      "date": "2026-11-19",
-      "title": "Comissões de ética dos CRPs alinham processos disciplinares",
-      "summary": "No Encontro Nacional das Comissões de Ética, em Brasília, o Sistema Conselhos discutiu todo o caminho do processo ético, do recebimento da denúncia ao recurso.",
-      "source": "Conselho Federal de Psicologia",
-      "url": "https://site.cfp.org.br/do-recebimento-da-denuncia-ao-recurso-encontro-nacional-reune-comissoes-de-etica-para-alinhamento-de-processos-disciplinares-na-psicologia/"
     }
   ]
 }
