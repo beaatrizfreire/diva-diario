@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
+    {
+      "cat": "saude",
+      "date": "2026-12-20",
+      "title": "Primeiro fim de ano sem álcool: como lidar com a pressão para beber",
+      "summary": "Psiquiatra explica que as festas afrouxam a percepção de limites e aumentam o risco de recaída, que costuma passar por fases emocional e mental antes da física; planejar alternativas, identificar gatilhos e combinar uma palavra-código com pessoas de confiança ajudam.",
+      "source": "TV Sim Brasil",
+      "url": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/20/como-lidar-pressao-beber-fim-de-ano-sem-alcool"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-21",
+      "title": "Governo negocia mais 100 mil doses de vacina contra mpox",
+      "summary": "Lula descartou risco de pandemia e disse que o Ministério da Saúde busca ampliar o estoque; o país tem 2.932 casos confirmados em 2026, quase o triplo de 2025, e cinco mortes — três delas no Estado do Rio.",
+      "source": "Olá Bahia",
+      "url": "https://www.olabahia.com.br/lula-descarta-risco-de-pandemia-de-mpox-e-anuncia-compra-de-mais-100-mil-vacinas/"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-21",
+      "title": "IF Sudeste MG abre concurso com vaga de psicólogo em Juiz de Fora",
+      "summary": "Salário básico de R$ 5.215,39 mais auxílio-alimentação de R$ 1.192; inscrições de 21/12/2026 a 4/2/2027 pelo Instituto Access, com taxa de R$ 180 e pedidos de isenção até 24/12.",
+      "source": "TV Sim Brasil",
+      "url": "https://tvsimbrasil.com.br/mg/juiz-de-fora/concursos/noticia/2026/12/21/if-sudeste-mg-abre-concurso-28-vagas-salario-5-2-mil"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-20",
+      "title": "TJ-RS livra bet de indenizar apostador com ludopatia que seguiu regras de jogo responsável",
+      "summary": "Por unanimidade, a 12ª Câmara Cível entendeu que o dever da plataforma é de meio: como ela comprovou alertas, ferramentas de autolimite e contato com o apostador, que perdeu cerca de R$ 206 mil, a indenização de primeira instância foi derrubada.",
+      "source": "ConJur",
+      "url": "https://conjur.com.br/2026-dez-20/cumprir-diretriz-de-jogo-responsavel-livra-site-de-indenizar-apostador"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-20",
+      "title": "Dar “golinhos” de bebida a crianças aumenta a chance de beber cedo depois",
+      "summary": "Estudo da Universidade de Buffalo com 342 adolescentes mostra que quem provou álcool antes dos 13 anos tende a beber mais tarde sem permissão dos pais; o autor defende que a abstinência total é a melhor orientação para as famílias.",
+      "source": "Metrópoles",
+      "url": "https://www.metropoles.com/saude/dar-gole-de-alcool-a-criancas-eleva-chance-de-consumo-precoce-futuramente"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-20",
+      "title": "Estado do Rio libera vacina da gripe para todos a partir de 6 meses",
+      "summary": "Com as internações por gripe quase dobrando em dezembro e predomínio do H1N1, a Secretaria de Estado de Saúde orientou os 92 municípios a vacinar qualquer pessoa a partir de 6 meses até 31 de janeiro; a cobertura está abaixo de 45%.",
+      "source": "TV Sim Brasil",
+      "url": "https://tvsimbrasil.com.br/rj/rio-de-janeiro/saude/noticia/2026/12/20/rio-amplia-vacinacao-gripe-alta-h1n1"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-20",
+      "title": "Estado do Rio recebe vacinas contra mpox; veja quem pode se vacinar",
+      "summary": "Até 15 mil doses podem ficar disponíveis, com prioridade para pessoas vivendo com HIV com CD4 abaixo de 200, depois usuários de PrEP e pessoas expostas a casos; a vacina é aplicada nos serviços de referência, não nas UBS, em duas doses com 28 dias de intervalo.",
+      "source": "Diário do Rio",
+      "url": "https://diariodorio.com/saude/2026/12/20/rio-recebe-vacinas-contra-a-mpox-e-pode-ter-ate-15-mil-doses-disponiveis-veja-quem-pode-se-vacinar.html"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-20",
+      "title": "Socorro Acioli e Clarice estão entre os livros mais vendidos do Brasil em 2026",
+      "summary": "Levantamento Nielsen-PublishNews até 12 de dezembro tem o álbum da Copa no topo e “Verity” em 2º; “A cabeça do santo”, de Socorro Acioli, é o 3º, e “A hora da estrela”, de Clarice Lispector, aparece em 6º, com Carla Madeira e Graciliano Ramos também na lista.",
+      "source": "BNews",
+      "url": "https://www.bnews.com.br/noticias/bnews-pop/album-da-copa-foi-o-livro-mais-vendido-do-brasil-em-2026-com-338-mil-copias.html"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-19",
+      "title": "Infância imprevisível se associa a mais rancor na vida adulta",
+      "summary": "Em dois estudos com quase 2,9 mil adultos nos EUA, rotinas e cuidadores instáveis na infância se ligaram a mais comportamento “vingativo” depois, um pouco mais entre homens; já a privação material não mostrou a mesma relação. Os efeitos são modestos.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/people-with-more-chaotic-childhoods-tend-to-exhibit-more-spitefulness-in-adulthood-especially-among-men/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-19",
+      "title": "Recusar culpa injusta pode fazer bem ao casamento, sugere estudo",
+      "summary": "Com 115 casais casados há décadas, pesquisadores da Florida State viram que negar responsabilidade por algo que não se fez se associou a relações com menos negatividade, sobretudo quando havia atenção plena na relação; o desenho não prova causa.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/defending-yourself-against-false-blame-is-linked-to-healthier-marriages/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-19",
+      "title": "Festival de Porto Alegre cancela peça em que ator cis interpreta mulher trans",
+      "summary": "O Porto Verão Alegre retirou da programação “Eu Sou Minha Própria Mulher”, com Edwin Luisi, após diálogo com a comunidade trans; o ator e colegas criticaram a decisão, reacendendo o debate sobre representatividade trans nos palcos.",
+      "source": "Diario de Pernambuco (Estadão Conteúdo)",
+      "url": "https://diariodepernambuco.com.br/viver/2026/12/11732058-ator-edwin-luisi-rebate-criticas-apos-cancelamento-de-peca-em-que-interpreta-mulher-trans.html"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-19",
+      "title": "TRT da Paraíba reconhece transfobia institucional contra trabalhadora trans",
+      "summary": "A empresa de limpeza exigiu documento em cartório para reconhecer o nome da funcionária, embora já soubesse de sua identidade; o tribunal fixou R$ 15 mil de indenização e garantiu 12 meses de estabilidade após o afastamento por doença ligada ao trabalho.",
+      "source": "Migalhas",
+      "url": "https://migalhas.com.br/quentes/470294/trt-13-reconhece-transfobia-institucional-no-ambiente-de-trabalho"
+    },
     {
       "cat": "psicologia",
       "date": "2026-12-19",
@@ -72,6 +168,22 @@
       "summary": "Uma psicóloga da rede municipal de São Paulo explica que o termo não é diagnóstico, mas descreve o esgotamento de fim de ano, e aponta sinais como irritação, sono alterado, cansaço persistente, falta de concentração e isolamento. A orientação é procurar UBS e CAPS quando o mal-estar persistir.",
       "source": "O Tempo",
       "url": "https://www.otempo.com.br/saude-e-bem-estar/2026/12/19/dezembrite-5-sinais-de-que-o-estresse-de-fim-de-ano-pode-estar-afetando-sua-saude-mental"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-18",
+      "title": "Defensoria de Mato Grosso vai à Justiça por CAPS em seis cidades",
+      "summary": "Ações civis públicas pedem CAPS I em Chapada dos Guimarães e Vila Bela e CAPS AD — que também atenderiam dependência em apostas — em Cáceres, Lucas do Rio Verde, Primavera do Leste e Sorriso, além de R$ 100 mil por município em danos morais coletivos.",
+      "source": "Muvuca Popular",
+      "url": "https://www.muvucapopular.com.br/2026/12/18/defensoria-publica-cobra-implantacao-de-caps-em-seis-municipios-de-mt/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-18",
+      "title": "Bloco Babadan homenageia Milton Nascimento no Carnaval de BH",
+      "summary": "O projeto “Batuca Bituca” terá dois desfiles em Belo Horizonte: no pré-Carnaval, em 24 de janeiro, e na Quarta-feira de Cinzas, 10 de fevereiro de 2027.",
+      "source": "BHAZ",
+      "url": "https://bhaz.com.br/noticias/bh/bloco-babadan-milton-nascimento-carnaval-bh-2027"
     },
     {
       "cat": "pratica",
@@ -200,6 +312,14 @@
       "summary": "O cantor de pagode já gravou um audiovisual com músicas do seu repertório que nunca chegaram às rádios e prevê lançar um álbum de canções inéditas no primeiro trimestre de 2027.",
       "source": "Billboard Brasil",
       "url": "https://billboard.com.br/exclusivo-belo-lado-b-album-ineditas-2027/"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-17",
+      "title": "Polícia do DF prende integrantes de grupo que extorquia homens gays por aplicativos",
+      "summary": "Na segunda fase da Operação Tocaia, a Polícia Civil prendeu dois suspeitos do chamado “Bonde dos Galãs”, que atraía vítimas por apps de encontro; 15 novas vítimas foram identificadas e o grupo responde por organização criminosa, roubo e extorsão.",
+      "source": "Gay1",
+      "url": "https://gay1.com.br/2026/12/policia-prende-novos-integrantes-do-bonde-dos-galas-que-usava-aplicativos-para-extorquir-e-roubar-gays.html"
     },
     {
       "cat": "musica",
@@ -352,6 +472,14 @@
       "summary": "Deliberação da Comissão Intergestores Bipartite publicada no Diário Oficial organiza o plano em seis eixos, do acolhimento humanizado ao combate à violência. Os municípios fluminenses terão de garantir o nome social, indicar uma referência técnica e oferecer prevenção combinada de IST e HIV a partir da atenção primária.",
       "source": "Atlas Público",
       "url": "https://atlaspublico.com.br/estados/rj/noticias/cib-rj-institui-plano-estadual-de-saude-para-a-populacao-112059"
+    },
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-16",
+      "title": "Freud, Roudinesco e Adam Phillips estão entre os lançamentos de psicanálise de 2027",
+      "summary": "A lista de novidades das editoras para 2027 traz textos de Freud pela Ubu e pela Autêntica, “O divã das mulheres”, de Élisabeth Roudinesco (Zahar), “A vida que você quer”, de Adam Phillips, e “Da clínica para as ruas”, de Lara Sheehi (WMF Martins Fontes).",
+      "source": "Quatro Cinco Um",
+      "url": "https://quatrocincoum.com.br/noticias/listao/o-que-vem-de-bom-os-lancamentos-de-2027/"
     },
     {
       "cat": "pratica",
@@ -544,6 +672,14 @@
       "summary": "A Fundação Biblioteca Nacional, a Abin e o Laboratório Nacional de Computação Científica assinaram carta de intenções para criar um modelo de IA em português a partir dos milhões de documentos da instituição.",
       "source": "PublishNews",
       "url": "https://www.publishnews.com.br/materias/2026/12/16/ia-brasileira-fbn/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-15",
+      "title": "Oficina de Música de Curitiba homenageia Tom Jobim com Daniel Jobim e Mariana Aydar",
+      "summary": "A 44ª edição vai de 13 a 24 de janeiro de 2027, com Daniel Jobim (13 e 14/1), Mariana Aydar (23/1), Blitz e Os Garotin, além de concertos clássicos e apresentações gratuitas; ingressos de R$ 20 a R$ 60.",
+      "source": "Jornal Paraná",
+      "url": "https://www.parana.jor.br/2026/12/15/oficina-de-musica-de-curitiba-retorna-em-janeiro-com-blitz-daniel-jobim-os-garotin-e-espetaculos-classicos/"
     },
     {
       "cat": "psicologia",
@@ -752,6 +888,14 @@
       "summary": "Pesquisa que acompanhou 284 estudantes de 11 a 15 anos por um ano e meio encontrou que o estresse percebido no dia a dia explica parte da relação entre trauma infantil e problemas de sono, em meninos e meninas.",
       "source": "PsyPost",
       "url": "https://www.psypost.org/childhood-trauma-is-linked-to-adolescent-sleep-problems-through-everyday-stress-study-suggests/"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-14",
+      "title": "CRP-RJ lança nota orientativa para atuação em contextos de violência de Estado",
+      "summary": "Construído ao longo de 2026 com profissionais de territórios afetados, o documento orienta psicólogas que atuam em meio a violência armada e operações policiais no Estado do Rio, abordando cuidado, articulação entre instituições e garantia de direitos.",
+      "source": "CRP-RJ",
+      "url": "https://www.crprj.org.br/noticia/view/5483/crp-rj-lanca-nota-orientativa-sobre-a-atuacao-da-psicologia-em-contextos-de-violencia-de-estado"
     },
     {
       "cat": "saudegeral",
@@ -1320,14 +1464,6 @@
       "summary": "Num estudo com 253 casais no Canadá, quem tinha crenças positivas sobre o parceiro pouco ligadas entre si relatou relações de pior qualidade. Os autores tratam os resultados como preliminares.",
       "source": "PsyPost",
       "url": "https://www.psypost.org/people-tend-to-have-better-relationships-when-their-good-thoughts-about-their-partner-fit-together-a-certain-way-study-finds/"
-    },
-    {
-      "cat": "pratica",
-      "date": "2026-12-11",
-      "title": "CFP e CRPs fazem neste fim de semana a última assembleia do ano",
-      "summary": "A APAF de 12 e 13 de dezembro, com transmissão no YouTube do CFP, discute o plano nacional de fiscalização, a revisão da Resolução CFP 002/2006, ações afirmativas e uma política contra o assédio.",
-      "source": "Conselho Federal de Psicologia",
-      "url": "https://site.cfp.org.br/presidentas-es-e-tesoureiras-os-do-sistema-conselhos-se-reunem-nesta-sexta-feira-11-12/"
     },
     {
       "cat": "pratica",
@@ -2160,14 +2296,6 @@
       "summary": "Revisão de 22 estudos observacionais na revista Nutrition and Diabetes encontrou resultados mais favoráveis para peixe e aves e evidências divergentes para carne vermelha. Os autores lembram que os dados não provam causa e pedem estudos experimentais.",
       "source": "PsyPost",
       "url": "https://www.psypost.org/your-grocery-list-isnt-just-about-calories-scientists-found-1-protein-across-22-studies-more-often-came-with-less-anxiety-and-depression/"
-    },
-    {
-      "cat": "pratica",
-      "date": "2026-12-06",
-      "title": "Mato Grosso tem três seleções com vagas para psicólogo",
-      "summary": "Rio Branco (MT) tem concurso com salários de até R$ 6,2 mil e inscrições até 7/1/2027; Confresa abre seleção na Saúde, sem prova, com salários de até R$ 7,1 mil e inscrições de 8 a 17/12. O TJMT credencia psicólogos para a Comarca de Jauru até 17/12.",
-      "source": "AtualMT",
-      "url": "https://atualmt.com.br/2026/12/06/mato-grosso-tem-concursos-e-seletivos-com-mais-de-770-vagas-e-salarios-de-ate-r-138-mil"
     },
     {
       "cat": "saudegeral",
@@ -3288,14 +3416,6 @@
       "summary": "A 31ª Parada, em Copacabana, apresentou um estandarte que une a luta dos povos originários à diversidade sexual e de gênero. O ato também cobrou que direitos garantidos pelo STF virem lei.",
       "source": "Tribuna do Planalto",
       "url": "https://tribunadoplanalto.com.br/?p=118921"
-    },
-    {
-      "cat": "livros",
-      "date": "2026-11-20",
-      "title": "Flipelô homenageia Edison Carneiro em sua 11ª edição",
-      "summary": "O etnólogo e escritor baiano, estudioso das culturas afro-brasileiras e amigo de Jorge Amado, será o homenageado da festa do Pelourinho, de 11 a 15 de agosto de 2027, com programação gratuita.",
-      "source": "Correio",
-      "url": "https://www.correio24horas.com.br/salvador/amigo-de-jorge-amado-edison-carneiro-sera-o-homenageado-da-flipelo-2027-1126"
     }
   ]
 }
