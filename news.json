@@ -2,14 +2,6 @@
   "updated": "2026-12-21",
   "items": [
     {
-      "cat": "saude",
-      "date": "2026-12-20",
-      "title": "Primeiro fim de ano sem álcool: como lidar com a pressão para beber",
-      "summary": "Psiquiatra explica que as festas afrouxam a percepção de limites e aumentam o risco de recaída, que costuma passar por fases emocional e mental antes da física; planejar alternativas, identificar gatilhos e combinar uma palavra-código com pessoas de confiança ajudam.",
-      "source": "TV Sim Brasil",
-      "url": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/20/como-lidar-pressao-beber-fim-de-ano-sem-alcool"
-    },
-    {
       "cat": "saudegeral",
       "date": "2026-12-21",
       "title": "Governo negocia mais 100 mil doses de vacina contra mpox",
@@ -24,6 +16,14 @@
       "summary": "Salário básico de R$ 5.215,39 mais auxílio-alimentação de R$ 1.192; inscrições de 21/12/2026 a 4/2/2027 pelo Instituto Access, com taxa de R$ 180 e pedidos de isenção até 24/12.",
       "source": "TV Sim Brasil",
       "url": "https://tvsimbrasil.com.br/mg/juiz-de-fora/concursos/noticia/2026/12/21/if-sudeste-mg-abre-concurso-28-vagas-salario-5-2-mil"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-20",
+      "title": "Primeiro fim de ano sem álcool: como lidar com a pressão para beber",
+      "summary": "Psiquiatra explica que as festas afrouxam a percepção de limites e aumentam o risco de recaída, que costuma passar por fases emocional e mental antes da física; planejar alternativas, identificar gatilhos e combinar uma palavra-código com pessoas de confiança ajudam.",
+      "source": "TV Sim Brasil",
+      "url": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/20/como-lidar-pressao-beber-fim-de-ano-sem-alcool"
     },
     {
       "cat": "saude",
