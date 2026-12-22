@@ -1,6 +1,110 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
+    {
+      "cat": "pratica",
+      "date": "2026-12-21",
+      "title": "Câmara conclui aprovação do projeto que revoga a Lei de Alienação Parental",
+      "summary": "Com contribuição técnica do CFP, a CCJ aprovou a redação final do PL 2.812/2022, que revoga por completo a Lei 12.318/2010. O texto segue para o Senado, e a lei continua valendo até que a revogação seja aprovada pelos senadores e sancionada.",
+      "source": "Conselho Federal de Psicologia",
+      "url": "https://site.cfp.org.br/com-contribuicao-tecnica-do-cfp-camara-conclui-aprovacao-do-projeto-que-revoga-a-lei-de-alienacao-parental"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-22",
+      "title": "Anvisa autoriza estudo de terapia gênica para Duchenne com até 10 meninos",
+      "summary": "A agência aprovou um ensaio clínico de fase 3 do Elevidys para distrofia muscular de Duchenne, em centros de Campinas, Porto Alegre e São Paulo. O remédio segue sem registro no Brasil, que havia sido cancelado em agosto.",
+      "source": "PiraNot",
+      "url": "https://www.piranot.com.br/2026/12/22/noticias/saude-qualidade-vida/anvisa-autoriza-estudo-elevidys-duchenne/"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-21",
+      "title": "Valença (RJ) inaugura CAPS infantojuvenil pelo SUS",
+      "summary": "O município do Sul Fluminense abriu um Centro de Atenção Psicossocial voltado a crianças e adolescentes, junto com um laboratório clínico feito em parceria com a FAA/UNIFAA. A parceria prevê mais três unidades de saúde até o fim do primeiro trimestre de 2027.",
+      "source": "O Fluminense",
+      "url": "https://ofluminense.com.br/valenca-inaugura-capsi-saude-mental-criancas-adolescentes-sus/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-21",
+      "title": "Rolagem rápida do TikTok dificulta avaliar influenciadores de saúde mental",
+      "summary": "Em entrevistas com 86 jovens de 16 a 25 anos no Reino Unido, pesquisadores da Universidade de Birmingham viram que eles distinguem profissionais de influenciadores, mas têm pouca ferramenta para checar as informações. O ritmo do feed e a fama de rede de entretenimento atrapalham o senso crítico (Digital Health).",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/why-tiktoks-fast-scrolling-algorithm-makes-it-harder-for-young-people-to-evaluate-mental-health-influencers/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-21",
+      "title": "Depressão afeta menos o controle de informações emocionais do que se pensava",
+      "summary": "Estudo com 260 adultos de Toronto e Nova York, com e sem histórico de depressão, não encontrou prejuízo no controle de estímulos emocionais em tarefas de atenção e memória, nem após indução de tristeza. Os autores sugerem que esses déficits podem aparecer só em alguns subgrupos (Journal of Affective Disorders).",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/people-with-depression-show-fewer-thinking-deficits-in-emotional-tasks-than-theo/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-21",
+      "title": "Anvisa amplia uso de remédios para lúpus, hemofilia e câncer de cabeça e pescoço",
+      "summary": "Belimumabe passa a ser indicado para nefrite lúpica em crianças a partir de 5 anos, e concizumabe para hemofilia A ou B resistente ao tratamento a partir de 6 anos. A agência também liberou o amivantamabe subcutâneo para adultos com câncer de cabeça e pescoço recorrente ou metastático após quimio e imunoterapia.",
+      "source": "TV Sim Brasil",
+      "url": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/21/anvisa-amplia-uso-remedios-lupus-hemofilia"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-21",
+      "title": "Estado do Rio: hospitais e UPAs estaduais funcionam 24h no Natal e no Ano-Novo",
+      "summary": "As unidades estaduais seguem abertas nos feriados e nos pontos facultativos de fim de ano. Hemocentros, centros Rio Imagem e farmácias Rio Farmes terão horários alterados, com alguns fechados em datas específicas.",
+      "source": "Manchete Rio",
+      "url": "https://mancheterio.com.br/hospitais-e-upas-estaduais-funcionam-normalmente-durante-o-natal-e-o-ano-novo-no-rj/"
+    },
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-21",
+      "title": "Até quando acreditar em Papai Noel? Febrapsi responde com olhar psicanalítico",
+      "summary": "Em vídeo, a psicanalista Fernanda Passalacqua (SBPRP), coordenadora da Comissão de Infância e Adolescência da Febrapsi, defende o valor da fantasia e da imaginação e o respeito ao tempo de cada criança para descobrir a verdade.",
+      "source": "Febrapsi",
+      "url": "https://febrapsi.org/publicacoes/noticias/papai-noel-e-o-tempo-para-acreditar-um-olhar-psicanalitico-sobre-a-infancia/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-21",
+      "title": "Rio Branco cria por lei conselho municipal dos direitos LGBTQIA+",
+      "summary": "O prefeito Alysson Bestene sancionou a lei que cria o conselho, voltado a fortalecer políticas públicas e enfrentar discriminação e violência. Segundo o movimento local, é a primeira capital do Norte a ter o órgão garantido em lei, e não por decreto.",
+      "source": "ac24horas",
+      "url": "https://ac24horas.com/2026/12/21/prefeito-sanciona-lei-que-cria-conselho-municipal-dos-direitos-da-populacao-lgbtqia-em-rio-branco/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-21",
+      "title": "ONG critica fala de Lula que associa mpox a “público específico”",
+      "summary": "A Impulse Brasil, voltada à saúde de homens gays, disse que a declaração reforça estigma e atrapalha a prevenção. A matéria lembra os critérios de vacinação do SUS e a orientação da OMS de priorizar grupos de maior risco.",
+      "source": "Brasil em Folhas",
+      "url": "https://brasilemfolhas.com.br/2026/12/ong-critica-fala-de-lula-sobre-publico-atingido-pela-mpox/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-21",
+      "title": "Gilberto Gil fala do peso de deixar as grandes turnês",
+      "summary": "Em entrevista ao “Mais Você”, Gil, aos 84 anos, contou que encerrar as turnês foi uma decisão existencial e difícil de comunicar aos fãs, e refletiu sobre fracassos e acertos de uma vida guiada pela música.",
+      "source": "Vagalume",
+      "url": "https://www.vagalume.com.br/news/2026/12/21/gilberto-gil-admite-peso-de-contar-aos-fas-que-deixaria-as-turnes-e-fala-em-rosario-de-fracassos.html"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-21",
+      "title": "Djavan abre a Maratona Cultural de Florianópolis 2027 com show gratuito",
+      "summary": "O cantor é a primeira atração confirmada da 13ª edição do festival e se apresenta no domingo, 21 de março de 2027, em Florianópolis; o local ainda não foi divulgado.",
+      "source": "Upiara",
+      "url": "https://upiara.com.br/colunistas/djavan-e-a-primeira-atracao-confirmada-da-maratona-cultural-2027/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-21",
+      "title": "Posse de Lula: Ney Matogrosso, Seu Jorge e Alceu Valença entram no festival",
+      "summary": "O Festival do Brasil chega a 77 atrações, com oito grandes shows na Esplanada dos Ministérios, em Brasília, em 5 de janeiro de 2027. Os shows são bancados por patrocínio via chamada da Embratur, sem cachê para os artistas.",
+      "source": "Jornal do Brasil",
+      "url": "https://www.jb.com.br/caderno-b/2026/12/1061923-festival-do-brasil-tera-77-atracoes-na-posse-de-lula-em-brasilia.html"
+    },
     {
       "cat": "saudegeral",
       "date": "2026-12-21",
@@ -16,6 +120,30 @@
       "summary": "Salário básico de R$ 5.215,39 mais auxílio-alimentação de R$ 1.192; inscrições de 21/12/2026 a 4/2/2027 pelo Instituto Access, com taxa de R$ 180 e pedidos de isenção até 24/12.",
       "source": "TV Sim Brasil",
       "url": "https://tvsimbrasil.com.br/mg/juiz-de-fora/concursos/noticia/2026/12/21/if-sudeste-mg-abre-concurso-28-vagas-salario-5-2-mil"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-20",
+      "title": "Caetano Veloso vai receber o título de doutor honoris causa da UFRJ",
+      "summary": "O Conselho Universitário aprovou por unanimidade a maior honraria acadêmica da universidade para o cantor, a ser entregue em 2027, ano em que ele completa 85 anos.",
+      "source": "Mundo da Música",
+      "url": "https://mundodamusicamm.com.br/ufrj-doutor-honoris-causa-caetano-veloso-2027"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-20",
+      "title": "Vencedores do Jabuti indicam livros para dar de presente no Natal",
+      "summary": "Ruy Castro sugere as biografias de Lacerda e Brizola; Abáz indica o romance de estreia de Gabriela Zambiazi; Humberto Werneck recomenda “Massaranduba”, do próprio Abáz; e Eliana Alves Cruz escolhe Isabel Allende, entre outras dicas.",
+      "source": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-20",
+      "title": "Críticos do Estadão escolhem os dez melhores livros de 2026",
+      "summary": "Cada crítico ou professor convidado indicou um título lançado no Brasil no ano. Entre os brasileiros estão “Os Imortais”, de Paulliny Tort, “Antes Que Apague”, de Natália Timerman, e “Espelhos Infiéis”, de Marco Lucchesi.",
+      "source": "Estadão (via Terra)",
+      "url": "https://www.terra.com.br/diversao/os-10-melhores-livros-de-2026-segundo-criticos-convidados-pelo-estadao,7418ad8a82860a18ff90ea68f1a46f8e3obqc924.html"
     },
     {
       "cat": "saude",
@@ -64,6 +192,22 @@
       "summary": "Levantamento Nielsen-PublishNews até 12 de dezembro tem o álbum da Copa no topo e “Verity” em 2º; “A cabeça do santo”, de Socorro Acioli, é o 3º, e “A hora da estrela”, de Clarice Lispector, aparece em 6º, com Carla Madeira e Graciliano Ramos também na lista.",
       "source": "BNews",
       "url": "https://www.bnews.com.br/noticias/bnews-pop/album-da-copa-foi-o-livro-mais-vendido-do-brasil-em-2026-com-338-mil-copias.html"
+    },
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-19",
+      "title": "Brasileiro Ruggero Levy disputa a presidência da IPA; Febrapsi promove encontro",
+      "summary": "Ruggero Levy e Monica Vorchheimer, candidatos a presidente e vice da Associação Psicanalítica Internacional, apresentam suas propostas aos membros da Febrapsi em encontro on-line no sábado, 20 de fevereiro de 2027, das 10h às 12h.",
+      "source": "Febrapsi",
+      "url": "https://febrapsi.org/publicacoes/noticias/febrapsi-promove-encontro-para-apresentacao-das-propostas-de-ruggero-levy-e-monica-vorchheimer-a-proxima-gestao-da-ipa/"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-19",
+      "title": "Vereadora de Pinheiro Machado (RS) denuncia ofensas racistas e homofóbicas de colega",
+      "summary": "Samanta Rochel (MDB) relatou em sessão da Câmara ter sido alvo de ofensas discriminatórias de Jaime Lucas (MDB) e pediu a abertura de processo por quebra de decoro. O vereador nega as acusações.",
+      "source": "Jornal Tradição Regional",
+      "url": "https://www.jornaltradicao.com.br/pinheiro-machado/politica/pinheiro-machado-vereadora-denuncia-supostas-ofensas-racistas-e-homofobicas-atribuidas-a-colega-parlamentar/"
     },
     {
       "cat": "psicologia",
@@ -168,6 +312,14 @@
       "summary": "Uma psicóloga da rede municipal de São Paulo explica que o termo não é diagnóstico, mas descreve o esgotamento de fim de ano, e aponta sinais como irritação, sono alterado, cansaço persistente, falta de concentração e isolamento. A orientação é procurar UBS e CAPS quando o mal-estar persistir.",
       "source": "O Tempo",
       "url": "https://www.otempo.com.br/saude-e-bem-estar/2026/12/19/dezembrite-5-sinais-de-que-o-estresse-de-fim-de-ano-pode-estar-afetando-sua-saude-mental"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-18",
+      "title": "Família cobra respostas sobre morte de mulher trans em presídio de Minas",
+      "summary": "Ela tinha 49 anos e morreu dois dias depois de entrar na unidade de João Monlevade. A Polícia Civil abriu inquérito e aguarda laudos, e a Sejusp instaurou procedimento interno.",
+      "source": "Metrópoles",
+      "url": "https://metropoles.com/minas-gerais/familia-cobra-explicacoes-sobre-morte-de-mulher-trans-em-presidio-de-mg"
     },
     {
       "cat": "saude",
@@ -312,6 +464,30 @@
       "summary": "O cantor de pagode já gravou um audiovisual com músicas do seu repertório que nunca chegaram às rádios e prevê lançar um álbum de canções inéditas no primeiro trimestre de 2027.",
       "source": "Billboard Brasil",
       "url": "https://billboard.com.br/exclusivo-belo-lado-b-album-ineditas-2027/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-17",
+      "title": "Estudantes têm mais ansiedade diante de robôs do que trabalhadores, indica pesquisa da USP",
+      "summary": "Pesquisadores da USP e da Petrobras adaptam ao português cinco escalas psicológicas sobre a relação com robôs. Dados preliminares de 264 pessoas sugerem que quem convive com robôs no trabalho os vê mais como apoio.",
+      "source": "Estado de Minas",
+      "url": "https://www.em.com.br/mundo-corporativo/2026/12/7556032-estudo-da-usp-mede-como-trabalhadores-e-alunos-veem-robos.html"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-17",
+      "title": "NR-1: Mendonça prorroga de novo a suspensão das multas sobre riscos psicossociais",
+      "summary": "A suspensão, que venceria em 23 de dezembro, foi estendida por mais 90 dias, até março de 2027, e o governo terá de informar o andamento da conciliação. A exigência de avaliar riscos psicossociais continua valendo.",
+      "source": "JOTA",
+      "url": "https://www.jota.info/trabalho/mendonca-prorroga-suspensao-de-multas-por-descumprimento-de-norma-sobre-saude-mental"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-17",
+      "title": "União Europeia multa TikTok em € 1,91 bilhão por design que vicia",
+      "summary": "É a maior multa já aplicada pela Lei de Serviços Digitais. A Comissão Europeia aponta rolagem infinita, vídeos automáticos e o feed “Para Você” como indutores de uso compulsivo, sobretudo entre menores; a empresa vai recorrer.",
+      "source": "Bloomberg Línea",
+      "url": "https://www.bloomberglinea.com.br/tech/tiktok-e-multado-em-191-bilhao-na-uniao-europeia-por-recursos-que-viciam-usuarios/"
     },
     {
       "cat": "violencia",
@@ -472,6 +648,14 @@
       "summary": "Deliberação da Comissão Intergestores Bipartite publicada no Diário Oficial organiza o plano em seis eixos, do acolhimento humanizado ao combate à violência. Os municípios fluminenses terão de garantir o nome social, indicar uma referência técnica e oferecer prevenção combinada de IST e HIV a partir da atenção primária.",
       "source": "Atlas Público",
       "url": "https://atlaspublico.com.br/estados/rj/noticias/cib-rj-institui-plano-estadual-de-saude-para-a-populacao-112059"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-16",
+      "title": "TST manda reintegrar nutricionista demitido ao voltar de licença psiquiátrica",
+      "summary": "Por unanimidade, o tribunal manteve a reintegração de um nutricionista trans com transtorno bipolar, dispensado no dia em que voltou ao trabalho. A empresa sabia do diagnóstico e não justificou por que só ele foi demitido.",
+      "source": "TAGD Law",
+      "url": "https://tagdlaw.com.br/tst-mantem-reintegracao-de-nutricionista-demitido-ao-voltar-de-licenca-psiquiatrica/"
     },
     {
       "cat": "psicanalise",
@@ -984,14 +1168,6 @@
       "summary": "A prefeitura forma cadastro reserva para psicólogo, com salário de R$ 8.756,39. Inscrições de 16/12/2026 a 20/01/2027 no site do Instituto Selecon; pedidos de isenção em 16 e 17/12.",
       "source": "Ache Concursos",
       "url": "https://www.acheconcursos.com.br/concursos-mato-grosso/prefeitura-de-lucas-do-rio-verde-mt-concurso-edital-95346"
-    },
-    {
-      "cat": "pratica",
-      "date": "2026-12-14",
-      "title": "Camapuã (MS) seleciona psicólogo educacional por R$ 8,1 mil",
-      "summary": "Seleção gratuita da prefeitura inclui a função de psicólogo educacional, com salário de R$ 8.103,96. Inscrições pela internet de 15/12 (7h) a 21/12/2026 (23h59).",
-      "source": "Concursos no Brasil",
-      "url": "https://concursosnobrasil.com/concursos/ms/2026/12/14/processo-seletivo-prefeitura-de-camapua-ms-tem-edital-divulgado"
     },
     {
       "cat": "lgbt",
@@ -2176,14 +2352,6 @@
       "summary": "A Sociedade Brasileira de Psicanálise de São Paulo recebeu integrantes do Conselho Diretor da Associação Psicanalítica Internacional, entre eles o presidente da entidade, com participação da presidente da Febrapsi, Gleda Brandão Araújo.",
       "source": "Febrapsi",
       "url": "https://febrapsi.org/publicacoes/noticias/conselho-diretor-da-ipa-se-reune-em-sao-paulo/"
-    },
-    {
-      "cat": "lgbt",
-      "date": "2026-12-07",
-      "title": "Festival Libert+ leva Bia Ferreira e Ellen Oléria a Guarulhos",
-      "summary": "A primeira edição do festival gratuito de arte e cultura LGBTQIAPN+ acontece no domingo, 13 de dezembro, das 15h às 23h, no Rancho Guarulhos (SP), com shows de Bia Ferreira, Ellen Oléria, Ludom e outros artistas, além de ballroom e feira de empreendedores. Os ingressos são limitados e devem ser retirados antes.",
-      "source": "Casa 1",
-      "url": "https://www.casaum.org/festival-libert-reune-bia-ferreira-ludom-ellen-oleria-bione-edgar-e-illa-benicio-forro-de-dama-em-guarulhos/"
     },
     {
       "cat": "livros",
