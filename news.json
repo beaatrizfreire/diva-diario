@@ -1,6 +1,134 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
+    {
+      "cat": "saude",
+      "date": "2026-12-22",
+      "title": "Escuta Susp amplia apoio psicológico on-line a guardas municipais",
+      "summary": "O programa do Ministério da Justiça, que oferece psicoterapia, atendimento em crise e acompanhamento psiquiátrico remotos e sigilosos a profissionais da segurança pública, passa a atender guardas de 16 novos municípios, chegando a 74 cidades. Desde 2024 foram mais de 62 mil teleconsultas.",
+      "source": "AtualMT (com informações do MJSP)",
+      "url": "https://atualmt.com.br/2026/12/22/escuta-susp-amplia-atendimento-em-saude-mental-para-guardas-de-16-cidades"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-22",
+      "title": "Saúde terá orçamento recorde de R$ 299,6 bilhões em 2027",
+      "summary": "O orçamento aprovado pelo Congresso dá ao Ministério da Saúde cerca de R$ 29 bilhões a mais que em 2026, com R$ 6,9 bilhões acima do piso constitucional. O Farmácia Popular fica com R$ 8 bilhões; o texto segue para sanção.",
+      "source": "Brasil 247",
+      "url": "https://www.brasil247.com/saude/saude-tera-r-2996-bilhoes-em-2027-e-montante-e-o-maior-da-historia-do-setor-diz-ministerio/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-22",
+      "title": "Brasil chega a 3.379 casos de mpox em 2026 e reforça a vacinação",
+      "summary": "O Ministério da Saúde registra 5 mortes no ano (3 no Rio e 2 em São Paulo); o estado do Rio tem o segundo maior número de casos e lidera proporcionalmente com o Ceará. A vacina, em duas doses, é indicada a grupos de maior risco, como pessoas vivendo com HIV.",
+      "source": "CartaCapital (Agência Brasil)",
+      "url": "https://www.cartacapital.com.br/saude/com-3-379-casos-de-mpox-em-2026-brasil-reforca-vacinacao/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-22",
+      "title": "Em Nova Iguaçu, Atenção Primária passa de 1,6 milhão de atendimentos",
+      "summary": "Segundo a Secretaria Municipal de Saúde, a cobertura da Atenção Primária subiu de 25,7% em 2021 para 57,7% em 2026, e consultas médicas e de enfermagem dobraram. Sete Clínicas da Família funcionam até as 22h.",
+      "source": "Notícias de Nova Iguaçu",
+      "url": "https://www.noticiasdenovaiguacu.com/2026/12/nova-iguacu-supera-16-milhao-de.html"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-22",
+      "title": "No Rio, como funciona a rede municipal de saúde no Natal e no Ano-Novo",
+      "summary": "Hospitais, maternidades, UPAs, CERs e CAPS III da prefeitura atendem 24 horas; clínicas da família, centros municipais e policlínicas fecham em 24, 25 e 31 de dezembro e 1º de janeiro.",
+      "source": "Tribuna do Sertão (Agência O Globo)",
+      "url": "https://www.tribunadosertao.com.br/rj-em-foco/2026/12/22/1051033-natal-e-ano-novo-veja-como-funcionarao-as-unidades-de-saude-do-rio"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-22",
+      "title": "Rio Grande do Norte prepara protocolo para unidade prisional de pessoas trans e LGBT",
+      "summary": "O texto da Seap dispensa laudo ou hormonização para a transferência e fixa prazos, mas, segundo artigo de Sara York, deixa a palavra final à Polícia Penal, e não ao juiz, como prevê resolução do CNJ. O estado tem 328 pessoas LGBTQIAPN+ presas.",
+      "source": "Brasil 247 (coluna)",
+      "url": "https://www.brasil247.com/blog/rn-prepara-regras-para-transferir-travestis-mulheres-trans-gays-e-bissexuais-a-presidio-especializado/"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-22",
+      "title": "TJMG condena homem por injúria homofóbica contra sobrinho trans",
+      "summary": "A 8ª Câmara Criminal aplicou a equiparação da LGBTfobia ao racismo e condenou um morador de Ituiutaba a cerca de três anos de reclusão, em regime fechado por reincidência, também por ameaças à família, com indenização às vítimas.",
+      "source": "Estado de Minas",
+      "url": "https://www.em.com.br/gerais/2026/12/7558281-tjmg-condena-homem-por-injuria-homofobica-contra-sobrinho-trans-em-minas.html"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-22",
+      "title": "Polícia do Paraná indicia mulher por injúria homotransfóbica contra o irmão",
+      "summary": "Em Rio Azul, a Polícia Civil concluiu inquérito sobre mensagens ofensivas enviadas por rede social e enquadrou o caso na Lei 7.716/1989; o inquérito foi enviado à Justiça de Rebouças.",
+      "source": "Portal Notícia da Região",
+      "url": "https://www.portalnoticiadaregiao.com.br/rio-azul-pcpr-conclui-investigacao-e-indicia-mulher-por-injuria-homotransfobica-nas-redes-sociais/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-22",
+      "title": "“A hora da estrela”, de Clarice Lispector, lidera a lista de mais vendidos",
+      "summary": "Na semana de 7 a 13 de dezembro, o livro saltou do 14º para o 1º lugar geral da lista Nielsen-PublishNews, a primeira liderança de Clarice em 2026; “A cabeça do santo”, de Socorro Acioli, ficou em 3º na ficção.",
+      "source": "PublishNews",
+      "url": "https://publishnews.com.br/materias/2026/12/22/clarice-lispector-lidera-a-lista-nielsen-publishnews-pela-primeira-vez-em-2026"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-21",
+      "title": "Estado do Rio pactua R$ 10 milhões em cirurgias de cardiologia e ortopedia",
+      "summary": "A Comissão Intergestores Bipartite aprovou procedimentos no Hospital São Francisco na Providência de Deus, no Rio, pelo programa federal Agora Tem Especialistas; o atendimento depende de um plano de trabalho da SES-RJ.",
+      "source": "Atlas Público",
+      "url": "https://atlaspublico.com.br/estados/rj/noticias/cib-rj-pactua-rs-10-milhoes-em-procedimentos-de-cardiologia-113590"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-21",
+      "title": "Campo Grande (MS) fixa jornada de 30 horas para psicólogos da prefeitura",
+      "summary": "A prefeita sancionou lei municipal que limita a jornada dos psicólogos do serviço público a 30 horas semanais, antiga reivindicação da categoria; a norma ainda precisa sair no Diário Oficial do município.",
+      "source": "Midiamax",
+      "url": "https://midiamax.com.br/politica/2026/prefeitura-campo-grande-oficializa-jornada-30-horas-semanais-psicologos/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-21",
+      "title": "Conversas com desconhecidos rendem mais prazer do que esperamos",
+      "summary": "Experimentos revisados pelo PsyPost mostram que as pessoas preveem que um papo com estranhos vai cansar, mas o interesse se mantém; quem foi obrigado a conversar por mais 25 minutos gostou mais do que quem encerrou cedo.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/psychologists-found-strangers-required-to-keep-talking-for-another-25-minutes-enjoyed-the-chat-significantly-more-than-people-allowed-to-wrap-up-early-based-on-their-own-preferred-length/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-21",
+      "title": "Em Santos, Coletivo Marsha faz Natal comunitário LGBTQIA+",
+      "summary": "A terceira edição tem ceia para cerca de 100 pessoas, programação cultural e entrega de presentes na quarta, 23 de dezembro, às 19h, no CAIS Escola Cultural (Rua Braz Cubas, 240); o evento aceita doações.",
+      "source": "BS9",
+      "url": "https://www.bs9.com.br/variedades/2026/12/21/coletivo-marsha-realiza-natal-comunitario-lgbtqia.html"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-21",
+      "title": "Retrospectiva 2026 relembra os marcos LGBT+ do ano",
+      "summary": "O A Capa repassa a 30ª Parada de São Paulo, os 15 anos da decisão do STF sobre a união homoafetiva e projetos em tramitação na Câmara, além de retrocessos no exterior.",
+      "source": "A Capa",
+      "url": "https://acapa.com.br/retrospectiva-2026-lgbt/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-21",
+      "title": "Seu Jorge lança no Natal sua versão de “As Curvas da Estrada de Santos”",
+      "summary": "A gravação inédita do clássico de Roberto e Erasmo Carlos, feita em 2013, chega às plataformas à meia-noite de 24 para 25 de dezembro, com apoio do Rei.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/seu-jorge-lanca-as-curvas-da-estrada-de-santos/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-21",
+      "title": "Especial de Roberto Carlos vai ao ar nesta quarta (23) na Globo",
+      "summary": "“Roberto Carlos – Saber Viver”, gravado na Farmasi Arena, no Rio, tem Iza, Daniel e Alexandre Pires como convidados e vai ao ar às 22h40 de 23 de dezembro.",
+      "source": "Viva",
+      "url": "https://viva.com.br/cultura-e-lazer/quando-passa-o-especial-do-roberto-carlos-na-televisao-veja-dia-e-horario.html"
+    },
     {
       "cat": "pratica",
       "date": "2026-12-21",
@@ -112,6 +240,14 @@
       "summary": "Salário básico de R$ 5.215,39 mais auxílio-alimentação de R$ 1.192; inscrições de 21/12/2026 a 4/2/2027 pelo Instituto Access, com taxa de R$ 180 e pedidos de isenção até 24/12.",
       "source": "TV Sim Brasil",
       "url": "https://tvsimbrasil.com.br/mg/juiz-de-fora/concursos/noticia/2026/12/21/if-sudeste-mg-abre-concurso-28-vagas-salario-5-2-mil"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-20",
+      "title": "CFP e CFESS acatam pedido do MPF por parâmetros de psicólogos nas escolas",
+      "summary": "Os conselhos federais aceitaram recomendação do MPF e do MP de Rondônia para definir proporções mínimas de psicólogos e assistentes sociais por estudante da rede pública, como prevê a Lei 13.935/2019. O inquérito foi prorrogado por um ano.",
+      "source": "Folha de Vilhena",
+      "url": "https://folhadevilhena.com.br/20/12/2026/ro-conselhos-federais-de-psicologia-e-servico-social-acatam-recomendacao-do-mpf-por-apoio-a-alunos-da-rede-publica/"
     },
     {
       "cat": "musica",
@@ -1228,14 +1364,6 @@
     {
       "cat": "musica",
       "date": "2026-12-14",
-      "title": "Djavan encerra temporada paulistana no Pacaembu com emoção",
-      "summary": "No domingo (13/12), na Mercado Livre Arena Pacaembu, Djavan fez o último de quatro shows da turnê \"Djavanear 50 Anos\" em São Paulo. Teve bloco acústico, homenagem a Gal Costa e painéis com obras de Portinari e Vik Muniz.",
-      "source": "Billboard Brasil",
-      "url": "https://billboard.com.br/djavan-ultima-noite-sao-paulo/"
-    },
-    {
-      "cat": "musica",
-      "date": "2026-12-14",
       "title": "Carlinhos Brown recebe Os Garotin, Tiago Iorc e Xand Avião em Salvador",
       "summary": "O \"Sarau du Brown\" celebrou a música e a cultura afro-brasileira no domingo (13/12), no Candyall Guetho Square, em Salvador. A próxima edição está marcada para 10/01/2027.",
       "source": "Billboard Brasil",
@@ -1988,14 +2116,6 @@
     {
       "cat": "livros",
       "date": "2026-12-09",
-      "title": "Prêmio Sesc de Literatura lança os livros vencedores de 2026 no Rio",
-      "summary": "Os vencedores são o romance de Mariana do Nascimento Ramos, os contos de Anacã Agra e a poesia de Guilherme de Miranda Ramos, publicados pela Editora Senac Rio após uma edição com quase 3 mil inscritos. O lançamento é nesta quinta (11/12), no Sesc Copacabana, com Itamar Vieira Junior como mestre de cerimônias.",
-      "source": "PublishNews",
-      "url": "https://www.publishnews.com.br/materias/2026/12/09/premio-sesc-de-literatura-2026/"
-    },
-    {
-      "cat": "livros",
-      "date": "2026-12-09",
       "title": "Antologia reúne 50 poetas em homenagem a Belchior",
       "summary": "A coletânea “Alucinação Belchior – 50 poetas, 50 poemas, 50 anos”, da Editora Quelônio, celebra o meio século do disco clássico. Os lançamentos são em São Paulo, em 18/12, na Livraria Espelho, e no Rio, em 21/12, às 17h, na Livraria Folha Seca (Centro).",
       "source": "PublishNews",
@@ -2344,14 +2464,6 @@
       "summary": "A Sociedade Brasileira de Psicanálise de São Paulo recebeu integrantes do Conselho Diretor da Associação Psicanalítica Internacional, entre eles o presidente da entidade, com participação da presidente da Febrapsi, Gleda Brandão Araújo.",
       "source": "Febrapsi",
       "url": "https://febrapsi.org/publicacoes/noticias/conselho-diretor-da-ipa-se-reune-em-sao-paulo/"
-    },
-    {
-      "cat": "livros",
-      "date": "2026-12-07",
-      "title": "Feira do Livro Periférico reúne 29 editoras no Sesc Consolação",
-      "summary": "A quarta edição da feira acontece de 10 a 13 de dezembro, em São Paulo, com entrada gratuita, homenagem ao escritor Oswaldo de Camargo, saraus, slam e mesas sobre memória, bibliodiversidade e poesia e loucura.",
-      "source": "PublishNews",
-      "url": "https://www.publishnews.com.br/materias/2026/12/07/feira-livro-periferico/"
     },
     {
       "cat": "musica",
@@ -3130,14 +3242,6 @@
       "url": "https://ohoje.com/2026/12/02/stf-derruba-lei-do-maranhao-que-permitia-a-pais-vetar-aulas-sobre-genero-e-orientacao-sexual/"
     },
     {
-      "cat": "lgbt",
-      "date": "2026-12-02",
-      "title": "Rede Trans Brasil lança o II Censo Trans",
-      "summary": "O levantamento vai mapear o perfil socioeconômico da população trans nos 26 estados e no DF; de 7 a 10/12, em São Paulo, há formação de lideranças para produção de dados.",
-      "source": "Tribuna do Planalto",
-      "url": "https://tribunadoplanalto.com.br/ii-censo-trans-brasil-rede-trans-2026/"
-    },
-    {
       "cat": "livros",
       "date": "2026-12-02",
       "title": "Prêmio LeYa sem vencedor reacende debate sobre prêmios literários",
@@ -3568,14 +3672,6 @@
       "summary": "Jornada de 30 horas, ‘pejotização’, ‘uberização’ e a distância entre CAPS e Atenção Primária estiveram em pauta; o encontro também celebrou os 20 anos do CREPOP e saiu com um plano nacional de formação da categoria.",
       "source": "CFP, via Boletim de Psicologia para Mentes Curiosas",
       "url": "https://psicolnews.substack.com/p/boletim-de-psicologia-para-mentes-b87"
-    },
-    {
-      "cat": "lgbt",
-      "date": "2026-11-22",
-      "title": "Parada LGBTI+ do Rio lança a primeira bandeira LGBT+ indígena do país",
-      "summary": "A 31ª Parada, em Copacabana, apresentou um estandarte que une a luta dos povos originários à diversidade sexual e de gênero. O ato também cobrou que direitos garantidos pelo STF virem lei.",
-      "source": "Tribuna do Planalto",
-      "url": "https://tribunadoplanalto.com.br/?p=118921"
     }
   ]
 }
