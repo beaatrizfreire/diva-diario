@@ -1,6 +1,150 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-24",
+      "title": "Natal em família: psicanalista reflete sobre expectativas, faltas e afetos na ceia",
+      "summary": "Em coluna, a psicóloga e psicanalista Mariana Weigert Azevedo discute por que uma festa de abundância costuma expor faltas de afeto e de reconhecimento que nenhum presente resolve. Ela defende que dá para manter vínculos e rituais sem exigir relações perfeitas, e que as famílias podem se reinventar com o tempo.",
+      "source": "Folha Vitória",
+      "url": "https://www.folhavitoria.com.br/cotidiano/sindrome-pre-natalina/"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-23",
+      "title": "Ceia com a família ou com os amigos? Psicólogo fala de culpa e tradição no Natal",
+      "summary": "No programa Interessa, o psicólogo Jaílton Souza explica por que tantas famílias resistem a mudar a ceia e como o “friendsgiving” pode equilibrar tradição e autocuidado. Ele também aborda o luto pela ausência de quem costumava reunir todos nas festas.",
+      "source": "O Tempo",
+      "url": "https://www.otempo.com.br/canal-o-tempo/programas/programa-interessa/2026/12/23/natal-em-familia-ou-friendsgiving-psicologo-analisa-culpa-e-peso-de-manter-a-tradicao-na-ceia"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-23",
+      "title": "Uma em cada cinco pessoas tem alucinações todo mês, sem doença mental",
+      "summary": "Pesquisa com 1.951 adultos na França, publicada na Consciousness and Cognition, mostra que cerca de 22% relatam ao menos um tipo de alucinação por mês, e que imagens mentais involuntárias são ainda mais comuns. As alucinações visuais foram as mais angustiantes para os participantes.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/hallucinations-arent-only-for-people-with-mental-illness-about-1-in-5-adults-report-them-monthly-scientists-find/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-23",
+      "title": "Sentir-se compreendido pesa mais no compromisso amoroso do que a satisfação",
+      "summary": "Estudo com 305 universitários chineses em namoro, na Psychological Reports, mostra que o compromisso é maior quando a satisfação e a sensação de ser compreendido pelo parceiro andam juntas. Quando divergem, sentir-se compreendido conta mais, sobretudo em relações recentes.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/feeling-understood-drives-romantic-commitment-more-than-general-happiness/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-23",
+      "title": "Curso de pensamento crítico reduziu quatro vieses por mais de um ano",
+      "summary": "Em experimento com 397 universitários, publicado no Journal of Experimental Psychology: Applied, quem fez uma disciplina semestral de regras simples de raciocínio caiu menos em armadilhas como o custo afundado e a confusão entre correlação e causa. A maior parte do ganho continuava 16 meses depois.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/philosophy-might-be-more-practical-than-you-think-one-critical-thinking-class-curbed-four-biases-for-over-a-year/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-23",
+      "title": "Imunoterapia pembrolizumabe pode chegar ao SUS para cinco tipos de câncer",
+      "summary": "O ministro Alexandre Padilha anunciou que o remédio, hoje incorporado só para melanoma, pode ser ampliado no primeiro semestre de 2027 para câncer de mama, colo do útero, pulmão e esôfago, beneficiando cerca de 10 mil pacientes. A decisão depende da Conitec, que deve se reunir em janeiro.",
+      "source": "Agência Brasil (via Diário de Suzano)",
+      "url": "https://www.diariodesuzano.com.br/nacional/2026/12/23/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus.html"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-23",
+      "title": "No Rio, cidade atinge pela primeira vez o nível 5 de calor",
+      "summary": "O alerta máximo da escala da prefeitura foi acionado na quarta (23), com temperaturas acima de 44°C e calor intenso previsto até sábado (26). A orientação é beber bastante água, ficar em locais frescos e procurar uma unidade de saúde em caso de tontura, fraqueza, sede intensa ou dor de cabeça forte.",
+      "source": "Brasil de Fato",
+      "url": "https://brasildefato.com.br/2026/12/23/pela-primeira-vez-rio-entra-no-nivel-de-calor-5-com-temperaturas-acima-de-44c"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-23",
+      "title": "Em Nova Iguaçu, SAMU recebe quase 35 mil chamados em 2026",
+      "summary": "Entre 1º de janeiro e 17 de dezembro, foram 34.758 chamados, cerca de 9% a mais que em todo o ano anterior. Emergências clínicas lideram, seguidas de traumas e de casos de saúde mental; o serviço opera 13 ambulâncias em oito bases.",
+      "source": "O Fluminense",
+      "url": "https://ofluminense.com.br/nova-iguacu-samu-34758-chamados-emergencia-2026/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-23",
+      "title": "Belém inaugura Casa da Cidadania LGBTQIA+ e do Trabalho Digno",
+      "summary": "A Casa Gretta, ligada ao programa Acolher+ e gerida pelo Grupo de Resistência Travestis e Transexuais, oferece atendimento gratuito e encaminhamento a serviços de proteção e direitos. Também terá cursos e oficinas de qualificação profissional pelo programa Empodera+.",
+      "source": "Plantão News",
+      "url": "https://plantaonews.com.br/casa-da-cidadania-lgbtqia-e-do-trabalho-digno-e-inaugurada-em-belem-ampliando-rede-de-acolhimento-e-oportunidades-a-pessoas-lgbtqia/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-23",
+      "title": "Fiocruz e Ministério dos Direitos Humanos fazem oficina de saúde mental e bucal LGBTQIA+",
+      "summary": "Em Belém, a oficina tratou das barreiras de acesso à saúde e orientou como usar os serviços do SUS, com práticas de autocuidado. A formação está em desenvolvimento para novas edições.",
+      "source": "Minuto MT",
+      "url": "https://minutomt.com.br/geral/em-parceria-com-o-mdhc-fiocruz-realiza-oficina-sobre-saude-mental-e-bucal-para-pessoas-lgbtqia/"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-23",
+      "title": "Cantor Leonardo será denunciado ao MP-SP por fala sobre casais LGBTQIAPN+",
+      "summary": "Em show em Porto Alegre, o cantor fez comentários depreciativos sobre demonstrações de afeto entre pessoas do mesmo sexo, o que repercutiu nas redes. O suplente de deputado estadual Agripino Magalhães Júnior anunciou que levará o caso ao Ministério Público de São Paulo como possível LGBTfobia.",
+      "source": "Correio Braziliense",
+      "url": "https://tvprime.correiobraziliense.com.br/noticia/419712/celebridades/apos-declaracao-sobre-casais-lgbtqiapn-leonardo-pode-responder-a-denuncia-na-justica-23122026"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-23",
+      "title": "Em Petrolina (PE), homem é levado à delegacia por ofensas homofóbicas a atendente",
+      "summary": "Segundo o boletim de ocorrência, ele se recusou a ser atendido por um funcionário de uma loja do River Shopping e usou termos depreciativos, com uma colega da vítima como testemunha. O homem foi preso em flagrante e levado à delegacia.",
+      "source": "Blog do Edenevaldo Alves",
+      "url": "https://edenevaldoalves.com.br/homem-e-preso-em-flagrante-apos-supostas-ofensas-homofobicas-contra-funcionario-de-empresa-no-shopping-de-petrolina-pe/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-23",
+      "title": "Cyro de Mattos fala de Natal e desigualdade em “Natal das crianças negras”",
+      "summary": "Em entrevista ao L'Osservatore Romano, o escritor baiano comenta o livro que acompanha os irmãos Bel e Nel, filhos de uma lavadeira e de um carpinteiro doente. A obra, de 2002, já saiu em seis idiomas e denuncia a desigualdade que atinge as crianças mais pobres.",
+      "source": "Vatican News",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/natal-criancas-negras-poesia-esperanca-entrevista-cyro-de-mattos.html"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-22",
+      "title": "Em Duque de Caxias, relatório aponta alta de 45% na mortalidade infantil",
+      "summary": "O Conselho Municipal de Saúde mostra que a taxa subiu de 13,9 para 20,2 mortes por mil nascidos vivos entre o primeiro e o segundo quadrimestres de 2026, acima da meta, e que a cobertura de saúde bucal na atenção básica caiu para 23%. O conselho cobra um plano de ação da secretaria.",
+      "source": "Diário do Rio",
+      "url": "https://diariodorio.com/politica/2026/12/22/alerta-na-saude-de-caxias-relatorio-aponta-alta-de-45-na-mortalidade-infantil-e-retrocesso-na-saude-bucal.html"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-22",
+      "title": "Fiocruz testa novo antígeno para diagnosticar leishmaniose",
+      "summary": "Em parceria com a FDA, a Fiocruz Bahia testou o antígeno em moradores de Corte de Pedra (BA): ele identificou quem já teve contato com o parasita, inclusive pessoas curadas, e não reagiu em quem nunca foi exposto. A ferramenta pode melhorar a vigilância da doença.",
+      "source": "TV Sim Brasil",
+      "url": "https://tvsimbrasil.com.br/ba/bahia/saude/noticia/2026/12/22/novo-antigeno-fiocruz-melhora-diagnostico-leishmaniose"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-22",
+      "title": "Sérgio Dias, dos Mutantes, anuncia que vai deixar os palcos",
+      "summary": "O guitarrista e fundador da banda se aposenta após o diagnóstico de uma condição neurológica rara. Uma organização de apoio a músicos abriu um fundo para ajudar nas despesas médicas.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/sergio-dias-mutantes-aposentadoria-diagnostico/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-22",
+      "title": "Zélia Duncan e Maria Beraldo celebram o centenário de Tom Jobim em BH",
+      "summary": "O show revisita o concerto de Jobim de 1981 no Palácio das Artes e será em 23 de janeiro de 2027, às 21h, no Grande Teatro, dois dias antes do centenário. Ingressos de R$ 100 a R$ 300 pelo Sympla.",
+      "source": "BHAZ",
+      "url": "https://bhaz.com.br/evento/zelia-duncan-e-maria-beraldo-celebram-100-anos-de-tom-jobim-em-bh"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-22",
+      "title": "Bia Villa-Chan lança “E Aí, Mané” de olho no Carnaval de 2027",
+      "summary": "A guitarrista pernambucana lançou a parceria com Sionara Marin pensada para a folia. Ela também fez um balanço de 2026, com destaque para sua participação no Galo da Madrugada.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/bia-villa-chan-e-ai-mane-carnaval-2027/"
+    },
     {
       "cat": "saude",
       "date": "2026-12-22",
@@ -72,6 +216,14 @@
       "summary": "Na semana de 7 a 13 de dezembro, o livro saltou do 14º para o 1º lugar geral da lista Nielsen-PublishNews, a primeira liderança de Clarice em 2026; “A cabeça do santo”, de Socorro Acioli, ficou em 3º na ficção.",
       "source": "PublishNews",
       "url": "https://publishnews.com.br/materias/2026/12/22/clarice-lispector-lidera-a-lista-nielsen-publishnews-pela-primeira-vez-em-2026"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-21",
+      "title": "Conselhos de Psicologia discutem em Brasília o lugar da Psicologia no SUS",
+      "summary": "Representantes das comissões de saúde dos 24 CRPs se reuniram para tratar da aplicação da Resolução CFP nº 17/2022, do dimensionamento de equipes e da segurança do cuidado, com participação do Ministério da Saúde. O objetivo é qualificar a gestão e preservar a autonomia profissional.",
+      "source": "CRP14/MS",
+      "url": "https://crpms.org.br/crp14-ms-discute-qualificacao-do-cuidado-psicologico-no-sus-em-reuniao-das-comissoes-de-saude"
     },
     {
       "cat": "saudegeral",
@@ -440,6 +592,22 @@
       "summary": "Uma psicóloga da rede municipal de São Paulo explica que o termo não é diagnóstico, mas descreve o esgotamento de fim de ano, e aponta sinais como irritação, sono alterado, cansaço persistente, falta de concentração e isolamento. A orientação é procurar UBS e CAPS quando o mal-estar persistir.",
       "source": "O Tempo",
       "url": "https://www.otempo.com.br/saude-e-bem-estar/2026/12/19/dezembrite-5-sinais-de-que-o-estresse-de-fim-de-ano-pode-estar-afetando-sua-saude-mental"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-18",
+      "title": "CFP participa do 4º Plano Nacional de Políticas para as Mulheres",
+      "summary": "Lançado pelo Ministério das Mulheres, o plano reúne 244 ações para 2027 a 2030, em cinco eixos, construídas com 38 órgãos federais e a sociedade civil. A conselheira Marcela Acioli representou a Psicologia na elaboração.",
+      "source": "Conselho Federal de Psicologia",
+      "url": "https://site.cfp.org.br/cfp-participa-da-construcao-do-4o-plano-nacional-de-politicas-para-as-mulheres/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-18",
+      "title": "Erika Hilton deixa o PSOL e se filia ao PT",
+      "summary": "A deputada federal, uma das primeiras mulheres trans eleitas para a Câmara, migrou após reunião com Lula, junto com o grupo ligado a Guilherme Boulos. O ato de filiação foi no Sindicato dos Metalúrgicos do ABC.",
+      "source": "Sul21",
+      "url": "https://sul21.com.br/noticias/politica/2026/12/o-futuro-e-nosso-erika-hilton-deixa-o-psol-e-se-filia-ao-pt/"
     },
     {
       "cat": "violencia",
@@ -1178,14 +1346,6 @@
       "url": "https://rollingstone.com.br/musica/maria-luiza-jobim-celebra-2026-e-revela-planos-para-o-centenario-do-pai-muito-emocionante-e-especial/"
     },
     {
-      "cat": "musica",
-      "date": "2026-12-15",
-      "title": "Valéria Barcellos volta a Porto Alegre com o show “Ela” nesta quarta (16)",
-      "summary": "A cantora apresenta músicas do álbum “Saraval”, sucessos da carreira e a inédita “Transparente”, composta para ela por Claudio Lins. O show é às 21h, no Opinião (Rua José do Patrocínio, 834), com ingressos de R$ 95 a R$ 190.",
-      "source": "Jornal do Comércio",
-      "url": "https://www.jornaldocomercio.com/cultura/2026/12/1274119-valeria-barcellos-volta-a-porto-alegre-com-o-show-ela-no-opiniao.html"
-    },
-    {
       "cat": "psicologia",
       "date": "2026-12-15",
       "title": "Sentir-se sempre sem tempo pode fazer a pessoa se sentir “menos humana”",
@@ -1200,6 +1360,14 @@
       "summary": "Pesquisa que acompanhou 284 estudantes de 11 a 15 anos por um ano e meio encontrou que o estresse percebido no dia a dia explica parte da relação entre trauma infantil e problemas de sono, em meninos e meninas.",
       "source": "PsyPost",
       "url": "https://www.psypost.org/childhood-trauma-is-linked-to-adolescent-sleep-problems-through-everyday-stress-study-suggests/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-14",
+      "title": "No Rio, Zeca Pagodinho, Alcione e Jorge Aragão fazem show grátis em Copacabana no dia 26",
+      "summary": "O “Encontro de Natal” abre o Rio Réveillon 2027 no sábado (26), no Palco Rio da Praia de Copacabana, com o “Maior Encontro do Samba” a partir das 19h30. Pretinho da Serrinha faz a abertura, e a entrada é gratuita.",
+      "source": "Sopa Cultural",
+      "url": "https://sopacultural.com/pretinho-da-serrinha-faz-show-de-abertura-na-primeira-edicao-do-encontro-de-natal-em-copacabana/"
     },
     {
       "cat": "pratica",
@@ -1344,14 +1512,6 @@
       "summary": "\"O massacre da família Hope\", suspense da Intrínseca, lidera a lista Nielsen-PublishNews pela segunda semana. Entre os brasileiros, \"A cabeça do santo\", de Socorro Acioli, é o 2º em ficção, e a psicanalista Ana Suy aparece com \"A gente mira no amor e acerta na solidão\".",
       "source": "PublishNews",
       "url": "https://www.publishnews.com.br/materias/2026/12/14/riley-sager-mantem-a-lideranca-da-lista-nielsen-publishnews-pela-segunda-semana-seguida/"
-    },
-    {
-      "cat": "livros",
-      "date": "2026-12-14",
-      "title": "Livro reúne histórias inéditas de Manoel de Barros nos 110 anos do poeta",
-      "summary": "O jornalista Bosco Martins lança a 2ª edição ampliada de \"Diálogos do Ócio – Inventário de Amizade\" (Editora UFMS), fruto de quase 30 anos de convivência com o poeta. O lançamento é nesta quarta (16/12), em Campo Grande (MS).",
-      "source": "JD1 Notícias",
-      "url": "https://www.jd1noticias.com/cidade/2026/12/14/jornalista-lanca-livro-com-historias-ineditas-de-manoel-de-barros-pelos-110-anos-do-poeta.html"
     },
     {
       "cat": "livros",
@@ -1762,14 +1922,6 @@
       "url": "https://www.psypost.org/people-tend-to-have-better-relationships-when-their-good-thoughts-about-their-partner-fit-together-a-certain-way-study-finds/"
     },
     {
-      "cat": "pratica",
-      "date": "2026-12-11",
-      "title": "Paraí (RS) seleciona dois psicólogos educacionais",
-      "summary": "A seleção (PSS 10/2026) paga R$ 7.354,84 por 30h semanais e é feita por análise de títulos. Inscrições presenciais na Prefeitura de 14 a 23/12, com taxa de R$ 30.",
-      "source": "Ache Concursos",
-      "url": "https://www.acheconcursos.com.br/concursos-rio-grande-do-sul/prefeitura-de-parai-rs-abre-edital-com-55-vagas-95313"
-    },
-    {
       "cat": "lgbt",
       "date": "2026-12-11",
       "title": "Bruna Benevides volta à ativa na Marinha após 14 anos",
@@ -1928,14 +2080,6 @@
       "summary": "Estudo da Câmara Brasileira do Livro mostra leve alta no emprego formal do setor e folha anual de cerca de R$ 4 bilhões em 2025. Gráficas e atacado puxaram as vagas, enquanto livrarias e editoras encolheram.",
       "source": "PublishNews",
       "url": "https://www.publishnews.com.br/materias/2026/12/10/setor-do-livro-soma-738-mil-empregos-formais-e-folha-de-r-4-bilhoes/"
-    },
-    {
-      "cat": "livros",
-      "date": "2026-12-10",
-      "title": "Calila das Mercês lança “Nódoa”, romance sobre mulheres e migração, em Salvador",
-      "summary": "O primeiro romance da escritora baiana, pela Companhia das Letras, acompanha gerações de mulheres entre o interior da Bahia e São Paulo. O lançamento é neste sábado (12), às 17h, na Livraria Terra Libris, no Cine Glauber Rocha.",
-      "source": "BNews",
-      "url": "https://bnews.com.br/noticias/cultura/mulheres-migracao-e-segredos-romance-de-escritora-baiana-e-lancado-em-salvador-neste-sabado-12.html"
     },
     {
       "cat": "psicologia",
@@ -2178,14 +2322,6 @@
       "url": "https://gay.blog.br/noticias/seminario-sobre-velhices-lgbt-chega-a-8a-edicao-com-proposta-de-historiografia-viva/"
     },
     {
-      "cat": "musica",
-      "date": "2026-12-09",
-      "title": "Djavan faz dois shows no Pacaembu neste fim de semana",
-      "summary": "A turnê \"Djavanear 50 anos\" chega à Arena Pacaembu, em São Paulo, no sábado (12) e no domingo (13), às 20h. A próxima apresentação será no Réveillon de Copacabana.",
-      "source": "Tenho Mais Discos Que Amigos!",
-      "url": "https://www.tenhomaisdiscosqueamigos.com/2026/12/09/djavan-sao-paulo-pacaembu-ultimos-ingressos/"
-    },
-    {
       "cat": "psicanalise",
       "date": "2026-12-08",
       "title": "Romance de Tadeu Sarmento leva Winnicott à ficção",
@@ -2312,14 +2448,6 @@
       "summary": "Por maioria, a 3ª Turma do STJ, com relatoria de Nancy Andrighi, permitiu que siga o mandado de injunção da Defensoria Pública de Goiás que cobra da corregedoria do TJ-GO uma norma para registrar o gênero não binário. O mérito, ou seja, se a regra deve ser editada, ainda será julgado.",
       "source": "ConJur",
       "url": "https://conjur.com.br/2026-dez-08/stj-autoriza-acao-que-pede-registro-de-genero-nao-binario-em-cartorios-de-go/"
-    },
-    {
-      "cat": "livros",
-      "date": "2026-12-08",
-      "title": "No Rio, psicanalista Carla Meneghini lança romance nascido de cartas de família",
-      "summary": "Em “Os haveres dos vivos” (Urutau), uma redatora de obituários que não elaborou o luto pelo pai encontra cartas de amor de 1967 entre a mãe e um poeta exilado pela ditadura. O lançamento é nesta quinta (10), às 19h, na Janela Livraria, no Shopping da Gávea, com bate-papo e autógrafos.",
-      "source": "Expresso Carioca",
-      "url": "https://www.expressocarioca.com.br/psicanalista-lanca-romance-escrito-a-partir-de-cartas-de-amor-que-escondiam-um-segredo-de-familia/"
     },
     {
       "cat": "livros",
@@ -2984,14 +3112,6 @@
       "summary": "O tribunal reformou decisão de Guaxupé e concedeu medidas protetivas a uma mulher trans ameaçada; para o relator, as ofensas ligadas à identidade de gênero mostram motivação de gênero.",
       "source": "Poços Já",
       "url": "https://pocosja.com.br/noticia/cidade/2026/12/03/tjmg-medidas-protetivas-mulher-trans-guaxupe/"
-    },
-    {
-      "cat": "livros",
-      "date": "2026-12-03",
-      "title": "48 moradoras de periferias do Rio lançam livros na ABL",
-      "summary": "O projeto Vozes nas Quebradas, do Instituto Odeon, deu formação literária gratuita a mulheres de várias regiões do Rio em 2026; cada uma publicou seu livro, com autógrafos na sexta (4) na Academia Brasileira de Letras.",
-      "source": "Revista Intertelas",
-      "url": "https://revistaintertelas.com/2026/12/03/rapper-advogada-professora-48-mulheres-lancam-seus-livros-na-academia-brasileira-de-letras/"
     },
     {
       "cat": "livros",
@@ -3664,14 +3784,6 @@
       "summary": "O show de encerramento da era “Caju” será em 18 de dezembro, na Arena Fonte Nova, em Salvador.",
       "source": "Alô Alô Bahia",
       "url": "https://aloalobahia.com/noticias/2026/11/25/liniker-se-despede-do-album-caju-com-show-na-fonte-nova-em-salvador-em-dezembro/"
-    },
-    {
-      "cat": "pratica",
-      "date": "2026-11-23",
-      "title": "CFP discute o lugar da Psicologia no SUS",
-      "summary": "Jornada de 30 horas, ‘pejotização’, ‘uberização’ e a distância entre CAPS e Atenção Primária estiveram em pauta; o encontro também celebrou os 20 anos do CREPOP e saiu com um plano nacional de formação da categoria.",
-      "source": "CFP, via Boletim de Psicologia para Mentes Curiosas",
-      "url": "https://psicolnews.substack.com/p/boletim-de-psicologia-para-mentes-b87"
     }
   ]
 }
