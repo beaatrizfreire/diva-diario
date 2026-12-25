@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
+    {
+      "cat": "saude",
+      "date": "2026-12-24",
+      "title": "Natal sozinho ou longe da família: onde buscar apoio",
+      "summary": "Reportagem reúne orientações de especialista da USP para quem passa as festas com solidão ou saudade e lembra os caminhos no SUS: UBS como porta de entrada, CAPS sem necessidade de encaminhamento (alguns 24h) e UPA ou Samu (192) nas crises. O CVV atende 24 horas pelo 188, inclusive no Natal.",
+      "source": "O Imparcial",
+      "url": "https://oimparcial.com.br/saude/2026/12/natal-dos-solitarios/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-24",
+      "title": "Anvisa aprova primeiro comprimido diário que age na via da IL-23 contra a psoríase",
+      "summary": "O icotrokinra (Icotyde), da Johnson & Johnson, foi liberado para psoríase em placas moderada a grave em adultos e adolescentes a partir de 12 anos e 40 kg; até agora, os remédios que atuam nessa via eram injetáveis. A aprovação se baseou em quatro estudos de fase 3 com cerca de 2.500 pacientes.",
+      "source": "Brasil em Folhas",
+      "url": "https://brasilemfolhas.com.br/2026/12/anvisa-aprova-medicamento-oral-para-psoriase-moderada-e-grave/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-24",
+      "title": "Ufersa reserva 2% das vagas de graduação para pessoas trans a partir do SiSU 2027",
+      "summary": "A universidade federal do Rio Grande do Norte terá 63 vagas para pessoas trans, travestis e não binárias em seus quatro campi. A seleção usa autodeclaração e entrevista com comissão de acolhimento, e a portaria proíbe exigir laudos, exames ou comprovação de cirurgia ou hormonização.",
+      "source": "TCM Notícia",
+      "url": "https://tcmnoticia.com.br/mossoro/ufersa-reserva-2-das-vagas-de-graduacao-para-pessoas-trans"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-24",
+      "title": "Bethânia conta que insistiu para Caetano ouvir Roberto Carlos",
+      "summary": "No especial de Natal da Globo, exibido na quarta (23), Maria Bethânia disse a Roberto Carlos que recomendava o trabalho dele ao irmão e que o cantor mudou muita coisa na música brasileira. Roberto contou que só soube da história recentemente.",
+      "source": "Alô Alô Bahia",
+      "url": "https://aloalobahia.com/noticias/2026/12/24/maria-bethania-revela-que-incentivou-caetano-veloso-a-ouvir-roberto-carlos-modificou-tanto"
+    },
     {
       "cat": "psicanalise",
       "date": "2026-12-24",
@@ -8,6 +40,62 @@
       "summary": "Em coluna, a psicóloga e psicanalista Mariana Weigert Azevedo discute por que uma festa de abundância costuma expor faltas de afeto e de reconhecimento que nenhum presente resolve. Ela defende que dá para manter vínculos e rituais sem exigir relações perfeitas, e que as famílias podem se reinventar com o tempo.",
       "source": "Folha Vitória",
       "url": "https://www.folhavitoria.com.br/cotidiano/sindrome-pre-natalina/"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-23",
+      "title": "Natal de luto: quando o sofrimento pede atenção profissional",
+      "summary": "Psiquiatra da Unifesp explica que as festas podem intensificar a ausência de quem morreu e reúne estudos recentes: a maioria das pessoas mostra resiliência, mas cerca de 10% desenvolve sofrimento crônico. A CID-11 só fala em luto prolongado após mais de seis meses com prejuízo importante, e a psicoterapia individual tem boa evidência; no SUS, a ajuda começa na UBS ou no CAPS.",
+      "source": "Estado de Minas",
+      "url": "https://www.em.com.br/bem-viver/2026/12/7558698-vai-passar-o-natal-em-luto-saiba-quando-o-sofrimento-exige-atencao.html"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-23",
+      "title": "Ministério da Saúde libera R$ 5 milhões para construir CAPS em MT e SE",
+      "summary": "Portaria publicada no Diário Oficial autoriza repasse em parcela única para obras de Centros de Atenção Psicossocial em Canarana (MT) e Itabaiana (SE). Os municípios terão de acompanhar a construção pelo sistema do ministério e prestar contas ao conselho de saúde.",
+      "source": "O Tempo",
+      "url": "https://www.otempo.com.br/politica/2026/12/23/governo-federal-autoriza-repasse-de-recursos-para-construcao-de-novos-caps"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-23",
+      "title": "Estado do Rio alerta os 92 municípios para riscos do calor extremo",
+      "summary": "A Secretaria de Estado de Saúde pediu que as prefeituras, inclusive as da Baixada, se preparem para mais casos de desidratação e insolação, com pontos de hidratação e locais refrigerados para trabalhadores ao ar livre e pessoas em situação de rua. Idosos, crianças, acamados e doentes crônicos exigem mais cuidado; tontura, fraqueza e dor de cabeça forte pedem atendimento.",
+      "source": "O Povo (Agência Brasil)",
+      "url": "https://www.opovo.com.br/noticias/brasil/2026/12/23/governo-do-rio-alerta-municipios-para-cuidados-com-calor-extremo.html"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-23",
+      "title": "UEM (PR) abre concurso para psicólogo em Maringá com salário de R$ 8 mil",
+      "summary": "A Universidade Estadual de Maringá oferece uma vaga de psicólogo, 40 horas semanais, com vencimento de R$ 7.997,72 mais auxílio-alimentação de R$ 876,48. Inscrições de 12 de fevereiro a 4 de março de 2027.",
+      "source": "Psicologia Nova",
+      "url": "https://psicologianova.com.br/noticias.aspx?id=SE4rWStxcHNtWUU9"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-23",
+      "title": "Morte de Vanessa Gomes, mulher trans, é investigada como feminicídio em Lajeado (RS)",
+      "summary": "Vanessa, de 25 anos, morreu em 14 de dezembro após semanas internada; a Delegacia da Mulher diz já ter identificado um suspeito. Coletivos locais e deputados cobram a responsabilização e criticaram uma rádio que a tratou pelo nome de registro.",
+      "source": "Brasil de Fato",
+      "url": "https://www.brasildefato.com.br/2026/12/23/assassinato-de-vanessa-gomes-mulher-trans-mobiliza-coletivos-por-justica-em-lajeado-rs/"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-23",
+      "title": "Polícia prende suspeita da morte de Alice Victoria, mulher trans paraense, em SP",
+      "summary": "A prisão ocorreu no centro de São Paulo dentro de investigação da Polícia Civil de Jundiaí; a Justiça decretou prisão temporária de três investigadas, e duas seguem foragidas. Segundo o delegado, mais de uma pessoa participou do crime.",
+      "source": "O Liberal",
+      "url": "https://www.oliberal.com/policia/suspeita-de-envolvimento-na-morte-de-mulher-trans-paraense-e-presa-em-sao-paulo-1.1206830"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-23",
+      "title": "No Rio, João Senise celebra os 100 anos de Tom Jobim na Acaso Cultural",
+      "summary": "O show “Jobim 100 Anos”, com direção musical e piano de Gilson Peranzzetta e participação de Mauro Senise, será em 15 de janeiro de 2027, às 20h, na Acaso Cultural, em Botafogo. Ingressos pelo Sympla.",
+      "source": "Sopa Cultural",
+      "url": "https://sopacultural.com/centenario-de-tom-jobim-abre-a-programacao-musical-de-2027-da-acaso-cultural/"
     },
     {
       "cat": "saude",
@@ -104,6 +192,30 @@
       "summary": "Em entrevista ao L'Osservatore Romano, o escritor baiano comenta o livro que acompanha os irmãos Bel e Nel, filhos de uma lavadeira e de um carpinteiro doente. A obra, de 2002, já saiu em seis idiomas e denuncia a desigualdade que atinge as crianças mais pobres.",
       "source": "Vatican News",
       "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/natal-criancas-negras-poesia-esperanca-entrevista-cyro-de-mattos.html"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-22",
+      "title": "Educação do DF publica edital com 30 vagas imediatas para psicólogos",
+      "summary": "O concurso da Secretaria de Educação do DF (banca Quadrix) tem 30 vagas imediatas e 91 de reserva para gestor em Psicologia, com inicial de R$ 6.108,54, e duas vagas para professor de Psicologia (R$ 6.749,10), ambos com 40 horas. Inscrições de 26 de janeiro a 8 de março de 2027.",
+      "source": "Psicologia Nova",
+      "url": "https://psicologianova.com.br/noticias.aspx?id=bUpuTjMyVkN1WVE9"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-22",
+      "title": "Em Duque de Caxias, Clínicas da Família passam de 450 mil atendimentos",
+      "summary": "As 34 unidades abertas desde agosto de 2025 somam mais de 450 mil atendimentos e 714 mil visitas de agentes comunitários, segundo a Secretaria Municipal de Saúde. A prefeitura promete novas clínicas em 2027 e quer chegar a 100% de cobertura.",
+      "source": "Notícias de Duque de Caxias",
+      "url": "https://www.noticiasdeduquedecaxias.com/2026/12/clinicas-da-familia-superam-450-mil.html"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-22",
+      "title": "Jovens em crise suicida usaram o ChatGPT para checar métodos, mostra série de casos",
+      "summary": "Psiquiatras de Toulouse (França) descreveram sete pacientes de 15 a 23 anos atendidos na emergência; na maioria dos relatos, as respostas do chatbot foram potencialmente perigosas, e só uma indicou serviço de prevenção. O estudo, na BMC Psychiatry, é pequeno e não prova causalidade, mas reforça a importância de perguntar sobre o uso de IA na clínica. Em crise, ligue 188 (CVV).",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/emergency-psychiatric-cases-highlight-risks-and-missed-opportunities-in-chatgpt-crisis-chats/"
     },
     {
       "cat": "saudegeral",
@@ -216,6 +328,14 @@
       "summary": "Na semana de 7 a 13 de dezembro, o livro saltou do 14º para o 1º lugar geral da lista Nielsen-PublishNews, a primeira liderança de Clarice em 2026; “A cabeça do santo”, de Socorro Acioli, ficou em 3º na ficção.",
       "source": "PublishNews",
       "url": "https://publishnews.com.br/materias/2026/12/22/clarice-lispector-lidera-a-lista-nielsen-publishnews-pela-primeira-vez-em-2026"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-21",
+      "title": "Concurso da ANPD aceita formados em Psicologia e paga R$ 17,7 mil",
+      "summary": "A Autoridade Nacional de Proteção de Dados tem 20 vagas de especialista em regulação abertas a qualquer graduação, inclusive Psicologia, com remuneração de R$ 17.726,42 e 40 horas semanais. Inscrições de 28 de dezembro a 25 de janeiro de 2027 no site do Cebraspe.",
+      "source": "Psicologia Nova",
+      "url": "https://psicologianova.com.br/noticias.aspx?id=T2U2QWxERGpyMWc9"
     },
     {
       "cat": "pratica",
@@ -474,6 +594,14 @@
       "url": "https://www.bnews.com.br/noticias/bnews-pop/album-da-copa-foi-o-livro-mais-vendido-do-brasil-em-2026-com-338-mil-copias.html"
     },
     {
+      "cat": "lgbt",
+      "date": "2026-12-19",
+      "title": "Natal (RN) cria por lei conselho e fundo municipal LGBTQIA+",
+      "summary": "A nova lei cria um conselho permanente com 16 titulares, metade da sociedade civil, e um fundo para financiar acolhimento, combate à violência, saúde e empregabilidade. O primeiro edital para escolher os representantes deve sair no início de 2027.",
+      "source": "Portal N10",
+      "url": "https://portaln10.com.br/politica/natal-conselho-fundo-lgbtqia-edital-sociedade-civil-360718/"
+    },
+    {
       "cat": "psicanalise",
       "date": "2026-12-19",
       "title": "Brasileiro Ruggero Levy disputa a presidência da IPA; Febrapsi promove encontro",
@@ -592,6 +720,14 @@
       "summary": "Uma psicóloga da rede municipal de São Paulo explica que o termo não é diagnóstico, mas descreve o esgotamento de fim de ano, e aponta sinais como irritação, sono alterado, cansaço persistente, falta de concentração e isolamento. A orientação é procurar UBS e CAPS quando o mal-estar persistir.",
       "source": "O Tempo",
       "url": "https://www.otempo.com.br/saude-e-bem-estar/2026/12/19/dezembrite-5-sinais-de-que-o-estresse-de-fim-de-ano-pode-estar-afetando-sua-saude-mental"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-18",
+      "title": "“A cabeça do santo”, de Socorro Acioli, é o livro mais lido do ano no MEC Livros",
+      "summary": "O romance da cearense somou quase 56 mil empréstimos na biblioteca digital gratuita do governo desde abril, à frente de “Torto arado”, de Itamar Vieira Junior. A plataforma tem quase 29 mil títulos e mais de 1,3 milhão de usuários.",
+      "source": "Diário do Nordeste",
+      "url": "https://diariodonordeste.verdesmares.com.br/verso/escritora-cearense-socorro-acioli-tem-a-obra-mais-lida-do-ano-pelo-mec-livros-1.3812861"
     },
     {
       "cat": "pratica",
