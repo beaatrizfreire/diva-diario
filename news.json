@@ -1,6 +1,118 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
+    {
+      "cat": "saude",
+      "date": "2026-12-26",
+      "title": "No DF, fila por psiquiatra no SUS passa de 12 mil pessoas e mil dias de espera",
+      "summary": "Painel do MPDFT mostra mais de 17 mil pessoas aguardando atendimento em psicologia ou psiquiatria na rede pública do Distrito Federal, com espera média de quase três anos e pedidos parados desde 2018. A Secretaria de Saúde afirma ter 106 psiquiatras na rede.",
+      "source": "Metrópoles",
+      "url": "https://www.metropoles.com/distrito-federal/fila-por-psiquiatra-no-df-chega-a-126-mil-pessoas-e-supera-mil-dias"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-26",
+      "title": "Pobreza na infância deixa marcas no cérebro, mas elas não são irreversíveis",
+      "summary": "Reportagem reúne pesquisas sobre como a privação afeta o desenvolvimento desde a gestação, entre elas um estudo da UFSCar em que bebês de famílias vulneráveis atingiram marcos motores mais tarde. Especialistas apontam que políticas contra a fome e por moradia segura podem mudar essa trajetória.",
+      "source": "Correio Braziliense",
+      "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2026/12/7551669-desigualdade-social-deixa-marcas-no-cerebro-desde-a-primeira-infancia.html"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-25",
+      "title": "Prazo da MP das bets preocupa famílias que se recuperam do vício em apostas",
+      "summary": "Com a proibição das apostas on-line, familiares relatam melhora nas finanças e menos conflitos em casa, mas a medida provisória perde a validade se o Congresso não votá-la até 4 de março. Especialistas lembram que parar de apostar não significa estar recuperado.",
+      "source": "Gazeta do Povo",
+      "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/risco-volta-bets-ameaca-recuperacao-familias-atingidas-pelo-vicio/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-25",
+      "title": "Nova variante da covid, a PJ.2.1, já circula em todas as regiões do país",
+      "summary": "Segundo dados da Fiocruz, a linhagem já responde por dois terços das amostras analisadas e foi encontrada em 17 unidades da Federação. Até agora não há sinal de que cause doença mais grave, e vacinas e testes seguem eficazes.",
+      "source": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-25",
+      "title": "Em São Gonçalo, Hospital Alberto Torres atende 12 vítimas de acidentes de moto no Natal",
+      "summary": "Em cerca de uma hora da madrugada de 25/12, o hospital estadual recebeu 12 pessoas feridas em acidentes de moto, entre elas dois adolescentes. A demanda atípica pressiona os estoques de sangue e pode afetar cirurgias agendadas.",
+      "source": "Tempo Real RJ",
+      "url": "https://temporealrj.com/natal-acidentes-moto-hospital-alberto-torres/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-25",
+      "title": "Simone completa 77 anos no dia de Natal",
+      "summary": "A cantora baiana fez aniversário em 25/12 e recebeu homenagens de colegas como Sandra de Sá e Gaby Amarantos. A matéria relembra o álbum “25 de Dezembro” (1995), que vendeu mais de 1,5 milhão de cópias.",
+      "source": "Alô Alô Bahia",
+      "url": "https://aloalobahia.com/noticias/2026/12/25/voz-de-classico-do-natal-simone-completa-77-anos-nesta-sexta-feira/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-25",
+      "title": "Liniker abre 2027 no Pôr do Som; Bethânia toca no Festival de Verão",
+      "summary": "Em Salvador, o Pôr do Som, no Farol da Barra, recebe Liniker em 1º/1. Maria Bethânia e O Grande Encontro (Alceu Valença, Elba Ramalho e Geraldo Azevedo) se apresentam no Festival de Verão, em 23 e 24/1, na Arena Festival.",
+      "source": "Alô Alô Bahia",
+      "url": "https://aloalobahia.com/noticias/2026/12/25/por-do-som-festival-de-verao-e-afropunk-em-2027-veja-calendario-de-festivais-no-brasil/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-24",
+      "title": "Terapia de fim de semana para casais com TDAH não melhorou a relação",
+      "summary": "Ensaio clínico da Universidade de Estocolmo com 80 casais não encontrou ganhos na qualidade da relação nem no estresse em comparação com a lista de espera, embora os participantes tenham gostado do programa. Os autores avaliam que o formato compacto deixou pouco tempo para praticar.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/can-a-weekend-workshop-ease-adhd-relationship-strain-a-new-clinical-trial-suggests-it-takes-more/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-24",
+      "title": "Mais de 95% dos idosos e gestantes estão com a vacina da covid atrasada",
+      "summary": "Com casos em alta em 23 unidades da Federação e o Rio entre os estados em alerta para SRAG, o Ministério da Saúde lembra que idosos devem se vacinar a cada seis meses e gestantes a cada gestação. Mais de 90% das crianças com menos de 2 anos não tomaram nenhuma dose.",
+      "source": "Exame",
+      "url": "https://exame.com/saude/covid-19-avanca-e-mais-de-95-dos-idosos-e-gestantes-estao-com-vacina-atrasada/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-24",
+      "title": "Brasil pode chegar a 24 milhões de pessoas com diabetes até 2050",
+      "summary": "A Federação Internacional de Diabetes estima que 16,6 milhões de adultos brasileiros têm a doença, e cerca de um terço não sabe. Uma endocrinologista sugere cuidados nas festas, como começar a refeição pela salada e moderar os doces.",
+      "source": "Agência Brasil (Radioagência Nacional)",
+      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/brasil-pode-chegar-24-milhoes-de-casos-de-diabetes-ate-2050"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-24",
+      "title": "No Rio, calor eleva em 30% a procura por atendimento e 40 unidades viram pontos de hidratação",
+      "summary": "Segundo a prefeitura, a procura por clínicas e emergências subiu cerca de 30% com o calor extremo, e 40 unidades abriram na véspera de Natal para hidratação e atendimento de sintomas ligados ao calor. UPAs e hospitais de emergência seguem 24 horas.",
+      "source": "Diário do Rio",
+      "url": "https://diariodorio.com/saude/2026/12/24/com-nivel-5-de-calor-rio-registra-alta-de-30-nos-atendimentos-de-saude-e-abre-40-postos-na-vespera-de-natal.html"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-24",
+      "title": "Hulha Negra (RS) abre concurso com vaga de psicólogo",
+      "summary": "A prefeitura oferece 1 vaga de psicólogo e cadastro de reserva, com vencimento de R$ 5.979,36, pela banca Fundatec. Inscrições até 1º/02/2027 (taxa de R$ 200); prova objetiva prevista para 28/02/2027.",
+      "source": "Gran Cursos Online",
+      "url": "https://blog.grancursosonline.com.br/concurso-hulha-negra-rs/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-24",
+      "title": "Dez livros que viram filme ou série em 2027",
+      "summary": "A lista inclui adaptações de “O Segredo da Empregada”, de Freida McFadden, “O Rouxinol”, de Kristin Hannah, e a segunda temporada de “Rivalidade Ardente”, romance LGBTQIAPN+ de Rachel Reid, na HBO Max.",
+      "source": "Exame",
+      "url": "https://exame.com/pop/de-narnia-a-o-segredo-da-empregada-10-livros-que-vao-ganhar-adaptacoes-em-2027/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-24",
+      "title": "Teresa Cristina homenageia Cartola em especial de Natal da TV Brasil",
+      "summary": "Na véspera de Natal (24/12), TV Brasil e Rádio Nacional exibiram show intimista de Teresa Cristina com clássicos de Cartola, ao lado do violão de sete cordas de Samara Líbano. A apresentação, gravada na Caixa Cultural de Brasília, encerrou o 17º Festival de Música da Rádio Nacional.",
+      "source": "O Povo (Agência Brasil)",
+      "url": "https://www.opovo.com.br/noticias/brasil/2026/12/24/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina.html"
+    },
     {
       "cat": "saude",
       "date": "2026-12-24",
@@ -40,6 +152,38 @@
       "summary": "Em coluna, a psicóloga e psicanalista Mariana Weigert Azevedo discute por que uma festa de abundância costuma expor faltas de afeto e de reconhecimento que nenhum presente resolve. Ela defende que dá para manter vínculos e rituais sem exigir relações perfeitas, e que as famílias podem se reinventar com o tempo.",
       "source": "Folha Vitória",
       "url": "https://www.folhavitoria.com.br/cotidiano/sindrome-pre-natalina/"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-23",
+      "title": "Justiça manda Seabra (BA) adequar o CAPS e organizar a rede de saúde mental",
+      "summary": "A pedido do Ministério Público da Bahia, o município terá prazos para garantir privacidade nos atendimentos, completar a equipe e oferecer oficinas e visitas domiciliares. Município e estado também precisarão planejar os serviços regionais da RAPS.",
+      "source": "Caldeirão do Paulão",
+      "url": "https://www.caldeiraodopaulao.com.br/justica-determina-adequacao-dos-servicos-de-saude-mental-em-seabra-a-pedido-do-mpba/"
+    },
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-23",
+      "title": "Psicanalistas em formação denunciam racismo e cobram ações das instituições",
+      "summary": "A antiga diretoria da Associação Brasileira de Psicanalistas em Formação publicou nota de solidariedade a dois integrantes da atual direção que sofreram racismo em Maceió. O texto pede que as sociedades psicanalíticas revejam as condições de pertencimento oferecidas a pessoas negras.",
+      "source": "Observatório Psicanalítico (Febrapsi)",
+      "url": "https://observatoriopsicanalitico.substack.com/p/o-mal-estar-nao-se-distribui-igualmente"
+    },
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-23",
+      "title": "Ensaio discute o filtro de classe e raça na formação psicanalítica",
+      "summary": "O psicanalista Jairo Carioca de Oliveira (UFRRJ) analisa os custos de formação em sociedades como SBPSP, SBPRJ e Sedes e critica a inclusão apenas simbólica de pessoas negras. Ele propõe critérios de acesso que vão além da representatividade.",
+      "source": "Le Monde Diplomatique Brasil",
+      "url": "https://diplomatique.org.br/raca-classe-e-o-avesso-capitalista-da-psicanalise/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-23",
+      "title": "Romance sobre a vida numa favela é destaque da coluna Livros em Revista",
+      "summary": "A coluna resenha “Nascer é uma catástrofe”, de Vinicius Damasceno (Cobé), romance realista sobre o cotidiano de um jovem na favela, e comenta um livro sobre recomeçar depois de uma perda.",
+      "source": "Jornal Empresas & Negócios",
+      "url": "https://jornalempresasenegocios.com.br/colunistas/ralph-peter/livros-em-revista-24-12-2026/"
     },
     {
       "cat": "saude",
@@ -192,6 +336,46 @@
       "summary": "Em entrevista ao L'Osservatore Romano, o escritor baiano comenta o livro que acompanha os irmãos Bel e Nel, filhos de uma lavadeira e de um carpinteiro doente. A obra, de 2002, já saiu em seis idiomas e denuncia a desigualdade que atinge as crianças mais pobres.",
       "source": "Vatican News",
       "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/natal-criancas-negras-poesia-esperanca-entrevista-cyro-de-mattos.html"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-22",
+      "title": "Estado do Rio: Hemorio pede doadores para manter os estoques de sangue no verão",
+      "summary": "No fim do ano o número de doadores cai de 15% a 20%, e o hemocentro precisa de ao menos 250 coletas por dia. Podem doar pessoas de 16 a 69 anos, com mais de 50 kg, levando documento com foto.",
+      "source": "O Povo (Agência Brasil)",
+      "url": "https://www.opovo.com.br/noticias/saude/2026/12/22/hemorio-convoca-voluntarios-para-reforcar-estoques-de-sangue-no-verao.html"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-22",
+      "title": "Professor agredido no Centro do Rio relata que a PM deixou o local pouco antes do ataque",
+      "summary": "André Aires foi atacado em novembro na Praça da Cruz Vermelha após defender uma mulher e ouviu ofensas homofóbicas durante a agressão. Ao Fantástico, contou que a PM havia sido chamada e saiu segundos antes; dois suspeitos foram presos em flagrante.",
+      "source": "Terra",
+      "url": "https://www.terra.com.br/noticias/brasil/cidades/onze-segundos-apos-a-policia-sair-os-detalhes-do-ataque-brutal-a-um-professor-na-praca-da-cruz-vermelha,3478da8833c0a1d15959021c8e0ffcbay4sbojqn.html"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-22",
+      "title": "Caso Carol, de Tubarão (SC), vira livro-reportagem de true crime",
+      "summary": "A jornalista Silvana Lucas, que cobriu o caso em 2014, reconstrói a investigação sobre a morte da menina Carol Seidler, que segue sem desfecho. O lançamento será em 1º/2/2027, às 19h30, na Fundação InoversaSul, em Tubarão.",
+      "source": "Diário do Sul",
+      "url": "https://diariodosul.com.br/geral/jornalista-lanca-livro-sobre-caso-carol-seidler-77596"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-22",
+      "title": "Djavan estreia no Réveillon de Copacabana; veja quem canta em cada bairro do Rio",
+      "summary": "Em 31/12, o Palco Rio, em frente ao Copacabana Palace, abre às 18h e terá Djavan pela primeira vez na virada, além de Xande de Pilares com o Revelação e Ferrugem. No Flamengo toca Moacyr Luz e o Samba do Trabalhador; em Madureira, a Velha Guarda da Portela.",
+      "source": "Diário do Rio",
+      "url": "https://diariodorio.com/agenda/2026/12/22/de-copacabana-a-sepetiba-veja-quem-vai-cantar-no-reveillon-2027-do-rio.html"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-22",
+      "title": "Alcione e Baby do Brasil cantam no Réveillon da Avenida Paulista",
+      "summary": "Na festa gratuita de 31/12 em São Paulo, Alcione sobe ao palco às 22h, Péricles comanda a virada e Baby do Brasil encerra a noite à 1h40 do dia 1º. A programação tem ainda Jão, Joelma e Lauana Prado.",
+      "source": "Catraca Livre",
+      "url": "https://catracalivre.com.br/gira/reveillon-na-paulista-2027-vai-ter-alcione-jao-joelma-lauana-prado-pericles-e-baby-do-brasil/"
     },
     {
       "cat": "pratica",
@@ -3912,14 +4096,6 @@
       "summary": "Um professor trans e negro da rede pública e sua esposa relatam ter sido atacados por dois homens. A Polícia Civil apura lesão corporal, ameaça, homotransfobia e injúria preconceituosa.",
       "source": "Agência Brasil",
       "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/casal-trans-denuncia-agressao-por-dois-homens-em-supermercado-no-df"
-    },
-    {
-      "cat": "musica",
-      "date": "2026-11-25",
-      "title": "Liniker se despede do álbum “Caju” na Arena Fonte Nova",
-      "summary": "O show de encerramento da era “Caju” será em 18 de dezembro, na Arena Fonte Nova, em Salvador.",
-      "source": "Alô Alô Bahia",
-      "url": "https://aloalobahia.com/noticias/2026/11/25/liniker-se-despede-do-album-caju-com-show-na-fonte-nova-em-salvador-em-dezembro/"
     }
   ]
 }
