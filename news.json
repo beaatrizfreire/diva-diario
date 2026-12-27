@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": [
+    {
+      "cat": "saude",
+      "date": "2026-12-26",
+      "title": "Como o cérebro reage quando alguém para de apostar",
+      "summary": "Reportagem da BBC News Brasil ouve um ex-apostador e especialistas da PUCRS e do Hospital Santa Mônica: interromper as bets pode trazer ansiedade, irritabilidade e falta de prazer, num processo parecido com abstinência que leva semanas ou meses. O SUS oferece atendimento gratuito para quem tem problemas com apostas.",
+      "source": "BBC News Brasil (via O Povo)",
+      "url": "https://www.opovo.com.br/agencia/bbc/2026/12/26/o-que-acontece-no-cerebro-quando-um-dependente-em-apostas-para-de-jogar-eu-suava-passava-mal.html"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-27",
+      "title": "Retrospectiva: os discos e hits brasileiros que marcaram 2026",
+      "summary": "O Correio Braziliense relembra o ano na música, com os álbuns de Anitta, Pabllo Vittar, Jão e a estreia de Bia Soull, e mostra como o sertanejo dominou as paradas, com o TikTok servindo de termômetro dos sucessos.",
+      "source": "Correio Braziliense",
+      "url": "https://correiobraziliense.com.br/diversao-e-arte/2026/12/7557997-no-topo-das-paradas-relembre-o-que-fez-sucesso-na-musica-em-2026.html"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-26",
+      "title": "Morre Walmir Lima, pioneiro do samba baiano e autor de “Ilha de Maré”",
+      "summary": "O cantor e compositor nascido no Tororó, em Salvador, morreu aos 95 anos. Sua canção mais conhecida foi gravada por Alcione, Beth Carvalho e Mariene de Castro, e ele deixa clássicos como “Mar da Bahia” e “Dindinha Lua”.",
+      "source": "O Tempo (Folhapress)",
+      "url": "https://www.otempo.com.br/entretenimento/2026/12/26/morre-walmir-lima-compositor-de-ilha-de-mare-aos-95-anos"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-26",
+      "title": "Fiocruz: casos graves de síndrome respiratória sobem em seis estados, entre eles o Rio",
+      "summary": "O boletim InfoGripe aponta alta de longo prazo e nível de alerta ou alto risco no Maranhão, Mato Grosso do Sul, Minas Gerais, Pará, Rio de Janeiro e Santa Catarina. No Estado do Rio, a covid e a influenza A puxam o aumento.",
+      "source": "Crusoé",
+      "url": "https://crusoe.com.br/mundo/fiocruz-infogripe-alta-casos-srag/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-26",
+      "title": "Onda de calor no Natal gera alertas de saúde em várias capitais",
+      "summary": "Rio de Janeiro e São Paulo passaram dos 36°C, e Belo Horizonte e Cuiabá ficaram sob alerta de grande perigo. No Rio, a Secretaria Municipal de Saúde já contou mais de 4 mil atendimentos possivelmente ligados ao calor; a orientação é evitar o sol nos horários de pico e beber água.",
+      "source": "O Tempo",
+      "url": "https://www.otempo.com.br/canal-o-tempo/2026/12/26/onda-de-calor-atinge-capitais-no-natal-e-provoca-alertas-de-saude-no-brasil"
+    },
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-26",
+      "title": "Coluna “Em dia com a psicanálise” fala do Natal como volta ao afeto",
+      "summary": "No Estado de Minas, Regina Teixeira da Costa reflete sobre o isolamento trazido pelas telas e pelo consumo e vê nos encontros de fim de ano uma chance de reaproximação; para ela, a psicanálise ajuda a resgatar esses laços.",
+      "source": "Estado de Minas",
+      "url": "https://www.em.com.br/colunistas/regina-teixeira-da-costa/2026/12/7559692-meu-presente-de-natal.html"
+    },
     {
       "cat": "saude",
       "date": "2026-12-26",
@@ -16,6 +64,30 @@
       "summary": "Reportagem reúne pesquisas sobre como a privação afeta o desenvolvimento desde a gestação, entre elas um estudo da UFSCar em que bebês de famílias vulneráveis atingiram marcos motores mais tarde. Especialistas apontam que políticas contra a fome e por moradia segura podem mudar essa trajetória.",
       "source": "Correio Braziliense",
       "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2026/12/7551669-desigualdade-social-deixa-marcas-no-cerebro-desde-a-primeira-infancia.html"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-25",
+      "title": "Datafolha: 88% dos brasileiros dizem que a cultura ajuda na saúde mental",
+      "summary": "Pesquisa do Itaú Cultural com o Datafolha mostra que a maioria vê nas atividades culturais um alívio para o estresse e a ansiedade e uma melhora na qualidade de vida; o Nordeste é a região que mais associa cultura a bem-estar.",
+      "source": "Band (coluna Mônica Bergamo)",
+      "url": "https://www.band.com.br/colunistas/monica-bergamo/88-dos-brasileiros-afirmam-que-atividades-culturais-ajudam-na-saude-mental"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-25",
+      "title": "Cristalina (GO) ganha nova sede de CAPS",
+      "summary": "O Centro de Atenção Psicossocial da cidade, no entorno do DF, mudou para um prédio maior no Centro, com estrutura ampliada para atendimento psicológico e psiquiátrico pelo SUS. A inauguração foi na segunda-feira (21).",
+      "source": "Entorno Urgente",
+      "url": "https://www.entornourgente.com/2026/12/novo-caps-em-cristalina-amplia.html"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-25",
+      "title": "MPPE define FGV como banca de concurso com vaga de analista em Psicologia",
+      "summary": "O Ministério Público de Pernambuco prepara edital com 19 vagas, entre elas uma imediata de Analista Ministerial – Psicologia, mais cadastro de reserva; provas em Recife. Salário e datas de inscrição ainda dependem da publicação do edital.",
+      "source": "Psicologia Nova",
+      "url": "https://psicologianova.com.br/noticias.aspx?id=S1pEQVkzWE1JRnM9"
     },
     {
       "cat": "saude",
@@ -56,6 +128,22 @@
       "summary": "Em Salvador, o Pôr do Som, no Farol da Barra, recebe Liniker em 1º/1. Maria Bethânia e O Grande Encontro (Alceu Valença, Elba Ramalho e Geraldo Azevedo) se apresentam no Festival de Verão, em 23 e 24/1, na Arena Festival.",
       "source": "Alô Alô Bahia",
       "url": "https://aloalobahia.com/noticias/2026/12/25/por-do-som-festival-de-verao-e-afropunk-em-2027-veja-calendario-de-festivais-no-brasil/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-24",
+      "title": "Parceiro com perfil “mulherengo” pesa mais na insatisfação delas no namoro",
+      "summary": "Estudo com 338 jovens universitárias dos EUA, publicado na Sex Roles, avaliou cinco normas masculinas tradicionais; só a percepção de interesse do parceiro por sexo casual teve ligação direta com menor satisfação. Autossilenciamento e menos poder na relação ajudam a explicar o efeito.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/of-five-masculine-norms-one-stood-out-in-womens-dating-dissatisfaction/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-24",
+      "title": "Remédio que previne enxaqueca chega ao Brasil no início de 2027",
+      "summary": "O Nurtec ODT, comprimido que se dissolve na língua e bloqueia receptores de CGRP, trata crises e previne enxaqueca em adultos com quatro ou mais crises por mês. Aprovado pela Anvisa em maio, será distribuído pela Eurofarma em parceria com a Pfizer.",
+      "source": "CNN Brasil (via TNH1)",
+      "url": "https://www.tnh1.com.br/noticia/nid/novo-remedio-que-previne-enxaqueca-chega-ao-brasil-em-2027/"
     },
     {
       "cat": "psicologia",
@@ -340,6 +428,22 @@
     {
       "cat": "saudegeral",
       "date": "2026-12-22",
+      "title": "No Rio, Réveillon de Copacabana terá quatro postos médicos e 30 UTIs móveis",
+      "summary": "A operação da prefeitura prevê postos na Avenida Atlântica (Princesa Isabel, Lido, República do Peru e Siqueira Campos) das 17h30 do dia 31 às 5h do dia 1º, com 48 leitos, 50 poltronas de hidratação e cerca de 230 profissionais de saúde.",
+      "source": "Diário do Rio",
+      "url": "https://diariodorio.com/agenda/2026/12/22/reveillon-2027-no-rio-tera-operacao-com-14-orgaos-municipais-e-mudancas-no-transito-metro-onibus-e-trens.html"
+    },
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-22",
+      "title": "Livro de contos ensina psicanálise pela ficção",
+      "summary": "“O avesso do começo: um livro no laço de Moebius entre Freud e Lacan – O mal-estar na vila”, de Gra Eckermann, sai pela Appris entre os lançamentos de dezembro e usa histórias curtas para apresentar conceitos psicanalíticos.",
+      "source": "Manual Geek",
+      "url": "https://manualgeek.com.br/lancamentos-appris-em-dezembro-2026/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-22",
       "title": "Estado do Rio: Hemorio pede doadores para manter os estoques de sangue no verão",
       "summary": "No fim do ano o número de doadores cai de 15% a 20%, e o hemocentro precisa de ao menos 250 coletas por dia. Podem doar pessoas de 16 a 69 anos, com mais de 50 kg, levando documento com foto.",
       "source": "O Povo (Agência Brasil)",
@@ -512,6 +616,14 @@
       "summary": "Na semana de 7 a 13 de dezembro, o livro saltou do 14º para o 1º lugar geral da lista Nielsen-PublishNews, a primeira liderança de Clarice em 2026; “A cabeça do santo”, de Socorro Acioli, ficou em 3º na ficção.",
       "source": "PublishNews",
       "url": "https://publishnews.com.br/materias/2026/12/22/clarice-lispector-lidera-a-lista-nielsen-publishnews-pela-primeira-vez-em-2026"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-21",
+      "title": "“Os imortais”, de Paulliny Tort, abre a lista de melhores livros de 2026 da revista O Grito!",
+      "summary": "A seleção de 20 títulos da revista pernambucana inclui ainda os brasileiros Irka Barrios (“Porto Alba”), Cícero Belmar, Luciany Aparecida, Lilia Guerra e Airton Souza, ao lado de Mariana Enriquez e Ian McEwan.",
+      "source": "Revista O Grito!",
+      "url": "https://revistaogrito.com/os-20-melhores-livros-de-2026"
     },
     {
       "cat": "pratica",
@@ -1378,14 +1490,6 @@
       "url": "https://gay1.com.br/2026/12/justica-condena-mulher-por-homofobia-em-grupo-do-condominio-no-whatsapp.html"
     },
     {
-      "cat": "livros",
-      "date": "2026-12-16",
-      "title": "Zeca Baleiro lança livro de memórias em São Luís",
-      "summary": "“A Casca no Caibro – Memórias, Impressões e Confissões” (Ponto de Bala) teve lançamento com bate-papo e autógrafos na quinta (17), na Casa Brisa, no Centro Histórico da capital maranhense.",
-      "source": "Mirante FM (Imirante)",
-      "url": "https://imirante.com/mirantefm/entretenimento/sao-luis/2026/12/16/zeca-baleiro-lanca-livro-casa-brisa-luis"
-    },
-    {
       "cat": "saude",
       "date": "2026-12-16",
       "title": "Congresso deixa para depois do Carnaval a MP que proíbe as bets",
@@ -1608,14 +1712,6 @@
       "summary": "Em reunião nesta terça (15), a frente parlamentar da Assembleia do Paraná, com o CRP-PR, apresentou emendas ao orçamento: R$ 10 milhões para cargos efetivos de psicólogo na Secretaria de Saúde, R$ 4 milhões para hospitais universitários e R$ 2 milhões para atenção psicossocial e telessaúde.",
       "source": "Pio do Jacu",
       "url": "https://piodojacu.com/frente-parlamentar-da-psicologia-propoe-r-16-milhoes-em-emendas-a-loa-de-2027"
-    },
-    {
-      "cat": "pratica",
-      "date": "2026-12-15",
-      "title": "CRP de Mato Grosso do Sul inaugura sede própria na sexta (18)",
-      "summary": "Aos 30 anos, o CRP14/MS abre em Campo Grande a sede que vai concentrar inscrições, as comissões de orientação e fiscalização e de ética e a entrega das carteiras profissionais. A visitação na sexta vai das 8h30 às 10h e das 17h30 às 19h30.",
-      "source": "CRP14/MS",
-      "url": "https://crpms.org.br/sede-propria-marca-trajetoria-de-30-anos-do-crp14-ms-em-mato-grosso-do-sul/"
     },
     {
       "cat": "lgbt",
@@ -2450,14 +2546,6 @@
       "url": "https://site.cfp.org.br/comissao-de-direitos-humanos-do-cfp-lanca-segunda-edicao-do-boletim-universais-e-interdependentes"
     },
     {
-      "cat": "psicanalise",
-      "date": "2026-12-10",
-      "title": "Café Freudiano de São Luís recebe o poeta Salgado Maranhão",
-      "summary": "O encontro, conduzido pelo poeta e psicanalista William Amorim, discute o desejo de recomeço e lança \"A Arte de Matar\". Será no sábado, 19/12, às 10h, no Teatro Sesc Napoleão Ewerton, com entrada mediante doação de 1 kg de alimento.",
-      "source": "Jornal Pequeno",
-      "url": "https://jornalpequeno.com.br/2026/12/10/cafe-freudiano-recebe-salgado-maranhao-para-lancamento-de-livro-em-sao-luis/"
-    },
-    {
       "cat": "lgbt",
       "date": "2026-12-10",
       "title": "No Senado, MPF cobra leis e políticas para a população LGBTQIA+",
@@ -2632,14 +2720,6 @@
       "summary": "Uma emenda da Comissão de Orçamento remaneja R$ 120,2 milhões para a atenção básica sem aumentar o gasto total. A proposta surge em meio à crise de repasses na saúde municipal.",
       "source": "Diário do Rio",
       "url": "https://diariodorio.com/politica/2026/12/09/camara-do-rio-propoe-reforco-de-rs-120-milhoes-para-clinicas-da-familia-e-postos-de-saude-em-2027.html"
-    },
-    {
-      "cat": "lgbt",
-      "date": "2026-12-09",
-      "title": "São Paulo recebe seminário sobre velhices LGBT+ na quarta (16)",
-      "summary": "A 8ª edição, com o tema \"Historiografia Viva\", será em 16/12, das 10h às 17h30, no Sesc Santo Amaro (SP), com João Silvério Trevisan e Renata Peron. Entrada gratuita mediante inscrição.",
-      "source": "Gay Blog BR",
-      "url": "https://gay.blog.br/noticias/seminario-sobre-velhices-lgbt-chega-a-8a-edicao-com-proposta-de-historiografia-viva/"
     },
     {
       "cat": "psicanalise",
@@ -4088,14 +4168,6 @@
       "summary": "Aos 84 anos, Gil lançou em São Paulo uma caixa com quatro vinis da turnê e afirmou que vai reduzir o ritmo, mas não parar. Em 9 de dezembro, ele recebe o título de doutor honoris causa da USP.",
       "source": "Tribuna de Minas (Estadão Conteúdo)",
       "url": "https://tribunademinas.com.br/noticias/cultura/28-11-2026/gilberto-gil-descarta-abandonar-a-musica-apos-turne-tempo-rei-ate-o-fim-da-vida.html"
-    },
-    {
-      "cat": "violencia",
-      "date": "2026-11-26",
-      "title": "Casal trans denuncia agressão em supermercado no Gama (DF)",
-      "summary": "Um professor trans e negro da rede pública e sua esposa relatam ter sido atacados por dois homens. A Polícia Civil apura lesão corporal, ameaça, homotransfobia e injúria preconceituosa.",
-      "source": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/casal-trans-denuncia-agressao-por-dois-homens-em-supermercado-no-df"
     }
   ]
 }
