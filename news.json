@@ -1,13 +1,93 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
     {
       "cat": "saude",
-      "date": "2026-12-26",
-      "title": "Como o cérebro reage quando alguém para de apostar",
-      "summary": "Reportagem da BBC News Brasil ouve um ex-apostador e especialistas da PUCRS e do Hospital Santa Mônica: interromper as bets pode trazer ansiedade, irritabilidade e falta de prazer, num processo parecido com abstinência que leva semanas ou meses. O SUS oferece atendimento gratuito para quem tem problemas com apostas.",
-      "source": "BBC News Brasil (via O Povo)",
-      "url": "https://www.opovo.com.br/agencia/bbc/2026/12/26/o-que-acontece-no-cerebro-quando-um-dependente-em-apostas-para-de-jogar-eu-suava-passava-mal.html"
+      "date": "2026-12-27",
+      "title": "Dois meses após a proibição das bets, muitos dependentes seguem apostando em sites ilegais",
+      "summary": "Reportagem da DW mostra que o governo já derrubou ou mandou remover mais de 86 mil sites, perfis e grupos de apostas, mas especialistas lembram que a dependência não some com o bloqueio e pedem tratamento e prevenção. Ajuda gratuita está nas UBS, nos CAPS, no Meu SUS Digital e nos Jogadores Anônimos.",
+      "source": "O Povo (DW)",
+      "url": "https://www.opovo.com.br/noticias/brasil/2026/12/27/como-o-fim-das-bets-impactou-a-vida-de-apostadores.html"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-27",
+      "title": "Para quem tem ansiedade ou depressão, se preocupar pode parecer “ser quem se é”",
+      "summary": "Em cinco estudos com mais de 2.100 pessoas, publicados na Clinical Psychological Science, quem tinha mais sintomas se sentia mais autêntico ao se preocupar, inclusive mais do que após um exercício de reestruturação de pensamentos. Os autores ressaltam que isso não significa que a preocupação melhore os sintomas.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/new-psychology-research-finds-worrying-often-feels-like-the-real-me-for-people-with-internalizing-symptoms/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-27",
+      "title": "Apoio da família reduz a chance de ansiedade e depressão graves em jovens trans",
+      "summary": "Estudo na JAMA Pediatrics acompanhou 248 adolescentes trans e não binários nos EUA por até 30 meses: a maioria teve sintomas baixos ou em queda, mas cerca de um quarto manteve quadros graves. Mais apoio familiar e mais conexão com a comunidade apareceram ligados a menor risco desses grupos graves.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/longitudinal-study-maps-distinct-anxiety-and-depression-trajectories-in-transgender-and-nonbinary-youth/"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-27",
+      "title": "Virada sem cobrança: psicólogos falam da pressão por um “novo eu” em janeiro",
+      "summary": "Reportagem ouve psicólogos que veem ansiedade na exigência de se reinventar à meia-noite e propõem olhar para o que já foi construído em 2026, valorizando o descanso sem culpa e rituais que façam sentido para cada um.",
+      "source": "Correio Braziliense",
+      "url": "https://www.correiobraziliense.com.br/revista-do-correio/2026/12/7557893-continuidade-e-o-novo-recomeco-a-importancia-de-manter-o-legado-de-2026.html"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-27",
+      "title": "Estatuto do Paciente e imunoterapia no SUS: as 46 leis de saúde de 2026",
+      "summary": "Levantamento da CNN Brasil reúne ao menos 46 leis federais de saúde sancionadas no ano, como o Estatuto dos Direitos do Paciente, a inclusão de imunoterapia nos protocolos de câncer do SUS, a ajuda de custo para quem se trata em outra cidade (a partir de abril de 2027) e regras para pessoas com Tourette e diabetes tipo 1.",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/saude/o-que-mudou-na-saude-em-2026-relembre-as-leis-sancionadas-no-ano/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-27",
+      "title": "Com o El Niño, Ministério da Saúde alerta para risco de alta da dengue no início de 2027",
+      "summary": "O país teve 66% menos casos prováveis em 2026 do que em 2025, mas os registros voltaram a subir no segundo semestre e o sorotipo DENV-3 avança em vários estados. A pasta pede a estados e municípios que reforcem a vigilância, o controle do mosquito e os planos de contingência.",
+      "source": "Imirante (Brasil 61)",
+      "url": "https://imirante.com/noticias/brasil/2026/12/27/ministerio-alerta-risco-aumento-casos-dengue"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-27",
+      "title": "No Rio, atendimentos ligados ao calor sobem 42% desde 19 de dezembro",
+      "summary": "A rede municipal registrou 6.266 atendimentos de urgência por tontura, fraqueza e desmaios, entre outros sintomas, e a procura de idosos e crianças subiu 63%. A Prefeitura mantém pontos de hidratação em UPAs, clínicas da família e hospitais e locais de resfriamento na cidade.",
+      "source": "Metrópoles",
+      "url": "https://www.metropoles.com/brasil/rio-registra-aumento-de-42-em-atendimentos-de-saude-relacionados-ao-calor"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-27",
+      "title": "Saúde mental lidera as prioridades do RH para 2027, aponta pesquisa",
+      "summary": "Levantamento da Metadados com 500 pessoas mostra que ações de saúde mental e bem-estar são a prioridade mais citada (48,2%), com destaque para programas preventivos e apoio psicológico contínuo; 27,4% citam as novas exigências da NR-1 sobre riscos psicossociais.",
+      "source": "Bem Paraná",
+      "url": "https://bemparana.com.br/bem-estar/veja-quais-sao-as-prioridades-para-os-trabalhadores-brasileiros-em-2027-segundo-pesquisa"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-27",
+      "title": "Casais LGBT marcaram as novelas da Globo em 2026",
+      "summary": "Retrospectiva relembra o casal de mulheres de “Três Graças”, que virou favorito do público e ganhou casamento e formato vertical próprio, e o casal de rapazes de “Quem Ama Cuida”, cujo primeiro beijo demorou e gerou críticas por tratamento desigual.",
+      "source": "Observatório G",
+      "url": "https://observatoriog.com.br/noticia/de-loquinha-a-malipe-os-casais-lgbt-que-deram-o-que-falar-na-tv-em-2026"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-27",
+      "title": "Em Fortaleza, mulher é presa em flagrante por transfobia contra travesti em academia",
+      "summary": "A suspeita foi autuada com base na Lei 7.716/1989, que equipara a transfobia ao racismo e prevê pena de dois a cinco anos. No dia seguinte, a Justiça concedeu liberdade provisória com medidas cautelares.",
+      "source": "Metrópoles",
+      "url": "https://www.metropoles.com/brasil/suspeita-de-transfobia-e-presa-em-flagrante-apos-confusao-em-banheiro-no-ce"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-27",
+      "title": "No Rio, Zeca, Alcione e Jorge Aragão reúnem 500 mil pessoas em Copacabana",
+      "summary": "O show gratuito de sábado (26), com direção musical de Pretinho da Serrinha e participação de Arlindinho, encerrou a turnê “O Maior Encontro do Samba” e abriu a programação do Réveillon 2027; a Prefeitura quer repetir o evento no próximo Natal.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/zeca-alcione-aragao-500-mil-copacabana/"
     },
     {
       "cat": "musica",
@@ -16,6 +96,54 @@
       "summary": "O Correio Braziliense relembra o ano na música, com os álbuns de Anitta, Pabllo Vittar, Jão e a estreia de Bia Soull, e mostra como o sertanejo dominou as paradas, com o TikTok servindo de termômetro dos sucessos.",
       "source": "Correio Braziliense",
       "url": "https://correiobraziliense.com.br/diversao-e-arte/2026/12/7557997-no-topo-das-paradas-relembre-o-que-fez-sucesso-na-musica-em-2026.html"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-26",
+      "title": "Criação “gentil” pode pesar sobre os próprios pais",
+      "summary": "Pesquisa preliminar com mais de 100 pais de crianças de 2 a 7 anos nos EUA encontrou, entre os adeptos da parentalidade gentil, relatos frequentes de exaustão, dúvida sobre si e solidão; nenhum citou apoio de amigos, família ou comunidade. A amostra é pouco diversa, alertam as autoras.",
+      "source": "PsyPost (The Conversation)",
+      "url": "https://www.psypost.org/gentle-parenting-can-be-really-hard-on-parents-according-to-psychology/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-26",
+      "title": "Fátima Bezerra vai comandar o Ministério das Mulheres; Erika Hilton celebra",
+      "summary": "Lula confirmou a governadora do Rio Grande do Norte no Ministério das Mulheres do novo governo. A deputada Erika Hilton destacou a representatividade de ter uma mulher lésbica à frente da pasta.",
+      "source": "BNews",
+      "url": "https://bnews.com.br/noticias/politica/erika-hilton-comemora-escolha-de-fatima-bezerra-para-lula-4-uma-lesbica-no-ministerio-das-mulheres.html"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-26",
+      "title": "Justiça de Goiás condena hospital a indenizar homem trans tratado como mulher no parto",
+      "summary": "O Instituto de Gestão e Humanização terá de pagar R$ 15 mil por danos morais: mesmo com nome e gênero já retificados, o paciente foi registrado como mulher na internação, no prontuário e na alta. A ação foi movida pela Defensoria Pública de Goiás.",
+      "source": "Jornal Opção",
+      "url": "https://www.jornalopcao.com.br/ultimas-noticias/homem-trans-sera-indenizado-em-r-15-mil-por-discriminacao-durante-parto-em-hospital-de-goiania-908031/"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-26",
+      "title": "Caso Alice Victoria: polícia prende a segunda suspeita em São Paulo",
+      "summary": "A prisão temporária foi cumprida em 23/12 na capital paulista; outras duas investigadas seguem foragidas. A polícia apura se o crime contra a mulher trans paraense tem ligação com exploração sexual em Jundiaí.",
+      "source": "Piracicaba Notícias",
+      "url": "https://www.piranot.com.br/2026/12/26/noticias/brasil/estado-sao-paulo/sao-paulo-capital/mulher-trans-achada-malas-segunda-suspeita/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-26",
+      "title": "Disco de Gaia Wilmer e Mônica Salmaso com canções de Gil é o melhor de 2026 para o Guardian",
+      "summary": "“Parabólico”, em que a saxofonista e compositora relê Gilberto Gil com a voz de Mônica Salmaso, liderou a lista de música global do jornal britânico, que trouxe quatro brasileiros entre os dez, como Joyce e Tutty Moreno e Fabiano do Nascimento. Um segundo volume está previsto para 2027.",
+      "source": "Revista Bula",
+      "url": "https://revistabula.com/183619-gaia-wilmer-gilberto-gil-parabolico-guardian-2026"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-26",
+      "title": "Como o cérebro reage quando alguém para de apostar",
+      "summary": "Reportagem da BBC News Brasil ouve um ex-apostador e especialistas da PUCRS e do Hospital Santa Mônica: interromper as bets pode trazer ansiedade, irritabilidade e falta de prazer, num processo parecido com abstinência que leva semanas ou meses. O SUS oferece atendimento gratuito para quem tem problemas com apostas.",
+      "source": "BBC News Brasil (via O Povo)",
+      "url": "https://www.opovo.com.br/agencia/bbc/2026/12/26/o-que-acontece-no-cerebro-quando-um-dependente-em-apostas-para-de-jogar-eu-suava-passava-mal.html"
     },
     {
       "cat": "musica",
@@ -128,6 +256,22 @@
       "summary": "Em Salvador, o Pôr do Som, no Farol da Barra, recebe Liniker em 1º/1. Maria Bethânia e O Grande Encontro (Alceu Valença, Elba Ramalho e Geraldo Azevedo) se apresentam no Festival de Verão, em 23 e 24/1, na Arena Festival.",
       "source": "Alô Alô Bahia",
       "url": "https://aloalobahia.com/noticias/2026/12/25/por-do-som-festival-de-verao-e-afropunk-em-2027-veja-calendario-de-festivais-no-brasil/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-24",
+      "title": "Mpox: Saúde leva alertas a aeroportos, saunas e aplicativo de encontros",
+      "summary": "Para as festas e o Carnaval, o Ministério da Saúde articulou com a Anvisa uma nota com orientações para saunas e hotéis, avisos em aeroportos e mensagens sobre transmissão, sintomas e atendimento no SUS no Grindr, além de 400 mil folhetos para os estados.",
+      "source": "Ministério da Saúde",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-articula-acoes-com-anvisa-aeroportos-e-aplicativo-de-encontros-para-reforcar-prevencao-a-mpox"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-24",
+      "title": "De Paulliny Tort a Raphael Montes: as 20 leituras favoritas de 2026 de um colunista do O Povo",
+      "summary": "A lista de Jansen Lucas tem 12 autores brasileiros, entre eles Bethânia Pires Amaro (“Ressalga”), Socorro Acioli, Natércia Pontes, Marcello Quintanilha e os suspenses “Crime no Copan”, de Victor Bonini, e “A estranha na cama”, de Raphael Montes.",
+      "source": "O Povo",
+      "url": "https://mais.opovo.com.br/colunistas/jansen-lucas/2026/12/24/as-20-leituras-favoritas-de-2026-entre-romances-e-hqs.html"
     },
     {
       "cat": "psicologia",
@@ -424,6 +568,14 @@
       "summary": "Em entrevista ao L'Osservatore Romano, o escritor baiano comenta o livro que acompanha os irmãos Bel e Nel, filhos de uma lavadeira e de um carpinteiro doente. A obra, de 2002, já saiu em seis idiomas e denuncia a desigualdade que atinge as crianças mais pobres.",
       "source": "Vatican News",
       "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/natal-criancas-negras-poesia-esperanca-entrevista-cyro-de-mattos.html"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-22",
+      "title": "Em Duque de Caxias, vacina da gripe é liberada para todos a partir de 6 meses",
+      "summary": "Seguindo a orientação da SES-RJ, a Secretaria Municipal de Saúde ampliou a vacinação contra a influenza para toda a população até 31 de janeiro de 2027, depois que as internações quase dobraram em dezembro. É preciso levar documento e, se possível, a caderneta.",
+      "source": "Notícias de Duque de Caxias",
+      "url": "https://www.noticiasdeduquedecaxias.com/2026/12/duque-de-caxias-amplia-vacinacao-contra.html"
     },
     {
       "cat": "saudegeral",
@@ -2044,14 +2196,6 @@
     {
       "cat": "musica",
       "date": "2026-12-13",
-      "title": "Leci Brandão encerra o projeto Próxima Parada Samba com show gratuito no Centro do Rio",
-      "summary": "O encerramento do projeto criado por Luana Carvalho, filha de Beth Carvalho, foi no domingo (13), das 14h às 22h, nos pilotis do Palácio Capanema. Teve também roda do Cacique de Ramos e aula de Luiz Antonio Simas, e os encontros mensais seguem até fevereiro.",
-      "source": "DG RJ",
-      "url": "https://dgrj.com.br/cultura/leci-brandao-show-gratuito-palacio-capanema-domingo"
-    },
-    {
-      "cat": "musica",
-      "date": "2026-12-13",
       "title": "Festival Saravá reúne Caetano, Tom Zé, Seu Jorge e Luedji Luna em Florianópolis",
       "summary": "A 12ª edição do festival foi no sábado (12) e no domingo (13), no Alcateia Park Campeche. No sábado tocaram Seu Jorge, Tom Zé, Gaby Amarantos e Luedji Luna, e no domingo Johnny Hooker, Rachel Reis, Caetano Veloso e Os Mutantes.",
       "source": "Billboard Brasil",
@@ -3648,6 +3792,14 @@
       "summary": "Os direitos do romance, publicado pela Record e já na quarta edição, foram comprados pela produtora de Aly Muritiba, diretor de “Barba ensopada de sangue”.",
       "source": "PublishNews",
       "url": "https://publishnews.com.br/materias/2026/12/03/bethania-pires-amaro-vende-os-direitos-de-ressalga-para-aly-muritiba"
+    },
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-02",
+      "title": "O que a lista repetida de promessas de Ano-Novo diz sobre nós",
+      "summary": "O psicanalista e professor da FGV Robson Gonçalves recorre a Freud para ler as promessas que se repetem como desejos e conflitos ainda não elaborados, e não como falta de força de vontade; sugere reler listas antigas e procurar ajuda se culpa ou desânimo persistirem.",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/saude/promessas-de-ano-novo-o-que-a-lista-repetida-diz-sobre-voce/"
     },
     {
       "cat": "saude",
