@@ -1,6 +1,110 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
+    {
+      "cat": "saude",
+      "date": "2026-12-29",
+      "title": "Palhoça Comunitária do Bom Jardim, em Fortaleza, completa 30 anos de cuidado em saúde mental",
+      "summary": "Coluna do terapeuta Elizeu Sousa, do Movimento Saúde Mental, relembra a história do espaço criado em 1998 na periferia de Fortaleza e o trabalho comunitário de acolhimento que inspirou outros projetos, como um CAPS e o Campus Wopila, em Maracanaú.",
+      "source": "O Povo",
+      "url": "https://mais.opovo.com.br/jornal/opiniao/2026/12/29/elizeu-sousa-palhoca-terapeutica.html"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-29",
+      "title": "Censo LGBTQIAPN+ de Sergipe: 68,9% dos participantes já sofreram violência",
+      "summary": "Levantamento do governo de Sergipe com a rede Amalgamar ouviu mais de 4.300 pessoas e mostra que a violência acontece sobretudo em casa (43%), na escola (37%) e em espaços públicos (32%); os dados devem orientar políticas públicas no estado.",
+      "source": "Sergipe News",
+      "url": "https://www.sergipenewsoficial.com/noticia/censo-em-sergipe-revela-que-68-9-por-cento-dos-entrevistados-sofreram-violencia"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-28",
+      "title": "Afastamentos por saúde mental e ações por burnout batem recorde no país",
+      "summary": "Dados do INSS apontam mais de 546 mil afastamentos por transtornos mentais em 2025, e a Justiça do Trabalho recebeu mais de 22,8 mil ações por burnout só entre janeiro e abril de 2026; especialistas defendem rever metas e limitar demandas fora do expediente, em linha com a NR-1.",
+      "source": "BRA1 Notícias",
+      "url": "https://www.bra1.com.br/geral/id-760765/burnout_bate_recorde_como_evitar_repetir_o_cansaco_de_2026_em_2027"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-28",
+      "title": "Chefes confiam menos em quem usa IA no trabalho, mesmo quando eles próprios usam",
+      "summary": "Em seis estudos publicados na The Leadership Quarterly, supervisores avaliaram pior a confiabilidade, o desempenho e a chance de promoção de funcionários que recorreram a chatbots; só uma política da empresa que incentiva abertamente o uso de IA reduziu essa penalidade.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/supervisors-trust-employees-far-less-when-they-use-ai-even-if-the-bosses-use-ai-themselves/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-28",
+      "title": "Anvisa aprova primeira insulina de aplicação semanal para diabetes tipo 2",
+      "summary": "A insulina Onswick (efsitora alfa), da Eli Lilly, é aplicada uma vez por semana em adultos com diabetes tipo 2; o registro saiu no Diário Oficial, mas o remédio ainda depende da definição de preço pela CMED para chegar às farmácias.",
+      "source": "Correio Braziliense",
+      "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2026/12/7560551-anvisa-aprova-insulina-semanal-inedita-para-tratar-diabetes-tipo-2.html"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-28",
+      "title": "Padilha alerta: próximo pico da onda de calor será na virada do ano",
+      "summary": "O ministro da Saúde orientou beber água mesmo sem sede, evitar o sol nos horários mais quentes e usar as UBS como pontos de resfriamento e hidratação; quem não consegue refrigerar remédios como a insulina pode buscar a unidade de saúde.",
+      "source": "Metrópoles",
+      "url": "https://www.metropoles.com/saude/proximo-pico-da-onda-de-calor-sera-no-ano-novo-alerta-ministro-da-saude"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-28",
+      "title": "Anvisa manda recolher lotes falsificados do bioestimulador Sculptra",
+      "summary": "A agência proibiu a venda e o uso de lotes falsos do bioestimulador de colágeno, identificados pela própria fabricante, e também determinou a apreensão de um lote do preenchedor Radiesse pelo mesmo motivo; a orientação é conferir a procedência antes de qualquer procedimento estético.",
+      "source": "Jornal Atitude",
+      "url": "https://www.jornalatitude.com.br/noticia/anvisa-proibe-bioestimulador-de-colageno-falsificado"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-28",
+      "title": "Ministério da Saúde libera R$ 66,2 milhões para atenção especializada em estados e municípios",
+      "summary": "Portaria publicada nesta segunda destina recursos de emendas parlamentares ao custeio de 64 propostas de serviços especializados em quase 20 estados, entre eles o Rio de Janeiro, e no Distrito Federal.",
+      "source": "O Tempo",
+      "url": "https://www.otempo.com.br/politica/2026/12/28/ministerio-da-saude-autoriza-repasse-de-r-662-milhoes-para-atencao-especializada"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-28",
+      "title": "No Rio, atendimentos ligados ao calor ficam 50,9% acima do esperado",
+      "summary": "A rede municipal registrou 6.880 atendimentos possivelmente ligados ao calor entre 19 e 27 de dezembro; a cidade segue no nível Calor 5, e a previsão é de novas máximas de até 40°C entre 30 e 31 de dezembro.",
+      "source": "CNN Brasil",
+      "url": "https://cnnbrasil.com.br/nacional/sudeste/rj/atendimentos-relacionados-ao-calor-sobem-509-no-rio-em-nove-dias"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-28",
+      "title": "Em Belford Roxo, vacinação fica concentrada em cinco policlínicas nas festas",
+      "summary": "Durante as semanas de Natal e Ano-Novo, as vacinas são aplicadas das 8h às 17h nas policlínicas Neuza Brizola, Heliópolis, Nova Aurora, Parque São José e Parque Amorim; a prefeitura recomenda confirmar a disponibilidade de cada vacina antes de ir.",
+      "source": "O Fluminense",
+      "url": "https://ofluminense.com.br/belford-roxo-vacinacao-cinco-policlinicas-ano-novo-2026"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-28",
+      "title": "Em Balneário Camboriú (SC), quiosque afasta funcionário após denúncia de homofobia",
+      "summary": "Um jovem relatou ter sido agredido e ofendido por ser gay num quiosque da Praia Central na noite de 27; o estabelecimento afastou o funcionário, e a vítima foi orientada a registrar boletim de ocorrência.",
+      "source": "Jornal Razão",
+      "url": "https://jornalrazao.com/seguranca/quiosque-afasta-funcionario-denuncia-homofobia-balneario-camboriu"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-28",
+      "title": "Morre Luiz Alves, contrabaixista de mais de 140 discos da MPB",
+      "summary": "Fundador do Som Imaginário, o músico de 82 anos tocou com Milton Nascimento, Tom Jobim, Elis Regina, Chico Buarque, Gal Costa e Maria Bethânia; ele estava internado no Rio desde 15 de dezembro, após um AVC.",
+      "source": "Revista Fórum",
+      "url": "https://revistaforum.com.br/opiniao/musica-brasileira-se-despede-de-luiz-alves-o-contrabaixista-de-mais-de-140-albuns/"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-27",
+      "title": "Fortaleza: mulher presa por transfobia em academia ganha liberdade provisória",
+      "summary": "Na audiência de custódia, a Justiça manteve o processo, mas trocou a prisão por medidas cautelares, como comparecimento mensal por seis meses à Coordenadoria de Alternativas Penais; a investigação do caso segue.",
+      "source": "O Povo",
+      "url": "https://www.opovo.com.br/noticias/seguranca-publica/2026/12/27/mulher-presa-por-transfobia-em-academia-de-fortaleza-e-solta.html"
+    },
     {
       "cat": "saude",
       "date": "2026-12-27",
@@ -194,6 +298,14 @@
       "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2026/12/7551669-desigualdade-social-deixa-marcas-no-cerebro-desde-a-primeira-infancia.html"
     },
     {
+      "cat": "livros",
+      "date": "2026-12-25",
+      "title": "Mercado editorial cresce 12,6% em 2026 e ficção puxa as vendas",
+      "summary": "Balanço do ano estima faturamento de cerca de R$ 2,62 bilhões e lembra os destaques de 2026, como os 70 anos de “Grande Sertão: Veredas”, que ganha nova tradução em inglês em 2027, e os cearenses finalistas do Jabuti.",
+      "source": "O Povo",
+      "url": "https://www.opovo.com.br/vidaearte/2026/12/25/livros-de-2026-veja-os-destaques-do-ano-de-socorro-acioli-a-adaptacoes.html"
+    },
+    {
       "cat": "saude",
       "date": "2026-12-25",
       "title": "Datafolha: 88% dos brasileiros dizem que a cultura ajuda na saúde mental",
@@ -256,6 +368,22 @@
       "summary": "Em Salvador, o Pôr do Som, no Farol da Barra, recebe Liniker em 1º/1. Maria Bethânia e O Grande Encontro (Alceu Valença, Elba Ramalho e Geraldo Azevedo) se apresentam no Festival de Verão, em 23 e 24/1, na Arena Festival.",
       "source": "Alô Alô Bahia",
       "url": "https://aloalobahia.com/noticias/2026/12/25/por-do-som-festival-de-verao-e-afropunk-em-2027-veja-calendario-de-festivais-no-brasil/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-24",
+      "title": "Em Petrópolis (RJ), Soberano Jazz Club abre 2027 com Jorge Vercillo e série para Tom Jobim",
+      "summary": "A casa, em Itaipava, começa a temporada em 7 de janeiro; Monique Kessous canta Jobim em 14 de janeiro, abrindo uma homenagem mensal ao centenário, e Vercillo faz o show “Intimista” em 21 e 22 de janeiro.",
+      "source": "Aurora Cultural",
+      "url": "https://auroracultural.com/noticias/musica/soberano-jazz-club-janeiro-2027/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-24",
+      "title": "Jão, Pabllo Vittar e Bia Soull lideram lista dos melhores discos LGBTQIAPN+ de 2026",
+      "summary": "Seleção do Observatório G reúne dez álbuns de artistas brasileiros LGBTQIAPN+ lançados no ano, do pop ao funk e ao rap, com “Memórias Póstumas”, de Jão, em primeiro lugar.",
+      "source": "Observatório G",
+      "url": "https://observatoriog.com.br/noticia/os-10-melhores-albuns-de-artistas-brasileiros-lgbtqia-de-2026"
     },
     {
       "cat": "saudegeral",
@@ -568,6 +696,14 @@
       "summary": "Em entrevista ao L'Osservatore Romano, o escritor baiano comenta o livro que acompanha os irmãos Bel e Nel, filhos de uma lavadeira e de um carpinteiro doente. A obra, de 2002, já saiu em seis idiomas e denuncia a desigualdade que atinge as crianças mais pobres.",
       "source": "Vatican News",
       "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/natal-criancas-negras-poesia-esperanca-entrevista-cyro-de-mattos.html"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-22",
+      "title": "Desistir de metas inalcançáveis pode fazer bem à saúde mental",
+      "summary": "Revisão de 235 estudos na Nature Human Behaviour associa o abandono de objetivos impossíveis a menos estresse, ansiedade e sintomas depressivos, sobretudo quando a energia é redirecionada para uma meta nova e mais viável.",
+      "source": "Estado de Minas",
+      "url": "https://www.em.com.br/bem-viver/2026/12/7558391-ano-novo-desistir-de-uma-meta-pode-fazer-bem-a-saude-mental-mostra-estudo.html"
     },
     {
       "cat": "saudegeral",
@@ -3274,6 +3410,14 @@
       "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-resgata-apresentacao-historica-de-belchior"
     },
     {
+      "cat": "pratica",
+      "date": "2026-12-05",
+      "title": "Santa Luzia (MG) abre concurso com 12 vagas para psicólogo",
+      "summary": "O salário-base é de R$ 3.809,85 mais auxílio-alimentação, para 30 horas semanais; as inscrições, pela banca Cotec/Fadenor, vão até 15 de janeiro de 2027, às 17h, com taxa de R$ 125.",
+      "source": "Psicologia Nova",
+      "url": "https://psicologianova.com.br/noticia/concurso-prefeitura-de-santa-luzia-mg-12-vagas-para-psicologos-inscricoes-de-1712-a-1501-e-prova-em-1403"
+    },
+    {
       "cat": "lgbt",
       "date": "2026-12-05",
       "title": "Recife faz cirurgia de afirmação de gênero com pele de tilápia",
@@ -4312,14 +4456,6 @@
       "summary": "Até 27 de novembro foram 20.196 casos, 656 internações e 81 mortes no estado, com alta na última semana. A Secretaria de Saúde diz que a procura por leitos está estável e reforça a vacinação.",
       "source": "Agência Brasil",
       "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/rio-de-janeiro-registra-mais-de-20-mil-casos-de-covid-19-em-2026"
-    },
-    {
-      "cat": "musica",
-      "date": "2026-11-28",
-      "title": "Gilberto Gil lança box da turnê “Tempo Rei” e diz que segue na música",
-      "summary": "Aos 84 anos, Gil lançou em São Paulo uma caixa com quatro vinis da turnê e afirmou que vai reduzir o ritmo, mas não parar. Em 9 de dezembro, ele recebe o título de doutor honoris causa da USP.",
-      "source": "Tribuna de Minas (Estadão Conteúdo)",
-      "url": "https://tribunademinas.com.br/noticias/cultura/28-11-2026/gilberto-gil-descarta-abandonar-a-musica-apos-turne-tempo-rei-ate-o-fim-da-vida.html"
     }
   ]
 }
