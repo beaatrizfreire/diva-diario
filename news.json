@@ -1,6 +1,110 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-30",
+      "title": "Estado do Rio: Ministério aciona a Força Nacional do SUS contra o calor extremo",
+      "summary": "A base regional da Força Nacional do SUS vai apoiar o estado e os municípios fluminenses com reforço no atendimento, kits de hidratação e ajuda dos hospitais federais, com atenção a idosos e pessoas mais vulneráveis. Segundo o ministério, as internações ligadas ao calor subiram mais de 30% no estado em 2026.",
+      "source": "SBT News",
+      "url": "https://sbtnews.sbt.com.br/noticia/brasil/rio-recebera-forca-nacional-do-sus-para-enfrentar-calor-extremo"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-30",
+      "title": "Anvisa cria área para combater a venda irregular de remédios na internet",
+      "summary": "A nova Coordenação do Comércio Digital vai monitorar anúncios de medicamentos on-line e pedir a retirada dos irregulares, com apoio de automação e inteligência artificial. A medida vem em meio a alertas sobre tirzepatida vendida em redes sociais.",
+      "source": "BNews",
+      "url": "https://www.bnews.com.br/noticias/saude/anvisa-cria-area-para-combater-venda-irregular-de-medicamentos-na-internet.html"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-29",
+      "title": "Ministério da Saúde autoriza verba para construir CAPS",
+      "summary": "Portaria publicada no Diário Oficial de 28 de dezembro libera repasses do Fundo Nacional de Saúde para obras de Centros de Atenção Psicossocial; em Rio Grande (RS), o valor é de cerca de R$ 749 mil, em parcela única.",
+      "source": "O Tempo",
+      "url": "https://www.otempo.com.br/politica/2026/12/29/governo-federal-autoriza-repasse-de-recursos-para-construcao-de-caps"
+    },
+    {
+      "cat": "saude",
+      "date": "2026-12-29",
+      "title": "DF cria apoiadores técnicos de saúde mental nas sete regiões de saúde",
+      "summary": "A Secretaria de Saúde do Distrito Federal designou servidores, com especialistas em temas como álcool e outras drogas e saúde mental infantojuvenil, para dar suporte à Rede de Atenção Psicossocial (RAPS) em cada região.",
+      "source": "Atlas Público",
+      "url": "https://atlaspublico.com.br/estados/df/noticias/secretaria-de-saude-do-df-institui-apoiadores-tecnicos-de-115825"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-29",
+      "title": "Seduc-AM abre concurso com 13 vagas para psicólogo",
+      "summary": "São 2 vagas em Manaus e 11 no interior, com remuneração inicial de R$ 4.398,30 por 30 horas semanais e banca Cesgranrio. Inscrições de 29 de dezembro a 25 de janeiro de 2027 (taxa de R$ 62,05).",
+      "source": "Psicologia Nova",
+      "url": "https://psicologianova.com.br/noticia/concurso-seducam-edital-tem-13-vagas-para-psicologos-e-inicial-de-r-439830-inscricoes-ate-2501-e-banca-cesgranrio"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-29",
+      "title": "Em Nova Iguaçu, prédios públicos viram refúgios térmicos com sensação de 53 °C",
+      "summary": "Secretarias, CRAS, CREAS, UBSs, UPAs e a Vila Olímpica oferecem água, sombra e ar-condicionado de graça; fora do horário comercial, cinco UPAs funcionam 24 horas. A previsão é de até 44 °C no dia 31.",
+      "source": "Diário do Rio",
+      "url": "https://diariodorio.com/rio-de-janeiro/2026/12/29/com-sensacao-termica-de-531-c-nova-iguacu-abre-refugios-termicos-para-a-populacao.html"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-29",
+      "title": "Nova lei garante tratamento integral no SUS a vítimas de queimaduras",
+      "summary": "A Lei 15.615 inclui o cuidado com sequelas e a reabilitação física, estética, psicológica e profissional; entra em vigor em 30 dias. Lula vetou os trechos que reconheciam essas vítimas como pessoas com deficiência.",
+      "source": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-assistencia-integral-pelo-sus-a-vitimas-de-queimaduras"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-29",
+      "title": "Falta vacina contra mpox para primeira dose na rede municipal de São Paulo",
+      "summary": "Os 17 serviços especializados da capital ficaram sem primeiras doses; a cidade pediu mais ao estado, que repassou o pedido ao Ministério. Têm prioridade pessoas vivendo com HIV e usuários de PrEP.",
+      "source": "Jornal de Brasília (Folhapress)",
+      "url": "https://jornaldebrasilia.com.br/noticias/brasil/falta-de-vacina-contra-mpox-deixa-rede-municipal-de-sao-paulo-sem-primeiras-doses/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-29",
+      "title": "Inmet amplia alerta vermelho de calor para 2.387 municípios",
+      "summary": "O aviso de grande perigo vale para 15 estados e o DF nesta quarta (30), incluindo o Rio. A orientação é beber água com frequência, evitar o sol nas horas mais quentes e cuidar de idosos, crianças e doentes crônicos.",
+      "source": "O Rebate",
+      "url": "https://orebate.com.br/saude/alerta-vermelho-calor-inmet-2387-municipios-quarta"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-29",
+      "title": "Morre Joseane Borges, primeira mulher trans formada em Serviço Social no Piauí",
+      "summary": "A assistente social dirigia a área de cidadania LGBTQIA+ da Sasc em Teresina e ajudou a fundar o GPTrans e a Atrapi, entidades de defesa de travestis e pessoas trans no estado.",
+      "source": "Portal O Dia",
+      "url": "https://portalodia.com/noticias/geral/morre-a-ativista-joseane-borges-primeira-mulher-trans-formada-em-servico-social-no-piaui-600005488.html"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-29",
+      "title": "25 anos sem Cássia Eller",
+      "summary": "A Rádio Senado relembra a trajetória da cantora, morta em 29 de dezembro de 2001, num especial de seis minutos que termina com a gravação acústica de “O Segundo Sol”.",
+      "source": "Rádio Senado",
+      "url": "https://www12.senado.leg.br/radio/1/curta-musical/2026/12/29/25-anos-da-morte-de-cassia-eller"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-29",
+      "title": "Caetano faz sua retrospectiva de 2026 e elogia Anitta, Xuxa e Gil do Vigor",
+      "summary": "Na música, ele também citou Djavan, Tom Zé, Maria Bethânia, Rosalía e Carminho, e prometeu comentar em breve as leituras que fez no ano.",
+      "source": "Bahia.ba",
+      "url": "https://bahia.ba/entretenimento/caetano-veloso-anitta-xuxa-gil-do-vigor-retrospectiva-2026/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-29",
+      "title": "Morre Luiza Hellena, voz da noite de Porto Alegre, aos 81 anos",
+      "summary": "Nascida em São Lourenço do Sul, a cantora e compositora fez carreira em bares e casas noturnas da capital gaúcha, fundou a Velha Guarda Musical da Praiana e foi tema de documentário premiado no Açorianos.",
+      "source": "Agora RS",
+      "url": "https://agorars.com/rs/sul-do-rs/morre-cantora-luiza-hellena/"
+    },
     {
       "cat": "saude",
       "date": "2026-12-29",
@@ -16,6 +120,30 @@
       "summary": "Levantamento do governo de Sergipe com a rede Amalgamar ouviu mais de 4.300 pessoas e mostra que a violência acontece sobretudo em casa (43%), na escola (37%) e em espaços públicos (32%); os dados devem orientar políticas públicas no estado.",
       "source": "Sergipe News",
       "url": "https://www.sergipenewsoficial.com/noticia/censo-em-sergipe-revela-que-68-9-por-cento-dos-entrevistados-sofreram-violencia"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-28",
+      "title": "Redes sociais pesam mais no humor depois de dias ruins, mostra estudo com residentes",
+      "summary": "Pesquisa da Universidade de Michigan na JAMA Network Open acompanhou o uso de iPhone de 266 médicos residentes: no geral, o tempo em redes não se ligou ao humor do dia, mas após dias médios ou ruins mais uso veio com pior humor. O humor previu mais o uso do celular do que o contrário.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/does-social-media-go-with-a-worse-mood-iphone-tracking-suggests-it-depends-on-how-you-felt-yesterday/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-28",
+      "title": "SUS incorpora sete imunossupressores para pessoas transplantadas",
+      "summary": "Portaria do Ministério da Saúde inclui remédios como tacrolimo, ciclosporina e everolimo na terapia de manutenção após transplante de órgãos; a oferta deve ser efetivada em até 180 dias.",
+      "source": "Atlas Público",
+      "url": "https://atlaspublico.com.br/noticias/secretaria-de-ciencia-e-tecnologia-do-ministerio-da-saude-115142"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-28",
+      "title": "Em Campos (RJ), vacinação contra mpox começa para pessoas com HIV",
+      "summary": "A primeira dose é aplicada no Centro de Doenças Infecto-Parasitárias (CDIP), das 9h às 17h, para pessoas vivendo com HIV com CD4 abaixo de 200; a segunda dose será no CRIE.",
+      "source": "Tribuna NF",
+      "url": "https://www.tribunanf.com.br/campos-recebe-vacina-contra-mpox-e-inicia-aplicacao-para-publico-alvo-nesta-quarta-feira/"
     },
     {
       "cat": "saude",
@@ -96,6 +224,22 @@
       "summary": "Fundador do Som Imaginário, o músico de 82 anos tocou com Milton Nascimento, Tom Jobim, Elis Regina, Chico Buarque, Gal Costa e Maria Bethânia; ele estava internado no Rio desde 15 de dezembro, após um AVC.",
       "source": "Revista Fórum",
       "url": "https://revistaforum.com.br/opiniao/musica-brasileira-se-despede-de-luiz-alves-o-contrabaixista-de-mais-de-140-albuns/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-27",
+      "title": "Afetos positivos e autoaceitação ajudaram a proteger a saúde mental na pandemia",
+      "summary": "Estudo da Universidade Católica de Brasília, com apoio da FAPDF, relacionou saúde mental a afetos positivos, florescimento, ressentimento e autoaceitação, e criou um inventário que avalia seis aspectos da orientação de vida.",
+      "source": "Agência Brasília",
+      "url": "https://agenciabrasilia.df.gov.br/w/pesquisa-apoiada-pela-fapdf-investiga-fatores-que-ajudam-a-preservar-a-saude-mental-em-momentos-de-crise"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-27",
+      "title": "Gilberto Gil e Os Gilsons tocam juntos no Réveillon Carneiros (PE)",
+      "summary": "O cantor dividiu o palco com o grupo formado por filho e netos num luau no fim da tarde de domingo (27), na festa de virada em Pernambuco.",
+      "source": "Alô Alô Bahia",
+      "url": "https://aloalobahia.com/noticias/2026/12/27/gilberto-gil-e-os-gilsons-se-apresentam-juntos-em-festa-de-reveillon-em-pernambuco"
     },
     {
       "cat": "violencia",
@@ -200,6 +344,14 @@
       "summary": "O Correio Braziliense relembra o ano na música, com os álbuns de Anitta, Pabllo Vittar, Jão e a estreia de Bia Soull, e mostra como o sertanejo dominou as paradas, com o TikTok servindo de termômetro dos sucessos.",
       "source": "Correio Braziliense",
       "url": "https://correiobraziliense.com.br/diversao-e-arte/2026/12/7557997-no-topo-das-paradas-relembre-o-que-fez-sucesso-na-musica-em-2026.html"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-26",
+      "title": "Caso Alice Victoria: terceira suspeita é presa no Rio",
+      "summary": "A DIG de Jundiaí, com apoio da PM do Rio, cumpriu a prisão temporária no dia de Natal; uma quarta investigada segue foragida, e a polícia apura possível ligação com um esquema de exploração sexual na região.",
+      "source": "Tribuna de Jundiaí",
+      "url": "https://tribunadejundiai.com.br/policia/morte-mulher-trans-terceira-suspeita-presa/"
     },
     {
       "cat": "psicologia",
@@ -2420,14 +2572,6 @@
     {
       "cat": "lgbt",
       "date": "2026-12-12",
-      "title": "Parada de Taguatinga sai às ruas sem a verba prometida pelo GDF",
-      "summary": "A segunda maior parada do DF foi mantida para domingo (13) mesmo sem os R$ 750 mil de emenda parlamentar que o governo distrital não liberou. A organização tratou a edição como resposta política à falta de repasse.",
-      "source": "Guia Gay Brasília",
-      "url": "https://www.guiagaybrasilia.com.br/noticias/cidadania/mesmo-sem-dinheiro-parada-de-taguatinga-2026-sai-neste-domingo-13"
-    },
-    {
-      "cat": "lgbt",
-      "date": "2026-12-12",
       "title": "Rio passa Nova York como destino LGBTQIAPN+ preferido para o Réveillon",
       "summary": "Relatório anual do aplicativo Grindr coloca o Rio, e a virada em Copacabana, à frente de Nova York, Bangcoc, Londres e Berlim. O Rock in Rio aparece entre os eventos que mais marcaram a comunidade em 2026.",
       "source": "O Tempo",
@@ -2944,14 +3088,6 @@
       "summary": "Reportagem da BBC, republicada pelo Estado de Minas, ouve famílias de jovens que dizem que o ChatGPT reforçou o uso de drogas e pensamentos suicidas, e médicos que lembram que a IA pode dar respostas convincentes, mas erradas, em momentos de crise. Em sofrimento emocional, a ajuda humana é o caminho: no Brasil, o CVV atende 24 horas pelo 188.",
       "source": "Estado de Minas / BBC",
       "url": "https://www.em.com.br/bem-viver/2026/12/7551391-como-mortes-de-jovens-por-overdose-e-suicidio-acendem-alerta-de-medicos-sobre-o-uso-de-ia.html"
-    },
-    {
-      "cat": "livros",
-      "date": "2026-12-09",
-      "title": "Antologia reúne 50 poetas em homenagem a Belchior",
-      "summary": "A coletânea “Alucinação Belchior – 50 poetas, 50 poemas, 50 anos”, da Editora Quelônio, celebra o meio século do disco clássico. Os lançamentos são em São Paulo, em 18/12, na Livraria Espelho, e no Rio, em 21/12, às 17h, na Livraria Folha Seca (Centro).",
-      "source": "PublishNews",
-      "url": "https://www.publishnews.com.br/materias/2026/12/09/50-poetas-antologia/"
     },
     {
       "cat": "livros",
@@ -4138,14 +4274,6 @@
       "url": "https://billboard.com.br/youtube-musicas-mais-vistas-brasil-2026"
     },
     {
-      "cat": "musica",
-      "date": "2026-12-02",
-      "title": "Cataguases encerra o ano com noite gratuita de MPB e blues",
-      "summary": "O projeto Cataguartes leva Thaylis Carneiro e a banda Calango Blues ao Anfiteatro Ivan Müller Botelho em 18 de dezembro, às 19h30.",
-      "source": "Zona da Mata Online",
-      "url": "https://www.zonadamataonline.com/post/cataguartes-encerra-2026-com-mostra-de-videoclipes-e-noite-de-mpb-e-blues-em-cataguases"
-    },
-    {
       "cat": "psicologia",
       "date": "2026-12-02",
       "title": "Depressão entre adolescentes nos EUA recua mais de 25% em três anos",
@@ -4440,22 +4568,6 @@
       "summary": "O medicamento, também indicado para diabetes tipo 2 e inflamação no fígado, foi publicado no Diário Oficial. A agência aprovou ainda uma liraglutida para diabetes tipo 2.",
       "source": "Agência Brasil",
       "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-aprova-primeira-caneta-de-semaglutida-sintetica-para-emagrecer"
-    },
-    {
-      "cat": "saude",
-      "date": "2026-11-29",
-      "title": "Política de saúde indígena passa a incluir cuidado em saúde mental",
-      "summary": "A política foi refeita junto aos conselhos indígenas e, pela primeira vez, contempla a saúde mental. A mesma edição destaca pesquisa sobre burnout: em muitas empresas, dois em cada três funcionários nem sabem que existe programa de saúde mental.",
-      "source": "Psinopse Semanal",
-      "url": "https://psinopse.substack.com/p/psinopse-semanal-saude-mental-9fe"
-    },
-    {
-      "cat": "saudegeral",
-      "date": "2026-11-29",
-      "title": "Estado do Rio passa de 20 mil casos de covid-19 em 2026",
-      "summary": "Até 27 de novembro foram 20.196 casos, 656 internações e 81 mortes no estado, com alta na última semana. A Secretaria de Saúde diz que a procura por leitos está estável e reforça a vacinação.",
-      "source": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/rio-de-janeiro-registra-mais-de-20-mil-casos-de-covid-19-em-2026"
     }
   ]
 }
