@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-31",
+      "title": "Psicanalista propõe olhar com carinho para os desejos de réveillon que não se cumpriram",
+      "summary": "Na coluna da Folha Vitória, Mariana Weigert Azevedo, psicóloga clínica e psicanalista, sugere que muito do que nos faz felizes hoje nasceu justamente dos pedidos que não deram certo. Ela observa que as listas de Ano-Novo quase nunca incluem o que já temos e queremos preservar.",
+      "source": "Folha Vitória",
+      "url": "https://www.folhavitoria.com.br/cotidiano/cuidado-com-o-que-voce-deseja/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-30",
+      "title": "Em Nova Iguaçu, Hospital da Posse abre 30 leitos extras e lota no mesmo dia",
+      "summary": "Com a emergência de Nilópolis fechada, a greve dos médicos das UPAs estaduais e o calor extremo, os leitos extras foram ocupados de imediato e as cinco UPAs municipais estão cheias. O prefeito Dudu Reina enviou ofício ao Governo do Estado alertando para o risco de colapso da urgência na Baixada Fluminense.",
+      "source": "Diário do Rio",
+      "url": "https://diariodorio.com/saude/2026/12/30/hospital-da-posse-abre-30-leitos-extras-fica-sem-vagas-e-dudu-reina-cobra-o-governo-do-estado.html"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-30",
+      "title": "Estado do Rio: Justiça manda as 27 UPAs estaduais manterem atendimento integral durante a greve",
+      "summary": "A pedido da Fundação Saúde, a Justiça do Trabalho determinou que os médicos, em greve desde 30 de novembro contra o corte no valor dos plantões, garantam o atendimento nas UPAs estaduais, sem dispensar pacientes sem avaliação médica.",
+      "source": "Agenda do Poder",
+      "url": "https://agendadopoder.com.br/justica-decide-que-27-upas-estaduais-do-rio-devem-garantir-atendimento-integral/"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-30",
+      "title": "Chatbot que concorda agrada mais, mas o que contesta faz pensar mais",
+      "summary": "Em estudo com 438 universitários dos EUA, publicado na Computers in Human Behavior, os participantes preferiram a IA que validava suas opiniões, mas a versão que os desafiava levou a textos mais longos e a mais sinais de raciocínio ativo. O chatbot padrão se comportou de forma tão validadora quanto o concordante.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/the-ai-chatbots-people-enjoy-most-are-the-ones-that-ask-the-least-of-their-brains-study-finds/"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-30",
+      "title": "Estado de Minas escolhe seis livros brasileiros que marcaram 2026",
+      "summary": "A lista reúne “Previsão do tempo para Doralice Antunes”, de Nara Vidal, “Ressalga”, de Bethânia Pires Amaro, “Sonhos da pessoa física”, de Odorico Leal, “O lado de lá”, de Paloma Vidal, além de um livro de poemas de Adriane Garcia e Thaís Guimarães e uma seleção de Domingos Caldas Barbosa.",
+      "source": "Estado de Minas",
+      "url": "https://www.em.com.br/pensar/2026/12/7561557-literatura-brasileira-em-2026-seis-livros-que-marcaram-o-ano.html"
+    },
     {
       "cat": "saudegeral",
       "date": "2026-12-30",
@@ -16,6 +56,70 @@
       "summary": "A nova Coordenação do Comércio Digital vai monitorar anúncios de medicamentos on-line e pedir a retirada dos irregulares, com apoio de automação e inteligência artificial. A medida vem em meio a alertas sobre tirzepatida vendida em redes sociais.",
       "source": "BNews",
       "url": "https://www.bnews.com.br/noticias/saude/anvisa-cria-area-para-combater-venda-irregular-de-medicamentos-na-internet.html"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-29",
+      "title": "Vínculos familiares ajudam crianças com TDAH a se recuperar do trauma de um terremoto",
+      "summary": "Pesquisa com 124 crianças e adolescentes com TDAH na Turquia, publicada no Journal of Attention Disorders, mostra que os sintomas de depressão, ansiedade e estresse pós-traumático diminuíram ao longo do primeiro ano. Quem tinha melhor funcionamento familiar se recuperou melhor, e o apego evitativo se associou a mais sintomas de TEPT.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/family-bonds-predict-how-children-with-adhd-recover-from-earthquake-trauma/"
+    },
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-29",
+      "title": "Psicanalista da APPOA defende uma clínica aberta às “frestas”",
+      "summary": "Na coluna da Associação Psicanalítica de Porto Alegre no Sul21, Priscilla Machado de Souza conta como as leituras de Paul Preciado e Camila Sosa Villada abriram brechas no seu pensamento e defende que a psicanálise se renova quando prioriza a escuta sobre a norma: para ela, anatomia não é destino.",
+      "source": "Sul21",
+      "url": "https://sul21.com.br/opiniao/2026/12/boas-frestas-coluna-da-appoa/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-29",
+      "title": "Anvisa manda recolher lote de água mineral Indaiá após detectar bactéria",
+      "summary": "O lote 260718 da água Indaiá sem gás, em garrafas de 500 ml, teve a venda e o consumo proibidos depois que o Lacen do Distrito Federal encontrou Pseudomonas aeruginosa em uma amostra. Quem tiver o produto não deve consumi-lo.",
+      "source": "Anvisa",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-recolhimento-de-lote-de-agua-indaia"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-29",
+      "title": "ONU alerta para aumento da perseguição a pessoas LGBTQIA+ no mundo",
+      "summary": "O alto comissário da ONU para os Direitos Humanos, Volker Türk, afirmou que ataques e campanhas de ódio seguem elevados e que 49% das organizações de defesa da comunidade em 94 países perderam mais da metade do financiamento. Ele cita prisões no Senegal e na Turquia e discursos de ódio em mais da metade das eleições de 2026.",
+      "source": "O Povo / Agência Brasil",
+      "url": "https://www.opovo.com.br/noticias/brasil/2026/12/29/onu-alerta-para-aumento-de-ataques-contra-pessoas-lgbtqia-no-mundo.html"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-29",
+      "title": "De Socorro Acioli a Ana Suy: cinco livros que marcaram 2026",
+      "summary": "A retrospectiva da jornalista Belita Lira inclui “Amar é inadiável”, de Socorro Acioli, “A palavra que resta”, de Stênio Gardel, “Canção para ninar menino grande”, de Conceição Evaristo, o suspense potiguar “Sina”, de Tony Lucas, e “A gente mira no amor e acerta na solidão”, da psicanalista Ana Suy.",
+      "source": "Agora RN",
+      "url": "https://agorarn.com.br/cultura/cinco-livros-marcaram-2026-belita-lira/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-29",
+      "title": "Retrospectiva: os lançamentos de destaque da música brasileira em 2026",
+      "summary": "O balanço do O Povo destaca o disco de Criolo, Amaro e Dino, vencedor do Grammy Latino, o segundo álbum de Juliana Linhares, o retorno de Pitty e de Flora Matos e o EP de dezembro dos Racionais MC's, entre outros.",
+      "source": "O Povo",
+      "url": "https://www.opovo.com.br/vidaearte/2026/12/29/musica-brasileira-relembre-os-lancamentos-de-destaque-em-2026.html"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-29",
+      "title": "TV Cultura recebe 2027 com especial de 23 artistas da nova música brasileira",
+      "summary": "O programa “O Novo Sempre Vem”, apresentado por João Marcello Bôscoli, vai ao ar à 0h de 1º de janeiro, até as 2h, com nomes como Josyara, Julia Mestre, Tuyo, Vanessa Moreno, Liège e Nina Maia.",
+      "source": "ABC do ABC",
+      "url": "https://abcdoabc.com.br/tv-cultura-exibe-especial-reveillon-23-artistas/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-29",
+      "title": "No Rio, calor leva idosos 80% mais às unidades de saúde",
+      "summary": "Entre 19 e 28 de dezembro, a rede municipal registrou 7.473 atendimentos por sintomas possivelmente ligados ao calor, com alta de 80% entre idosos e 77% entre crianças; a Zona Oeste concentra os casos. A prefeitura abriu 82 pontos de resfriamento.",
+      "source": "Correio da Manhã",
+      "url": "https://www.correiodamanha.com.br/rio-de-janeiro/2026/12/346686-rio-registra-quase-75-mil-atendimentos-ligados-ao-calor-e-procura-entre-idosos-sobe-80.html"
     },
     {
       "cat": "saude",
@@ -122,6 +226,38 @@
       "url": "https://www.sergipenewsoficial.com/noticia/censo-em-sergipe-revela-que-68-9-por-cento-dos-entrevistados-sofreram-violencia"
     },
     {
+      "cat": "violencia",
+      "date": "2026-12-28",
+      "title": "Em Goiânia, irmão e sobrinha são condenados por injúria homofóbica contra idoso",
+      "summary": "A Justiça condenou os dois a 2 anos e 4 meses e a 2 anos de reclusão, em regime aberto, convertidos em penas restritivas de direitos, além de R$ 20 mil de indenização. A juíza rejeitou o pedido de absolvição do Ministério Público; ainda cabe recurso.",
+      "source": "Mais Goiás",
+      "url": "https://www.maisgoias.com.br/cidades/goiania/bicha-velha-irmao-e-sobrinha-sao-condenados-por-injuria-homofobica-contra-idoso-em-goiania/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-28",
+      "title": "Diretor do Grupo Gay da Bahia projeta os próximos cinco anos dos direitos LGBT+",
+      "summary": "Em artigo, Marcelo Cerqueira lembra que só 6 dos 198 projetos federais pró-LGBT+ apresentados entre 2019 e 2025 foram aprovados e que a fatia de propostas contrárias no Congresso subiu para 61%. Para ele, 2027 a 2031 vão definir se as decisões do STF viram orçamento e política pública.",
+      "source": "BNews",
+      "url": "https://www.bnews.com.br/noticias/artigo/cinco-anos-em-que-os-direitos-lgbt-vao-trocar-de-bandeira-por-orcamento.html"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-28",
+      "title": "Zeca Veloso e Cristovão Bastos regravam “Todo Sentimento” na série “Leve Chico”",
+      "summary": "No quarto episódio da série do Canal Curta! dedicada à obra de Chico Buarque, Zeca canta, com Cristovão Bastos ao piano, a canção que os dois compositores lançaram em 1987. O single saiu pela Biscoito Fino, e as gravações da temporada viram um álbum digital.",
+      "source": "Folha de Pernambuco",
+      "url": "https://www.folhape.com.br/cultura/zeca-veloso-e-cristovao-bastos-renovam-a-delicadeza-de-todo/531921/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-28",
+      "title": "No Rio, Monobloco e Orquestra Petrobras fazem Baile Sinfônico no Réveillon de Copacabana",
+      "summary": "Regida por Felipe Prazeres, a apresentação com versões orquestrais de clássicos do Carnaval é às 20h do dia 31, no palco perto da Rua República do Peru; a noite segue com Gilsons, BK' e Beija-Flor de Nilópolis.",
+      "source": "Diário do Rio",
+      "url": "https://diariodorio.com/agenda/2026/12/28/monobloco-e-orquestra-petrobras-levam-baile-sinfonico-ao-reveillon-de-copacabana.html"
+    },
+    {
       "cat": "psicologia",
       "date": "2026-12-28",
       "title": "Redes sociais pesam mais no humor depois de dias ruins, mostra estudo com residentes",
@@ -224,6 +360,14 @@
       "summary": "Fundador do Som Imaginário, o músico de 82 anos tocou com Milton Nascimento, Tom Jobim, Elis Regina, Chico Buarque, Gal Costa e Maria Bethânia; ele estava internado no Rio desde 15 de dezembro, após um AVC.",
       "source": "Revista Fórum",
       "url": "https://revistaforum.com.br/opiniao/musica-brasileira-se-despede-de-luiz-alves-o-contrabaixista-de-mais-de-140-albuns/"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-27",
+      "title": "AgSUS seleciona psicólogos em Roraima com salário de R$ 7.500",
+      "summary": "A seleção da Agência Brasileira de Apoio à Gestão do SUS, pelo Cebraspe, forma cadastro de reserva para psicólogo em Boa Vista e Pacaraima, sem prova. Inscrições pela internet de 30 de dezembro a 8 de janeiro de 2027, até as 18h.",
+      "source": "Folha BV",
+      "url": "https://www.folhabv.com.br/concursos-e-emprego/agsus-oferece-vagas-em-roraima-com-salarios-de-ate-r-173-mil-inscricoes-comecam-dia-30/"
     },
     {
       "cat": "psicologia",
@@ -346,6 +490,14 @@
       "url": "https://correiobraziliense.com.br/diversao-e-arte/2026/12/7557997-no-topo-das-paradas-relembre-o-que-fez-sucesso-na-musica-em-2026.html"
     },
     {
+      "cat": "saude",
+      "date": "2026-12-26",
+      "title": "Psiquiatra da UnB explica como o calor extremo e a crise climática afetam a saúde mental",
+      "summary": "Helena Moura diz que a ecoansiedade é uma reação esperada, não um diagnóstico, mas que pessoas com transtornos mentais sofrem mais nas ondas de calor, inclusive porque alguns remédios dificultam a regulação da temperatura. Ela defende cuidado em saúde mental após desastres e políticas de prevenção.",
+      "source": "Correio Braziliense",
+      "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559399-como-as-mudancas-climaticas-afetam-a-saude-mental-psiquiatra-explica.html"
+    },
+    {
       "cat": "violencia",
       "date": "2026-12-26",
       "title": "Caso Alice Victoria: terceira suspeita é presa no Rio",
@@ -450,6 +602,14 @@
       "url": "https://www.correiobraziliense.com.br/ciencia-e-saude/2026/12/7551669-desigualdade-social-deixa-marcas-no-cerebro-desde-a-primeira-infancia.html"
     },
     {
+      "cat": "psicanalise",
+      "date": "2026-12-25",
+      "title": "Psicanalista Thais Basile fala das marcas que a família deixa",
+      "summary": "Em entrevista ao O Hoje, a psicanalista de formação winnicottiana discute como dinâmicas familiares disfuncionais atravessam gerações e moldam a forma como criamos os filhos, com atenção à sobrecarga de cuidado imposta às mulheres.",
+      "source": "O Hoje",
+      "url": "https://ohoje.com/coluna/atravessando-o-deserto-emocional-as-marcas-que-a-familia-deixa/"
+    },
+    {
       "cat": "livros",
       "date": "2026-12-25",
       "title": "Mercado editorial cresce 12,6% em 2026 e ficção puxa as vendas",
@@ -520,6 +680,14 @@
       "summary": "Em Salvador, o Pôr do Som, no Farol da Barra, recebe Liniker em 1º/1. Maria Bethânia e O Grande Encontro (Alceu Valença, Elba Ramalho e Geraldo Azevedo) se apresentam no Festival de Verão, em 23 e 24/1, na Arena Festival.",
       "source": "Alô Alô Bahia",
       "url": "https://aloalobahia.com/noticias/2026/12/25/por-do-som-festival-de-verao-e-afropunk-em-2027-veja-calendario-de-festivais-no-brasil/"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-24",
+      "title": "Concurso unificado de prefeituras do Piauí tem dezenas de vagas para psicólogo",
+      "summary": "Os editais do SimPiauí, com provas pela Copese/UFPI, oferecem vagas de psicólogo em cidades como Campo Maior (3, R$ 3.548,28), Francinópolis (4, R$ 3.818,80), Júlio Borges (3, R$ 4.224,24) e Luzilândia (5, R$ 2.716,02). Inscrições de 6 a 30 de janeiro de 2027; prova em 18 de abril.",
+      "source": "Ache Concursos",
+      "url": "https://www.acheconcursos.com.br/concursos-piaui/concurso-unificado-cnu-do-piaui-2027-e-aberto-veja-cargos-e-vagas-95612"
     },
     {
       "cat": "musica",
@@ -1108,14 +1276,6 @@
     {
       "cat": "lgbt",
       "date": "2026-12-21",
-      "title": "Em Santos, Coletivo Marsha faz Natal comunitário LGBTQIA+",
-      "summary": "A terceira edição tem ceia para cerca de 100 pessoas, programação cultural e entrega de presentes na quarta, 23 de dezembro, às 19h, no CAIS Escola Cultural (Rua Braz Cubas, 240); o evento aceita doações.",
-      "source": "BS9",
-      "url": "https://www.bs9.com.br/variedades/2026/12/21/coletivo-marsha-realiza-natal-comunitario-lgbtqia.html"
-    },
-    {
-      "cat": "lgbt",
-      "date": "2026-12-21",
       "title": "Retrospectiva 2026 relembra os marcos LGBT+ do ano",
       "summary": "O A Capa repassa a 30ª Parada de São Paulo, os 15 anos da decisão do STF sobre a união homoafetiva e projetos em tramitação na Câmara, além de retrocessos no exterior.",
       "source": "A Capa",
@@ -1128,14 +1288,6 @@
       "summary": "A gravação inédita do clássico de Roberto e Erasmo Carlos, feita em 2013, chega às plataformas à meia-noite de 24 para 25 de dezembro, com apoio do Rei.",
       "source": "Billboard Brasil",
       "url": "https://billboard.com.br/seu-jorge-lanca-as-curvas-da-estrada-de-santos/"
-    },
-    {
-      "cat": "musica",
-      "date": "2026-12-21",
-      "title": "Especial de Roberto Carlos vai ao ar nesta quarta (23) na Globo",
-      "summary": "“Roberto Carlos – Saber Viver”, gravado na Farmasi Arena, no Rio, tem Iza, Daniel e Alexandre Pires como convidados e vai ao ar às 22h40 de 23 de dezembro.",
-      "source": "Viva",
-      "url": "https://viva.com.br/cultura-e-lazer/quando-passa-o-especial-do-roberto-carlos-na-televisao-veja-dia-e-horario.html"
     },
     {
       "cat": "pratica",
@@ -4552,22 +4704,6 @@
       "summary": "A cantora foi anunciada como destaque da Estação Primeira de Mangueira, cujo samba-enredo, 'Oyá Por Nós', homenageia a orixá Oyá.",
       "source": "Blog do Arcanjo",
       "url": "https://www.blogdoarcanjo.com/2026/12/01/liniker-e-anunciada-destaque-da-mangueira/"
-    },
-    {
-      "cat": "livros",
-      "date": "2026-11-30",
-      "title": "Quatro Cinco Um elege 'Os imortais', de Paulliny Tort, o melhor romance brasileiro de 2026",
-      "summary": "Na votação anual com mais de cem colaboradores da revista, o livro da Fósforo liderou a literatura brasileira; 'Embora', de Paulo Henriques Britto, venceu em poesia, e 'Histórias de índio', de Daniel Munduruku, no infantojuvenil.",
-      "source": "Quatro Cinco Um",
-      "url": "https://quatrocincoum.com.br/noticias/os-melhores-livros-de-2026/os-melhores-livros-de-2026/"
-    },
-    {
-      "cat": "saudegeral",
-      "date": "2026-11-30",
-      "title": "Anvisa registra a primeira caneta de semaglutida sintética para emagrecimento",
-      "summary": "O medicamento, também indicado para diabetes tipo 2 e inflamação no fígado, foi publicado no Diário Oficial. A agência aprovou ainda uma liraglutida para diabetes tipo 2.",
-      "source": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-aprova-primeira-caneta-de-semaglutida-sintetica-para-emagrecer"
     }
   ]
 }
