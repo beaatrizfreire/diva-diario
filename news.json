@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
+    {
+      "cat": "saude",
+      "date": "2027-01-01",
+      "title": "Janeiro Branco começa: mês é dedicado ao cuidado com a saúde mental",
+      "summary": "A campanha nacional, lei federal desde 2023, convida a falar de emoções, prevenir o adoecimento psíquico e cuidar do bem-estar no trabalho. Na rede pública, a porta de entrada são as UBS e os CAPS, além das clínicas-escola de psicologia e do CVV (188, 24 horas).",
+      "source": "Sergipe News",
+      "url": "https://www.sergipenewsoficial.com/noticia/janeiro-branco-promove-conscientizacao-sobre-a-importancia-dos-cuidados-com-a-saude-mental"
+    },
+    {
+      "cat": "musica",
+      "date": "2027-01-01",
+      "title": "Djavan conduz a virada em Copacabana; Martinho e Mart'nália cantam em Fortaleza",
+      "summary": "No Rio, Djavan comandou a contagem regressiva ao lado de Xande de Pilares, Revelação, Ferrugem e da Viradouro; na Paulista, a virada foi com Péricles. Em Fortaleza, a Praia de Iracema teve Martinho da Vila, Mart'nália e Diogo Nogueira.",
+      "source": "NSC Total",
+      "url": "https://www.nsctotal.com.br/cotidiano/com-show-de-luzes-no-ceu-e-praias-lotadas-veja-como-foi-o-reveillon-2027-pelo-brasil"
+    },
+    {
+      "cat": "psicologia",
+      "date": "2026-12-31",
+      "title": "Na ansiedade social, a expectativa de ameaça persiste mesmo depois que o perigo passa",
+      "summary": "Em experimento da Universidade de Reading com 88 jovens adultos, quem tinha mais ansiedade social continuou evitando um estímulo antes ameaçador e esperando dano por mais tempo. Uma instrução inspirada na terapia de exposição reduziu um pouco a evitação, mas não mudou a crença de ameaça, o que sugere que só diminuir a esquiva pode não bastar.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/socially-anxious-people-keep-bracing-for-a-threat-long-after-its-gone-study-finds/"
+    },
+    {
+      "cat": "psicanalise",
+      "date": "2026-12-31",
+      "title": "Observatório Psicanalítico da Febrapsi fecha o ano com edição sobre IA, racismo e esperança",
+      "summary": "A edição 80 do Sódepois reúne ensaios sobre o que nos torna humanos diante da inteligência artificial, o racismo nas instituições psicanalíticas brasileiras, a redução da maioridade penal e a aporofobia. O editorial termina defendendo que a esperança exige compromisso com o cuidado.",
+      "source": "Observatório Psicanalítico (Febrapsi)",
+      "url": "https://observatoriopsicanalitico.substack.com/p/sodepois-80-dezembro2026-editorial"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2026-12-31",
+      "title": "Retrospectiva: as conquistas LGBT+ de 2026, do Congresso ao STF",
+      "summary": "O número de parlamentares LGBTQIAPN+ eleitos quase dobrou, de 18 para 35, e o TSE passou a registrar orientação sexual e identidade de gênero das candidaturas. O STF derrubou leis do Espírito Santo e do Maranhão que vetavam atividades escolares sobre gênero, e a Política Nacional LGBTQIA+ entrou em fase de implantação.",
+      "source": "Observatório G",
+      "url": "https://observatoriog.com.br/noticia/do-congresso-ao-stf-as-conquistas-lgbt-que-marcaram-o-brasil-em-2026"
+    },
+    {
+      "cat": "livros",
+      "date": "2026-12-31",
+      "title": "Livro de desafios para tirar crianças das telas foi o mais vendido do Brasil em 2026",
+      "summary": "“Eu Duvido Você Terminar Este Livro”, da youtuber Giuliana Mafra, passou de 100 mil exemplares, segundo a BookInfo. A autora, que tem público majoritariamente infantojuvenil, escreveu a obra com apoio de pedagogos, propondo atividades longe do celular.",
+      "source": "Diário do Grande ABC",
+      "url": "https://dgabc.com.br/Noticia/4377254/quem-e-giuliana-mafra-autora-do-livro-mais-vendido-do-brasil-em-2026"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-31",
+      "title": "Cinco leis de saúde entram em vigor em 2027 e ampliam direitos no SUS",
+      "summary": "Entre elas estão a avaliação médica anual completa para mulheres e protocolos para urgências cardiovasculares com trombolíticos nas UPAs (ambas a partir de março), ajuda de custo para quem precisa se tratar em outra cidade (abril) e o monitoramento em tempo real dos estoques de remédios da rede pública (junho).",
+      "source": "Metro1",
+      "url": "https://www.metro1.com.br/noticias/saude/193648,cinco-novas-leis-da-saude-passam-a-valer-em-2027-e-ampliam-direitos-dos-usuarios-do-sus"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-31",
+      "title": "Anvisa libera detergentes e desinfetantes Ypê fabricados a partir de 2025",
+      "summary": "Após testes satisfatórios apresentados pela fabricante, a restrição sanitária passa a valer só para lotes produzidos até 31 de dezembro de 2024. A orientação é conferir o lote e a data de fabricação na embalagem; produtos para roupas não estão incluídos na liberação.",
+      "source": "Tribuna do Sertão",
+      "url": "https://www.tribunadosertao.com.br/vida-e-saude/2026/12/31/1056952-anvisa-libera-detergentes-e-desinfetantes-ype-fabricados-a-partir-de-janeiro-de-2025"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-31",
+      "title": "Billboard Brasil indica 20 lançamentos brasileiros para ouvir antes de virar o ano",
+      "summary": "A lista inclui “Améfrica”, de Bia Ferreira, cantado em quatro idiomas, “Dissolução”, terceiro álbum de Bebé, agora também produtora, e “Árida”, de Héloa, que mistura forró, rap e eletrônica. CARU antecipa o single que dá nome a seu disco de estreia, previsto para março.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/musica-brasileira-20-lancamentos-2026/"
+    },
     {
       "cat": "psicanalise",
       "date": "2026-12-31",
@@ -8,6 +80,38 @@
       "summary": "Na coluna da Folha Vitória, Mariana Weigert Azevedo, psicóloga clínica e psicanalista, sugere que muito do que nos faz felizes hoje nasceu justamente dos pedidos que não deram certo. Ela observa que as listas de Ano-Novo quase nunca incluem o que já temos e queremos preservar.",
       "source": "Folha Vitória",
       "url": "https://www.folhavitoria.com.br/cotidiano/cuidado-com-o-que-voce-deseja/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-30",
+      "title": "No Rio, Justiça obriga a prefeitura a dar água grátis em todos os polos do Réveillon",
+      "summary": "A liminar, pedida pela Defensoria Pública por causa da onda de calor, exigiu pontos de hidratação gratuitos e sinalizados, separados dos postos médicos, da chegada do público até a dispersão. O descumprimento poderia render multas de até R$ 4 milhões.",
+      "source": "ABIH-RJ",
+      "url": "https://abihrj.com.br/noticias/rio-reveillon-2027-justica-agua-gratis-todos-os-polos-30-12-2026"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-30",
+      "title": "No Rio, calor extremo soma quase 10 mil atendimentos de saúde em dez dias",
+      "summary": "De 19 a 29 de dezembro, foram 7.873 atendimentos ligados ao calor na rede de urgência e 2.085 em clínicas da família, sobretudo por tontura, fraqueza e desmaios, além de 307 casos de insolação. A rede da capital e da região metropolitana será reforçada com insumos e kits de hidratação.",
+      "source": "Revista Cenarium / Agência Brasil",
+      "url": "https://revistacenarium.com.br/calor-extremo-no-rio-provoca-quase-10-mil-atendimentos-antes-do-reveillon/"
+    },
+    {
+      "cat": "pratica",
+      "date": "2026-12-30",
+      "title": "IPAJM (ES) abre concurso com vaga de psicólogo previdenciário e salário de R$ 8.151,60",
+      "summary": "Há 1 vaga de 40 horas semanais, mais cadastro de reserva, com auxílio-alimentação de R$ 800. Inscrições de 30 de dezembro a 27 de janeiro de 2027 (até 17h), pela Fundatec, com taxa de R$ 82,21; isenção pode ser pedida em 4 e 5 de janeiro.",
+      "source": "PCI Concursos",
+      "url": "https://www.pciconcursos.com.br/noticias/ipajm-es-abre-concurso-publico-com-vagas-de-nivel-superior-e-ganhos-acima-de-8-mil"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-30",
+      "title": "Morre Pedro Osmar, fundador do Jaguaribe Carne, aos 72 anos",
+      "summary": "Músico, poeta e artista plástico de João Pessoa, ele criou em 1974, com o irmão Paulo Ró, o grupo que misturou ritmos nordestinos e som experimental como resistência à ditadura. Suas canções foram gravadas por nomes como Elba Ramalho, Amelinha e Lenine.",
+      "source": "Folha de Pernambuco",
+      "url": "https://www.folhape.com.br/cultura/morre-o-musico-poeta-e-artista-plastico-paraibano-pedro-osmar-aos-72/532254/"
     },
     {
       "cat": "saudegeral",
@@ -680,6 +784,14 @@
       "summary": "Em Salvador, o Pôr do Som, no Farol da Barra, recebe Liniker em 1º/1. Maria Bethânia e O Grande Encontro (Alceu Valença, Elba Ramalho e Geraldo Azevedo) se apresentam no Festival de Verão, em 23 e 24/1, na Arena Festival.",
       "source": "Alô Alô Bahia",
       "url": "https://aloalobahia.com/noticias/2026/12/25/por-do-som-festival-de-verao-e-afropunk-em-2027-veja-calendario-de-festivais-no-brasil/"
+    },
+    {
+      "cat": "violencia",
+      "date": "2026-12-24",
+      "title": "No Paraná, mulher é indiciada por homofobia contra o próprio irmão",
+      "summary": "A Polícia Civil de Rio Azul concluiu que ela ofendeu e intimidou o irmão, que é gay, em mensagens durante uma briga sobre os cuidados com o pai idoso. O inquérito, aberto a partir de boletim de ocorrência da vítima, foi enviado ao Ministério Público, que decidirá se oferece denúncia.",
+      "source": "FolhaMax",
+      "url": "https://www.folhamax.com/mundo/policia-indicia-mulher-por-homofobia-contra-o-proprio-irmao/588287"
     },
     {
       "cat": "pratica",
@@ -4536,174 +4648,6 @@
       "summary": "A cerimônia foi na Maternidade Escola da UFRJ, em Laranjeiras, no Rio, onde Bituca nasceu em 1942.",
       "source": "MidiaNews (CNN Brasil)",
       "url": "https://midianews.com.br/variedades/milton-nascimento-recebe-titulo-de-doutor-honoris-causa-pela-ufrj/535602"
-    },
-    {
-      "cat": "psicanalise",
-      "date": "2026-12-01",
-      "title": "Livro narra clínica psicanalítica voluntária com pessoas que vivem com HIV",
-      "summary": "O psicanalista e professor da Uneb Nilton Milanez reúne experiências de atendimento na Instituição Beneficente Conceição Macêdo, em Salvador, com foco no acolhimento e no combate ao preconceito.",
-      "source": "Agência de Notícias das Favelas",
-      "url": "https://www.anf.org.br/livro-aborda-acolhimento-psicologico-e-combate-ao-preconceito-contra-pessoas-que-vivem-com-hiv/"
-    },
-    {
-      "cat": "psicologia",
-      "date": "2026-12-01",
-      "title": "Interfaces cérebro-máquina podem revelar consciência e devolver a comunicação",
-      "summary": "Na Conferência Fapesp, o neuropsicólogo Óscar Gonçalves mostrou como a tecnologia ajuda pacientes com lesões graves, mas lembrou que até um terço das pessoas saudáveis tem dificuldade em usá-la.",
-      "source": "Agência Fapesp",
-      "url": "https://agencia.fapesp.br/interfaces-cerebro-maquina-abrem-caminho-para-devolver-comunicacao-a-pacientes-com-lesoes-cerebrais/59717"
-    },
-    {
-      "cat": "saude",
-      "date": "2026-12-01",
-      "title": "Após proibição das bets, 97% dos apostadores reduziram ou pararam",
-      "summary": "Pesquisa da Unicamp acompanhou 1.500 apostadores: 52,9% pararam, mas quase metade ainda conseguiu apostar. Antes da proibição, 81% tinham dívidas.",
-      "source": "O Tempo / Folhapress",
-      "url": "https://www.otempo.com.br/brasil/2026/12/1/pesquisa-aponta-que-97-dos-apostadores-reduziram-ou-abandonaram-jogos-apos-veto-as-bets"
-    },
-    {
-      "cat": "saudegeral",
-      "date": "2026-12-01",
-      "title": "Pela primeira vez em 40 anos, HIV, aids e mortes caem juntos no Brasil",
-      "summary": "O Boletim Epidemiológico 2026 mostra queda de casos de HIV e aids em 2025; a mortalidade caiu 35% em dez anos e o número de usuários de PrEP mais que triplicou desde 2022.",
-      "source": "Ministério da Saúde",
-      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/pela-primeira-vez-em-40-anos-brasil-registra-queda-em-infeccoes-pelo-hiv-casos-de-aids-e-mortalidade"
-    },
-    {
-      "cat": "saudegeral",
-      "date": "2026-12-01",
-      "title": "Sistema da Fiocruz vai alertar aldeias sobre fumaça e poluição",
-      "summary": "O AlertAr Saúde Indígena prevê com até 120 horas de antecedência a piora do ar em terras indígenas, para que os serviços de saúde se preparem.",
-      "source": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sistema-passa-a-monitorar-fumaca-e-poluicao-em-terras-indigenas"
-    },
-    {
-      "cat": "saudegeral",
-      "date": "2026-12-01",
-      "title": "Estado do Rio: médicos das UPAs estaduais terão corte no plantão",
-      "summary": "Segundo o sindicato, o plantão de 12 horas dos médicos PJ da Fundação Saúde cai de R$ 1.100 para R$ 900, inclusive em UPAs da Baixada Fluminense.",
-      "source": "Brasil em Folhas",
-      "url": "https://brasilemfolhas.com.br/2026/12/medicos-de-upas-estaduais-do-rio-tem-reducao-salarial/"
-    },
-    {
-      "cat": "violencia",
-      "date": "2026-12-01",
-      "title": "MPF abre inquérito sobre falas homofóbicas de ator em “A Fazenda”",
-      "summary": "A Procuradoria Federal dos Direitos do Cidadão apura, após denúncias de telespectadores, condutas de Sérgio Hondjakoff no reality, incluindo homofobia e racismo.",
-      "source": "Gay1",
-      "url": "https://gay1.com.br/2026/12/mpf-abre-inquerito-contra-sergio-hondjakoff-apos-acusacoes-de-homofobia-e-assedio-em-a-fazenda-18.html"
-    },
-    {
-      "cat": "saude",
-      "date": "2026-12-01",
-      "title": "Carambeí (PR) recebe R$ 2,59 milhões do Novo PAC para construir CAPS",
-      "summary": "O repasse federal vai bancar uma unidade CAPS I e ampliar o atendimento especializado em saúde mental no município.",
-      "source": "BNT Online",
-      "url": "https://bntonline.com.br/carambei-recebe-r-259-milhoes-para-construcao-de-novo-caps"
-    },
-    {
-      "cat": "pratica",
-      "date": "2026-12-01",
-      "title": "CNPJ para pessoa física: o que muda para psicólogas autônomas",
-      "summary": "Desde 30 de novembro a Receita Federal abriu a nova inscrição ligada à Reforma Tributária, que pode alcançar profissionais liberais. O CFP explica que ela não transforma ninguém em empresa nem substitui o registro de pessoa jurídica no CRP.",
-      "source": "Conselho Federal de Psicologia",
-      "url": "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas/"
-    },
-    {
-      "cat": "livros",
-      "date": "2026-12-01",
-      "title": "Ilana Casoy lança “Rugai por nós” pela DarkSide; dezembro também tem Freida McFadden",
-      "summary": "O livro da autora brasileira de true crime chega em 18/12, mesmo dia de “O presente”, novo suspense natalino de Freida McFadden pela Record.",
-      "source": "Idris Brasil",
-      "url": "https://idris.com.br/blog/2026/12/01/lancamentos-literarios-dezembro-de-2026/"
-    },
-    {
-      "cat": "saude",
-      "date": "2026-12-01",
-      "title": "Estigma contra pessoas com HIV persiste e afeta a saúde mental",
-      "summary": "O Índice de Estigma 2025, do UNAIDS Brasil, ouviu 1.275 pessoas em sete capitais: mais da metade já sofreu discriminação pelo diagnóstico, e muitas relatam sintomas de ansiedade e depressão depois dele. O medo do julgamento também afasta parte delas da testagem e dos serviços de saúde.",
-      "source": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/preconceito-contra-pessoas-com-hiv-persiste-no-brasil-diz-pesquisa"
-    },
-    {
-      "cat": "psicologia",
-      "date": "2026-12-01",
-      "title": "Por que tanta gente adia a hora de dormir mesmo cansada",
-      "summary": "A chamada procrastinação do sono aparece ligada ao estresse do dia, à sensação de que a noite é o único tempo livre e ao uso de telas na cama; a matéria retoma pesquisa da Universidade de Utrecht que associou menor autorregulação a dormir mais tarde.",
-      "source": "Brasil 247",
-      "url": "https://www.brasil247.com/tendencias/2026/12/01/psicologos-explicam-por-que-tantas-pessoas-adiam-a-hora-de-dormir-mesmo-sentindo-cansaco"
-    },
-    {
-      "cat": "livros",
-      "date": "2026-12-01",
-      "title": "Bienal do Livro de Pernambuco anuncia tema e datas de 2027",
-      "summary": "Com o tema “Os nossos caminhos de utopia — entre Taperoá e Macondo”, voltado à América Latina, a Bienal acontece de 1º a 10 de outubro de 2027 no Centro de Convenções, em Olinda.",
-      "source": "PublishNews",
-      "url": "https://www.publishnews.com.br/materias/2026/12/01/bienal-do-livro-de-pernambuco-2027/"
-    },
-    {
-      "cat": "livros",
-      "date": "2026-12-01",
-      "title": "Brasil é o mercado de audiolivros que mais cresce no mundo, diz Audible",
-      "summary": "Segundo a retrospectiva anual da plataforma, as horas ouvidas no país subiram 78% em 2026, o maior crescimento global, embora EUA, Alemanha e Reino Unido ainda liderem em volume.",
-      "source": "PublishNews",
-      "url": "https://www.publishnews.com.br/materias/2026/12/01/audiolivros-no-brasil-2026/"
-    },
-    {
-      "cat": "musica",
-      "date": "2026-12-01",
-      "title": "Canção “Doze” homenageia Ná Ozzetti e Suzana Salles",
-      "summary": "Single de Marina Melo e Marcelo Segreto, com participação de Luiz Tatit e Zélia Duncan e cordas do Quarteto Risco, celebra as duas vozes da Vanguarda Paulista, que fazem aniversário em 12 de dezembro.",
-      "source": "Billboard Brasil",
-      "url": "https://billboard.com.br/vanguarda-paulista-doze-na-ozzetti-suzana-salles/"
-    },
-    {
-      "cat": "saudegeral",
-      "date": "2026-12-01",
-      "title": "Nova lei cria campanha nacional permanente de prevenção ao engasgo",
-      "summary": "A campanha Recrutando Anjos começa a valer em 180 dias, com ações educativas em escolas, unidades de saúde e no pré-natal. Bares e restaurantes terão de afixar cartazes ensinando a desengasgar.",
-      "source": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-tera-campanha-permanente-para-prevenir-casos-de-engasgo"
-    },
-    {
-      "cat": "saudegeral",
-      "date": "2026-12-01",
-      "title": "Em Duque de Caxias, armadilhas ajudam a vigiar o mosquito da dengue",
-      "summary": "A prefeitura está levando ovitrampas a Cidade dos Meninos, Bar dos Cavaleiros, Parque Duque e Olavo Bilac para monitorar o Aedes aegypti, mas lembra que eliminar água parada continua essencial; o Disque Dengue atende no WhatsApp (21) 2342-1810.",
-      "source": "Site da Baixada",
-      "url": "https://sitedabaixada.com.br/saude/2026/12/01/duque-de-caxias-instala-armadilhas-para-monitoramento-do-mosquito-aedes-aegypti/"
-    },
-    {
-      "cat": "saudegeral",
-      "date": "2026-12-01",
-      "title": "Conitec recomenda não incluir no SUS o injetável que previne o HIV",
-      "summary": "Por 10 votos a 3, a comissão foi contra incorporar o cabotegravir, citando o preço e o impacto no orçamento; a decisão final cabe ao Ministério da Saúde, que ainda pode renegociar com o fabricante.",
-      "source": "TV Sim Brasil",
-      "url": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/01/conitec-recomenda-nao-incorporar-cabotegravir-sus"
-    },
-    {
-      "cat": "psicanalise",
-      "date": "2026-12-01",
-      "title": "Febrapsi lança site do 31º Congresso Brasileiro de Psicanálise",
-      "summary": "O congresso será de 20 a 23 de outubro de 2027, em Recife, com o tema “O futuro da nossa ilusão”, nos 100 anos de “O futuro de uma ilusão”, de Freud; inscrições e hospedagem já estão no site.",
-      "source": "Febrapsi",
-      "url": "https://febrapsi.org/publicacoes/noticias/febrapsi-lanca-o-site-oficial-do-31o-congresso-brasileiro-de-psicanalise/"
-    },
-    {
-      "cat": "musica",
-      "date": "2026-12-01",
-      "title": "Augusta Barna lança “O Dia do Peso Pesado”, disco teatral entre MPB, rock e blues",
-      "summary": "A primeira parte do terceiro álbum da mineira sai nesta sexta (4); o show de lançamento é em 20 de dezembro, às 19h, no Sesc Palladium, em Belo Horizonte.",
-      "source": "O Tempo",
-      "url": "https://www.otempo.com.br/entretenimento/2026/12/1/augusta-barna-lanca-o-dia-do-peso-pesado-em-novo-disco-mineira-assume-teatralidade-como-metodo"
-    },
-    {
-      "cat": "musica",
-      "date": "2026-12-01",
-      "title": "Liniker será destaque da Mangueira no Carnaval 2027",
-      "summary": "A cantora foi anunciada como destaque da Estação Primeira de Mangueira, cujo samba-enredo, 'Oyá Por Nós', homenageia a orixá Oyá.",
-      "source": "Blog do Arcanjo",
-      "url": "https://www.blogdoarcanjo.com/2026/12/01/liniker-e-anunciada-destaque-da-mangueira/"
     }
   ]
 }
