@@ -1,6 +1,14 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
+    {
+      "cat": "saudegeral",
+      "date": "2027-01-02",
+      "title": "SUS retoma a vacina da dengue do Butantan em três cidades-piloto",
+      "summary": "O Ministério da Saúde volta a aplicar a dose única da Butantan-DV a partir de 17 de janeiro em Maranguape (CE) e Nova Lima (MG), e no dia 18 em Botucatu (SP), para pessoas de 15 a 59 anos. A vacinação estava suspensa desde junho de 2026 por eventos adversos graves, cuja investigação ainda não terminou; a ampliação para o resto do país não tem data.",
+      "source": "TV Sim Brasil",
+      "url": "https://tvsimbrasil.com.br/brasil/saude/noticia/2027/01/02/sus-retoma-vacina-dengue-butantan-sem-concluir-inquerito"
+    },
     {
       "cat": "saude",
       "date": "2027-01-01",
@@ -16,6 +24,38 @@
       "summary": "No Rio, Djavan comandou a contagem regressiva ao lado de Xande de Pilares, Revelação, Ferrugem e da Viradouro; na Paulista, a virada foi com Péricles. Em Fortaleza, a Praia de Iracema teve Martinho da Vila, Mart'nália e Diogo Nogueira.",
       "source": "NSC Total",
       "url": "https://www.nsctotal.com.br/cotidiano/com-show-de-luzes-no-ceu-e-praias-lotadas-veja-como-foi-o-reveillon-2027-pelo-brasil"
+    },
+    {
+      "cat": "saude",
+      "date": "2027-01-01",
+      "title": "Ressaca emocional do fim de ano também pede cuidado, alerta CAPS AD",
+      "summary": "Em Porto Velho, o diretor do CAPS Álcool e Drogas lembra que excessos de bebida, calor e o desgaste emocional das festas se somam, e explica como diferenciar ressaca de intoxicação alcoólica. Em sinais de emergência, a orientação é chamar o Samu (192); UPAs e CAPS AD seguem como portas de atendimento.",
+      "source": "Rondoniaovivo",
+      "url": "https://rondoniaovivo.com/noticia/geral/2027/01/01/com-moderacao-ressaca-fisica-e-emocional-marca-o-fim-de-ano-e-exige-atencao-a-saude.html"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2027-01-01",
+      "title": "No Rio, postos médicos de Copacabana atendem 679 pessoas na virada",
+      "summary": "Os quatro postos da Secretaria Municipal de Saúde funcionaram das 17h30 do dia 31 às 5h do dia 1º; a maioria dos casos foi leve, como mal-estar, quedas e cortes, muitos ligados ao excesso de álcool. Outros 89 pacientes foram levados a hospitais da rede municipal.",
+      "source": "eJornais (com informações da Prefeitura do Rio)",
+      "url": "https://ejornais.com.br/index.php/2027/01/01/secretaria-de-saude-atende-679-pessoas-nos-postos-em-copacabana-prefeitura-da-cidade-do-rio-de-janeiro/"
+    },
+    {
+      "cat": "lgbt",
+      "date": "2027-01-01",
+      "title": "O que muda em 2027 para a população LGBTQIA+, da licença-paternidade aos planos de saúde",
+      "summary": "A licença-paternidade passa a dez dias, inclusive em adoções, e em adoções por dois pais um deles tem licença-maternidade. O texto também lembra que plataformas podem ser responsabilizadas por falhas que deixem circular crimes como a homofobia e que o STJ mandou planos cobrirem a feminização facial na afirmação de gênero, dentro de critérios.",
+      "source": "JM Online",
+      "url": "https://www.jmonline.com.br/geral/veja-mudancas-juridicas-previstas-para-2027-que-podem-impactar-a-comunidade-lgbtqia-1.698214"
+    },
+    {
+      "cat": "psicanalise",
+      "date": "2027-01-01",
+      "title": "Psicanalista sugere trocar metas rígidas por presença na vida em 2027",
+      "summary": "Em reportagem da Folha de Londrina, o psicanalista Sylvio Schreiner e a psicóloga Deborah Dubner propõem não se tornar refém do calendário: menos performance e mais autenticidade, autocompaixão e metas revistas ao longo do caminho, já que é possível recomeçar em qualquer dia.",
+      "source": "Folha de Londrina",
+      "url": "https://www.folhadelondrina.com.br/reportagem/meta-para-2027-aprecie-a-vida-enquanto-ela-acontece-3330745e.html"
     },
     {
       "cat": "psicologia",
@@ -330,6 +370,14 @@
       "url": "https://www.sergipenewsoficial.com/noticia/censo-em-sergipe-revela-que-68-9-por-cento-dos-entrevistados-sofreram-violencia"
     },
     {
+      "cat": "livros",
+      "date": "2026-12-29",
+      "title": "Lista reúne mais de 400 livros que chegam às livrarias brasileiras em 2027",
+      "summary": "O jornalista Daniel Dago reuniu as previsões de mais de 50 editoras e selos. Entre os destaques estão um inédito de Antonio Candido (Todavia), “O Roubo da Joia do Congo”, de Eliana Alves Cruz (Record), e nova tradução de “O desaparecido”, de Kafka (Companhia das Letras).",
+      "source": "Plural",
+      "url": "https://plural.jor.br/lista-mostra-mais-de-400-livros-que-serao-lancados-no-brasil-em-2027"
+    },
+    {
       "cat": "violencia",
       "date": "2026-12-28",
       "title": "Em Goiânia, irmão e sobrinha são condenados por injúria homofóbica contra idoso",
@@ -464,6 +512,14 @@
       "summary": "Fundador do Som Imaginário, o músico de 82 anos tocou com Milton Nascimento, Tom Jobim, Elis Regina, Chico Buarque, Gal Costa e Maria Bethânia; ele estava internado no Rio desde 15 de dezembro, após um AVC.",
       "source": "Revista Fórum",
       "url": "https://revistaforum.com.br/opiniao/musica-brasileira-se-despede-de-luiz-alves-o-contrabaixista-de-mais-de-140-albuns/"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-28",
+      "title": "Em Nova Iguaçu, prefeitura abre credenciamento para ampliar a hemodiálise",
+      "summary": "A Secretaria Municipal de Saúde vai credenciar prestadores de terapia renal substitutiva, como hemodiálise e diálise peritoneal, para pacientes com insuficiência renal. As propostas serão recebidas a partir de 22 de janeiro; ainda não há número de vagas nem data para o início dos atendimentos.",
+      "source": "O Fluminense",
+      "url": "https://ofluminense.com.br/nova-iguacu-credenciamento-terapia-renal-janeiro-2027/"
     },
     {
       "cat": "pratica",
@@ -1338,6 +1394,14 @@
       "url": "https://publishnews.com.br/materias/2026/12/22/clarice-lispector-lidera-a-lista-nielsen-publishnews-pela-primeira-vez-em-2026"
     },
     {
+      "cat": "pratica",
+      "date": "2026-12-22",
+      "title": "CFP explica o CNPJ Técnico, obrigatório desde 1º de janeiro para quem atende por conta própria",
+      "summary": "Psicólogas que atendem como pessoa física (consultório, on-line ou para clínicas) precisam fazer o cadastro gratuito no gov.br; quem é só CLT, servidora ou atua só pela própria empresa, não. O STF adiou a cobrança dos novos tributos para 1º de março, mas não o prazo do cadastro; com a redução de 60%, a CBS sobre serviços de psicologia fica em cerca de 4,2% em 2027.",
+      "source": "Conselho Federal de Psicologia",
+      "url": "https://site.cfp.org.br/cfp-orienta-psicologas-e-psicologos-sobre-a-nova-inscricao-para-pessoas-fisicas-2/"
+    },
+    {
       "cat": "livros",
       "date": "2026-12-21",
       "title": "“Os imortais”, de Paulliny Tort, abre a lista de melhores livros de 2026 da revista O Grito!",
@@ -1512,6 +1576,14 @@
       "summary": "Salário básico de R$ 5.215,39 mais auxílio-alimentação de R$ 1.192; inscrições de 21/12/2026 a 4/2/2027 pelo Instituto Access, com taxa de R$ 180 e pedidos de isenção até 24/12.",
       "source": "TV Sim Brasil",
       "url": "https://tvsimbrasil.com.br/mg/juiz-de-fora/concursos/noticia/2026/12/21/if-sudeste-mg-abre-concurso-28-vagas-salario-5-2-mil"
+    },
+    {
+      "cat": "saudegeral",
+      "date": "2026-12-21",
+      "title": "Em Nova Iguaçu, Saúde fica com R$ 1,1 bilhão do orçamento de 2027",
+      "summary": "A lei orçamentária fixa R$ 2,89 bilhões para o município neste ano, e o Fundo Municipal de Saúde recebe a maior fatia. Saúde e Educação somam cerca de 63% de toda a despesa prevista.",
+      "source": "Diário da Guanabara",
+      "url": "https://dgrj.com.br/cidade/orcamento-nova-iguacu-lei-289-bilhoes-2027"
     },
     {
       "cat": "pratica",
@@ -2664,6 +2736,14 @@
       "summary": "Em “Do amor e seu avesso” (Planeta), Lucas Bulamah parte de Freud para tratar a traição como possibilidade presente em todo vínculo amoroso. Ele sustenta que nem os relacionamentos abertos desfazem essa tensão.",
       "source": "O Hoje",
       "url": "https://ohoje.com/coluna/psicanalista-defende-outro-olhar-sobre-a-traicao-em-novo-livro/"
+    },
+    {
+      "cat": "musica",
+      "date": "2026-12-14",
+      "title": "Prêmio da Música Brasileira 2027 homenageia Martinho da Vila e cria categorias Artista do Ano e Forró",
+      "summary": "Os indicados serão anunciados em 24 de março, em São Paulo, e a cerimônia acontece em 2 de junho no Theatro Municipal do Rio, com a obra de Martinho como fio condutor. A categoria de audiovisual passa a considerar só videoclipes e álbuns visuais.",
+      "source": "Billboard Brasil",
+      "url": "https://billboard.com.br/premio-da-musica-brasileira-2027-datas-categorias/"
     },
     {
       "cat": "psicologia",
@@ -4336,318 +4416,6 @@
       "summary": "Os direitos do romance, publicado pela Record e já na quarta edição, foram comprados pela produtora de Aly Muritiba, diretor de “Barba ensopada de sangue”.",
       "source": "PublishNews",
       "url": "https://publishnews.com.br/materias/2026/12/03/bethania-pires-amaro-vende-os-direitos-de-ressalga-para-aly-muritiba"
-    },
-    {
-      "cat": "psicanalise",
-      "date": "2026-12-02",
-      "title": "O que a lista repetida de promessas de Ano-Novo diz sobre nós",
-      "summary": "O psicanalista e professor da FGV Robson Gonçalves recorre a Freud para ler as promessas que se repetem como desejos e conflitos ainda não elaborados, e não como falta de força de vontade; sugere reler listas antigas e procurar ajuda se culpa ou desânimo persistirem.",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/saude/promessas-de-ano-novo-o-que-a-lista-repetida-diz-sobre-voce/"
-    },
-    {
-      "cat": "saude",
-      "date": "2026-12-02",
-      "title": "Professores relatam menos ansiedade nos alunos após restrição ao celular nas escolas",
-      "summary": "Pesquisa do MEC, do Inep e do Instituto Alana ouviu mais de 4 mil docentes sobre o primeiro ano da lei que limita o celular nas escolas. Para 83% deles, a ansiedade dos estudantes diminuiu, e 86% dizem que a medida reduziu conflitos e cyberbullying.",
-      "source": "Agência Gov",
-      "url": "https://agenciagov.ebc.com.br/noticias/202612/pesquisa-aponta-impactos-positivos-da-restricao-do-uso-de-celulares-nas-escolas"
-    },
-    {
-      "cat": "saude",
-      "date": "2026-12-02",
-      "title": "Comissão aprova política contra depressão, mas retira o Vale Saúde Mental",
-      "summary": "A Comissão da Mulher da Câmara aprovou substitutivo ao PL 1.035/2025, com política de prevenção e tratamento da depressão na RAPS e apoio à saúde mental no pós-parto. O vale para trabalhadores saiu do texto, que prevê incentivos fiscais e selo para empresas com programas de saúde mental.",
-      "source": "Atlas Público",
-      "url": "https://atlaspublico.com.br/camara/noticias/comissao-da-camara-aprova-substitutivo-ao-pl-de-saude-106984"
-    },
-    {
-      "cat": "saude",
-      "date": "2026-12-02",
-      "title": "Câmara aprova política de centros de convivência ligada à RAPS",
-      "summary": "A Política Nacional de Convivência Sociocultural, Arte e Economia Solidária prevê espaços públicos e gratuitos com equipes multidisciplinares, desenvolvidos no SUS a partir da Rede de Atenção Psicossocial. A adesão de estados e municípios é voluntária e depende de regulamentação.",
-      "source": "Atlas Público",
-      "url": "https://atlaspublico.com.br/camara/noticias/camara-aprova-texto-substitutivo-para-politica-de-107293"
-    },
-    {
-      "cat": "pratica",
-      "date": "2026-12-02",
-      "title": "Comissão aprova regras para IAs que oferecem apoio em saúde mental",
-      "summary": "O PL 4.348/2025 obriga desenvolvedores de chatbots que dão aconselhamento psicológico, falam de saúde mental ou simulam vínculos afetivos a prevenir danos aos usuários, com requisitos definidos depois pelo Executivo. O projeto segue para as comissões de Saúde e de Constituição e Justiça.",
-      "source": "Telesíntese",
-      "url": "https://telesintese.com.br/comissao-aprova-regulacao-setorial-de-ia-para-protecao-da-saude-mental/"
-    },
-    {
-      "cat": "lgbt",
-      "date": "2026-12-02",
-      "title": "ONG TODXS lança plataforma gratuita sobre HIV e acesso ao SUS",
-      "summary": "Com apoio do Unaids Brasil, o site reúne quiz, glossário, cartilha e explicações sobre PrEP e PEP, e vai coletar relatos de barreiras no atendimento para propor melhorias.",
-      "source": "Gay Blog BR",
-      "url": "https://gay.blog.br/saude/todxs-lanca-plataforma-interativa-sobre-hiv-com-quiz-cartilha-e-orientacoes-para-acessar-sus/"
-    },
-    {
-      "cat": "saude",
-      "date": "2026-12-02",
-      "title": "MP do Ceará premia ações de saúde mental e prevenção ao suicídio",
-      "summary": "O encontro estadual, na sexta (4), em Fortaleza, fechou o ano dos programas Previne e Vidas Preservadas, presentes nos 184 municípios do estado, com o Troféu Laços de Vida a equipes de prevenção. Quem precisar de apoio pode ligar para o CVV, no 188.",
-      "source": "Repórter Ceará",
-      "url": "https://reporterceara.com.br/2026/12/02/mpce-promove-encontro-estadual-sobre-prevencao-a-violencia-nas-escolas-e-combate-ao-suicidio-nesta-sexta-4/"
-    },
-    {
-      "cat": "psicologia",
-      "date": "2026-12-02",
-      "title": "Esportes coletivos aparecem ligados a menos sintomas de depressão",
-      "summary": "Estudo com 79 mil universitários chineses, na General Psychiatry, associou basquete e vôlei a menos sintomas de ansiedade e depressão do que caminhada ou ioga; por ser um retrato de um só momento, não prova causa.",
-      "source": "Exame",
-      "url": "https://exame.com/ciencia/qual-esporte-e-o-melhor-remedio-para-a-saude-mental-novo-estudo-tem-a-resposta/"
-    },
-    {
-      "cat": "saudegeral",
-      "date": "2026-12-02",
-      "title": "Conitec avalia sensor de glicose e protocolo de PEP ao HIV",
-      "summary": "Na reunião de 2 a 4 de dezembro, a comissão analisou o monitoramento contínuo de glicose para diabetes tipo 1, PCR rápido para sepse e atualizações de protocolos de profilaxia pós-exposição ao HIV, pré-eclâmpsia e câncer de pulmão.",
-      "source": "Biored Brasil",
-      "url": "https://www.bioredbrasil.com.br/novos-tratamentos-no-sus-veja-o-que-a-conitec-vai-avaliar-em-dezembo/"
-    },
-    {
-      "cat": "violencia",
-      "date": "2026-12-02",
-      "title": "TJSC mantém condenação de estudante por figurinha homofóbica",
-      "summary": "A Turma Recursal confirmou que o estudante de medicina de Caçador (SC) deve indenizar um colega por enviar em grupo de WhatsApp uma figurinha que proibia a bandeira LGBTQIA+, mas reduziu o valor para R$ 5 mil.",
-      "source": "Diário de Justiça",
-      "url": "https://diariodejustica.com.br/noticias/estudante-e-condenado-apos-mandar-figurinha-homofobica-em-grupo-de-whatsapp"
-    },
-    {
-      "cat": "psicologia",
-      "date": "2026-12-02",
-      "title": "Estudo com 302 cérebros compara marcas epigenéticas do TEPT e da depressão",
-      "summary": "Publicado na Cell Reports, o trabalho da Universidade do Texas encontrou padrões distintos de metilação do DNA para cada transtorno, com um sinal específico do TEPT em mulheres; os autores lembram que o estudo é correlacional.",
-      "source": "PsyPost",
-      "url": "https://www.psypost.org/scientists-examined-302-human-brains-to-answer-a-basic-question-about-ptsd-and-depression/"
-    },
-    {
-      "cat": "saudegeral",
-      "date": "2026-12-02",
-      "title": "Anvisa aprova novo remédio para um tipo de câncer de pulmão",
-      "summary": "O sevabertinibe (Hyrnuo), da Bayer, é indicado para câncer de pulmão de células não pequenas avançado com alteração no gene HER2.",
-      "source": "Tribuna do Sertão / O Globo",
-      "url": "https://www.tribunadosertao.com.br/vida-e-saude/2026/12/02/1035160-anvisa-aprova-novo-remedio-para-cancer-de-pulmao-entenda"
-    },
-    {
-      "cat": "saudegeral",
-      "date": "2026-12-02",
-      "title": "Alerj aprova R$ 250 milhões para a saúde dos 92 municípios do Rio",
-      "summary": "Os repasses, de R$ 1 milhão a R$ 20 milhões por cidade, saem da economia da Assembleia e devem ser usados no SUS; o projeto ainda depende de sanção do governador em exercício.",
-      "source": "Manchete Rio",
-      "url": "https://mancheterio.com.br/alerj-aprova-r-250-milhoes-para-reforcar-a-saude-nos-municipios-do-rio/"
-    },
-    {
-      "cat": "psicanalise",
-      "date": "2026-12-02",
-      "title": "Observatório Psicanalítico da Febrapsi publica o Sódepois de novembro",
-      "summary": "O editorial mensal reúne ensaios sobre crise climática, racismo e ações afirmativas nas instituições psicanalíticas, maioridade penal, polarização e escuta analítica.",
-      "source": "Observatório Psicanalítico (Febrapsi)",
-      "url": "https://observatoriopsicanalitico.substack.com/p/sodepois-79-novembro2026"
-    },
-    {
-      "cat": "lgbt",
-      "date": "2026-12-02",
-      "title": "STF derruba lei do Maranhão que deixava pais vetarem aulas sobre gênero",
-      "summary": "Por maioria, com voto do relator Gilmar Mendes, a Corte julgou inconstitucional a norma questionada pela Aliança Nacional LGBTI+ e pela ABRAFH.",
-      "source": "O Hoje",
-      "url": "https://ohoje.com/2026/12/02/stf-derruba-lei-do-maranhao-que-permitia-a-pais-vetar-aulas-sobre-genero-e-orientacao-sexual/"
-    },
-    {
-      "cat": "livros",
-      "date": "2026-12-02",
-      "title": "Prêmio LeYa sem vencedor reacende debate sobre prêmios literários",
-      "summary": "Em coluna, Henrique Rodrigues comenta a decisão do júri de não premiar ninguém em 2026, numa edição em que brasileiros eram cerca de dois terços dos inscritos.",
-      "source": "PublishNews",
-      "url": "https://www.publishnews.com.br/materias/2026/12/02/sobre-premios-literarios/"
-    },
-    {
-      "cat": "livros",
-      "date": "2026-12-02",
-      "title": "“Boca de cachorro louco”, de Kah Dantas, ganha nova edição",
-      "summary": "O romance da autora cearense, pela Moinhos, aborda relações abusivas, manipulação emocional e culpabilização das vítimas.",
-      "source": "Jornal Nota",
-      "url": "https://jornalnota.com.br/2026/12/02/boca-de-cachorro-louco-de-kah-dantas-a-literatura-como-travessia-contra-a-violencia/"
-    },
-    {
-      "cat": "musica",
-      "date": "2026-12-02",
-      "title": "Filme sobre Cássia Eller, com Luisa Arraes, termina as gravações",
-      "summary": "“Cássia – O Filme”, dirigido por Diego Freitas, retrata a carreira da cantora e a luta com Maria Eugênia pelo reconhecimento de sua família; a estreia está prevista para o 2º semestre de 2027.",
-      "source": "Billboard Brasil",
-      "url": "https://billboard.com.br/filme-cassia-eller-luisa-arraes-gravacoes/"
-    },
-    {
-      "cat": "musica",
-      "date": "2026-12-02",
-      "title": "Vini Vercillo lança “Vini II” e fala do que aprendeu com o pai",
-      "summary": "No segundo álbum, o filho de Jorge Vercillo aposta em guitarras com influências de jazz e disco.",
-      "source": "Billboard Brasil",
-      "url": "https://billboard.com.br/vini-vercillo-2o-album-licoes-pai-jorge/"
-    },
-    {
-      "cat": "saude",
-      "date": "2026-12-02",
-      "title": "SUS vai capacitar profissionais para reconhecer sinais de violência contra mulheres",
-      "summary": "Acordo entre os ministérios das Mulheres e da Saúde, o CNMP e o MP de Minas leva ao país uma formação que já treinou mais de 800 profissionais em MG, com foco em acolhimento, escuta qualificada e encaminhamento das vítimas. A ação integra a campanha Alerta Lilás, de prevenção ao feminicídio.",
-      "source": "O Tempo",
-      "url": "https://otempo.com.br/brasil/2026/12/2/profissionais-de-saude-serao-treinados-para-reconhecer-sinais-de-violencia-contra-mulheres"
-    },
-    {
-      "cat": "saude",
-      "date": "2026-12-02",
-      "title": "Justiça manda Cariacica (ES) abrir três novos CAPS",
-      "summary": "A decisão obriga a prefeitura a ampliar a rede de atenção psicossocial de acordo com o porte da cidade, o que inclui serviços infantojuvenis e de álcool e outras drogas.",
-      "source": "Em Dia ES",
-      "url": "https://emdiaes.com.br/geral/justica-determina-que-cariacica-amplie-rede-de-saude-mental-com-tres-novos-caps"
-    },
-    {
-      "cat": "saude",
-      "date": "2026-12-02",
-      "title": "Usuários do CAPS de Penedo (AL) viram autores em livro inspirado em Nise da Silveira",
-      "summary": "O projeto Nise 120 anos reuniu obras criadas por pessoas atendidas nos CAPS, retomando a arte como forma de expressão e cuidado defendida pela psiquiatra alagoana.",
-      "source": "Tribuna do Sertão",
-      "url": "https://tribunadosertao.com.br/alagoas/2026/12/02/1035030-usuarios-do-caps-de-penedo-participam-do-lancamento-de-livro-do-projeto-nise-120-anos"
-    },
-    {
-      "cat": "saude",
-      "date": "2026-12-02",
-      "title": "Artigo aponta subfinanciamento e terceirização como ameaças aos CAPS",
-      "summary": "O texto defende financiamento tripartite real e critica a contratação de Organizações Sociais, que estaria corroendo por dentro a reforma psiquiátrica.",
-      "source": "Combate Racismo Ambiental",
-      "url": "https://racismoambiental.net.br/2026/12/02/sus-e-saude-mental-os-desafios-da-utopia/"
-    },
-    {
-      "cat": "musica",
-      "date": "2026-12-02",
-      "title": "Jorge Vercillo e o estreante Hugo Vitti lançam parceria inédita",
-      "summary": "“Um Rio que Me Viu Crescer” chega às rádios nesta quarta e junta duas gerações da MPB numa canção sobre memória, perdas e recomeços.",
-      "source": "Portal Terra da Luz",
-      "url": "https://portalterradaluz.com.br/principal/musica-hugo-vitti-e-jorge-vercillo-lancam-parceria-inedita-nas-radios-do-brasil/"
-    },
-    {
-      "cat": "musica",
-      "date": "2026-12-02",
-      "title": "Funk domina as músicas mais vistas do YouTube no Brasil em 2026",
-      "summary": "A retrospectiva do ano coloca “Faz Parte de Mim”, de DJ Oreia MPC e MC Tuto, no topo de uma lista liderada pelo gênero.",
-      "source": "Billboard Brasil",
-      "url": "https://billboard.com.br/youtube-musicas-mais-vistas-brasil-2026"
-    },
-    {
-      "cat": "psicologia",
-      "date": "2026-12-02",
-      "title": "Depressão entre adolescentes nos EUA recua mais de 25% em três anos",
-      "summary": "Estudo da RAND publicado na JAMA Psychiatry mostra queda nos episódios depressivos maiores entre 2021 e 2024, junto com aumento da parcela de jovens que recebem tratamento. A tendência foi parecida entre grupos de renda, raça e região.",
-      "source": "RAND / JAMA Psychiatry",
-      "url": "https://www.rand.org/news/press/2026/12/adolescent-depression-trend-reversed-as-share-receiving.html"
-    },
-    {
-      "cat": "psicologia",
-      "date": "2026-12-02",
-      "title": "Comparação com vidas idealizadas nas redes gera frustração, alerta psicóloga",
-      "summary": "Em programa sobre saúde mental, a psicóloga Josiplessis Marques lembra que as redes mostram só recortes positivos da rotina e sugere rever quem se segue e evitar comparações.",
-      "source": "Paraíba Online",
-      "url": "https://paraibaonline.com.br/saude-e-bem-estar/2026/12/02/psicologa-alerta-sobre-vidas-idealizadas-nas-redes-sociais-e-comparacoes/"
-    },
-    {
-      "cat": "saude",
-      "date": "2026-12-02",
-      "title": "Oito em cada dez trabalhadores do varejo relatam angústia ou desânimo",
-      "summary": "Levantamento da Vidalink mostra o varejo como o setor com pior bem-estar entre os quatro pesquisados, com piora em relação a 2025, pouco sono satisfatório e alta vulnerabilidade financeira às vésperas do Natal.",
-      "source": "Blog Mirian Gasparin",
-      "url": "https://miriangasparin.com.br/2026/12/as-vesperas-do-natal-80-dos-trabalhadores-do-varejo-relatam-sentimentos-negativos"
-    },
-    {
-      "cat": "psicologia",
-      "date": "2026-12-02",
-      "title": "Estudo em 16 países liga escolaridade a melhor memória na meia-idade",
-      "summary": "Pesquisa publicada na revista Intelligence observa que gerações mais recentes têm memória melhor na meia-idade em boa parte do mundo, com a educação como fator mais consistente; nos EUA, saúde, renda e sintomas depressivos ajudam a explicar a queda. O Brasil não está na amostra.",
-      "source": "PsyPost",
-      "url": "https://www.psypost.org/midlife-memory-is-improving-across-much-of-the-world-but-a-16-country-study-hints-at-why-americans-are-falling-behind/"
-    },
-    {
-      "cat": "pratica",
-      "date": "2026-12-02",
-      "title": "CRP-MG leva a Uberaba debate sobre NR-1 e riscos psicossociais",
-      "summary": "A segunda edição do encontro “NR-1 além da norma” reuniu mais de cem pessoas, entre psicólogas e profissionais de gestão de riscos, para discutir a organização do trabalho diante da norma atualizada.",
-      "source": "CRP-MG",
-      "url": "https://crp04.org.br/crp-mg-promove-evento-em-uberaba-sobre-nr-1/"
-    },
-    {
-      "cat": "lgbt",
-      "date": "2026-12-02",
-      "title": "Na Corte Interamericana, Brasil admite violações no caso de Luiza Melinho",
-      "summary": "Em julgamento inédito, o Estado reconheceu em parte ter falhado com a mulher trans a quem o SUS negou a cirurgia de afirmação de gênero, mas negou violação do direito à saúde. A sentença é esperada para 2027, e as organizações pedem mudanças no atendimento à população trans no SUS.",
-      "source": "Agência Diadorim",
-      "url": "https://adiadorim.org/reportagens/2026/12/brasil-admite-violacoes-contra-mulher-trans-em-julgamento-inedito-na-corte-interamericana-de-direitos-humanos/"
-    },
-    {
-      "cat": "violencia",
-      "date": "2026-12-02",
-      "title": "TRF-3 mantém condenação de vereador de Rio Preto por homotransfobia",
-      "summary": "Por 2 votos a 1, a 11ª Turma entendeu que a postagem do vereador Anderson Branco tinha conteúdo discriminatório e não estava protegida pela imunidade parlamentar. A pena, de dois anos e três meses em regime aberto, foi trocada por serviços à comunidade e multa.",
-      "source": "Gazeta de Rio Preto",
-      "url": "https://www.gazetaderiopreto.com.br/trf-3-mantem-condenacao-de-branco-por-homotransfobia/"
-    },
-    {
-      "cat": "musica",
-      "date": "2026-12-02",
-      "title": "Martinho da Vila lança “Criações 88” com inédita de Jorge Ben Jor",
-      "summary": "O disco saiu no Dia Nacional do Samba, pela Sony Music, e traz “José”, primeira composição inédita de Jorge Ben Jor em oito anos.",
-      "source": "Billboard Brasil",
-      "url": "https://billboard.com.br/martinho-da-vila-jorge-ben-jor-inedita-8-anos/"
-    },
-    {
-      "cat": "saudegeral",
-      "date": "2026-12-02",
-      "title": "SUS amplia vacina contra HPV para pessoas acima de 45 anos que vivem com HIV ou usam PrEP",
-      "summary": "O Ministério da Saúde retirou o limite de idade para esses grupos. São três doses gratuitas, oferecidas em UBSs, serviços de HIV e PrEP e Centros de Testagem e Aconselhamento.",
-      "source": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/vacinacao-contra-hpv-e-ampliada-para-maiores-de-45-com-hiv"
-    },
-    {
-      "cat": "saude",
-      "date": "2026-12-02",
-      "title": "Assú (RN) inaugura CAPS com capacidade para mil atendimentos por mês",
-      "summary": "O novo Centro de Atenção Psicossocial, que homenageia a psicóloga Fabiana Maia Veras, recebeu cerca de R$ 2 milhões em investimento e é inaugurado nesta sexta-feira (4), às 18h.",
-      "source": "Blog do Barreto",
-      "url": "https://blogdobarreto.com.br/assu-inaugura-novo-caps-com-capacidade-para-mil-atendimentos-mensais-e-homenageia-psicologa-fabiana-maia-veras/"
-    },
-    {
-      "cat": "saude",
-      "date": "2026-12-02",
-      "title": "Fiocruz e Opas debatem como a imprensa fala de saúde mental",
-      "summary": "Seminário nacional e internacional em Brasília discutiu o papel da mídia no estigma, a comunicação ética sobre prevenção do suicídio com foco em esperança e recuperação, e a cobertura de violências contra mulheres. Em sofrimento, o CVV atende pelo 188.",
-      "source": "Fiocruz Brasília",
-      "url": "https://www.fiocruzbrasilia.fiocruz.br/especialistas-discutem-desafios-da-comunicacao-sobre-saude-mental-em-seminario-da-fiocruz-brasilia-e-opas/"
-    },
-    {
-      "cat": "lgbt",
-      "date": "2026-12-02",
-      "title": "TSE pune fraude à cota de gênero e reafirma direito à autodeclaração",
-      "summary": "Ao manter a cassação de uma chapa em Araucária (PR) por usar um homem cis na cota feminina, o tribunal reafirmou que a autodeclaração de gênero vale, só podendo ser questionada diante de provas concretas de fraude.",
-      "source": "Antra",
-      "url": "https://antrabrasil.org/2026/12/02/tse-identifica-fraude-autodeterminacao-reafirma-protecao-juridica-trans/"
-    },
-    {
-      "cat": "livros",
-      "date": "2026-12-02",
-      "title": "Livro investiga a morte de Jango, 50 anos depois",
-      "summary": "Em “As duas mortes de Jango” (Matrix), João Goulart Filho e o jornalista Alex Solnik reúnem documentos e depoimentos sobre a suspeita de que o ex-presidente tenha sido assassinado no exílio.",
-      "source": "Deu Bom Brasília",
-      "url": "https://www.deubombrasilia.com.br/post/filho-de-joao-goulart-e-jornalista-alex-solnik-lancam-livro-sobre-a-morte-do-ex-presidente-nesta-quarta-feira-2-em-brasilia/"
-    },
-    {
-      "cat": "musica",
-      "date": "2026-12-02",
-      "title": "Milton Nascimento recebe título de doutor honoris causa da UFRJ",
-      "summary": "A cerimônia foi na Maternidade Escola da UFRJ, em Laranjeiras, no Rio, onde Bituca nasceu em 1942.",
-      "source": "MidiaNews (CNN Brasil)",
-      "url": "https://midianews.com.br/variedades/milton-nascimento-recebe-titulo-de-doutor-honoris-causa-pela-ufrj/535602"
     }
   ]
 }
